@@ -1,0 +1,57 @@
+module
+
+public import EN.Certificate.ReplayCompactTargets
+public import EN.Certificate.ReplayMin.Minimum7
+public import EN.Certificate.ReplayCompact.Counts7Part037
+public import EN.Certificate.ReplayPreparedTargets
+
+@[expose] public section
+
+namespace EN.Certificate.ReplayTargetKeys.Mask0007866
+
+set_option maxRecDepth 50000
+set_option maxHeartbeats 25000000
+
+
+def keys7866 : List PatternKey := [
+  ⟨7, 7866, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 1, 4, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 1, 9, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 1, 12, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 3, 7, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 9, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 10, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 9, 10, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 9, 11, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩,
+  ⟨7, 7866, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩
+]
+
+theorem check : sharedTargetsWithActionsOK (7866 : ActiveMask 5) ReplayCompact.Counts7.actions303 keys7866 = true := by
+  decide +kernel
+
+theorem keys7866_valid (key : PatternKey) (h : key ∈ keys7866) : ∃ K, serialize K = key :=
+  sharedTargetsWithActionsOK_sound (7866 : ActiveMask 5)
+    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) ReplayCompact.Counts7.actions303 ReplayCompact.Counts7.actionsOK303 keys7866 check key h
+
+end EN.Certificate.ReplayTargetKeys.Mask0007866
