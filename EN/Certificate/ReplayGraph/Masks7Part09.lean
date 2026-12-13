@@ -29,6 +29,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check72 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [767]) witnesses72 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses73 : List MaskWitness := [
@@ -54,6 +55,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check73 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [920]) witnesses73 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses74 : List MaskWitness := [
@@ -79,6 +81,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check74 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [921]) witnesses74 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses75 : List MaskWitness := [
@@ -104,6 +107,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check75 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [922]) witnesses75 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses76 : List MaskWitness := [
@@ -129,6 +133,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check76 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [923]) witnesses76 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses77 : List MaskWitness := [
@@ -154,6 +159,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check77 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [926]) witnesses77 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses78 : List MaskWitness := [
@@ -179,6 +185,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check78 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [927]) witnesses78 = true := by
+  apply packedOK_sound
   decide +kernel
 
 def witnesses79 : List MaskWitness := [
@@ -204,6 +211,7 @@ set_option maxRecDepth 10000 in
 set_option maxHeartbeats 2000000 in
 theorem check79 : maskCatalogueOK masks
     (extensionMasks (n := 4) (by decide) [954]) witnesses79 = true := by
+  apply packedOK_sound
   decide +kernel
 
 end EN.Certificate.ReplayGraph.Masks7
