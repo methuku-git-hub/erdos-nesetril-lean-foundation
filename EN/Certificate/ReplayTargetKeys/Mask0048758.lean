@@ -2,7 +2,7 @@ module
 
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayMin.Minimum7
-public import EN.Certificate.ReplayFastImages.Mask0048758
+public import EN.Certificate.ReplayFastImages.Mask0048754
 public import EN.Certificate.ReplayFastTargetImages
 
 @[expose] public section
