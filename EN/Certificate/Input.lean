@@ -16,7 +16,29 @@ structure PatternKey where
   firstMark : Nat
   secondMark : Nat
   leaves : Array Nat
-  deriving DecidableEq, BEq, ReflBEq, LawfulBEq, Hashable, Repr
+  deriving BEq, ReflBEq, LawfulBEq, Hashable, Repr
+
+/- Compare the mask and marks first. When they agree, compare the leaf
+   lists from the front, avoiding array indexing for each position.
+   All five fields are checked, including for arbitrary input records. -/
+def samePattern (a b : PatternKey) : Bool :=
+  a.mask == b.mask && a.firstMark == b.firstMark &&
+  a.secondMark == b.secondMark && a.activeSize == b.activeSize &&
+  decide (a.leaves.toList = b.leaves.toList)
+
+theorem samePattern_iff (a b : PatternKey) : samePattern a b = true ↔ a = b := by
+  cases a
+  cases b
+  simp only [samePattern, Bool.and_eq_true, beq_iff_eq, decide_eq_true_eq,
+    Array.toList_inj, PatternKey.mk.injEq]
+  simp only [and_assoc, and_comm]
+
+def instDecidableEqPatternKey.decEq (a b : PatternKey) : Decidable (a = b) :=
+  if h : samePattern a b = true then isTrue ((samePattern_iff a b).mp h)
+  else isFalse (fun eq => h ((samePattern_iff a b).mpr eq))
+
+instance instDecidableEqPatternKey : DecidableEq PatternKey :=
+  instDecidableEqPatternKey.decEq
 
 /-- A multiplier and the sparse degree row to which it applies. -/
 structure WeightedRow where

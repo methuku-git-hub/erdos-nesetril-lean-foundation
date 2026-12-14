@@ -2,8 +2,9 @@ module
 
 public meta import Lean
 
-/- The term elaborator only constructs data, never a proof. The resulting term
-   is a list of pairs built with ordinary constructors and mkRat. -/
+/- Write reduced rational data directly. The kernel checks nonzero
+   denominators and coprimality of the two numerals at construction.
+   General inputs retain mkRat and its normalization. -/
 open Lean Elab
 namespace ReplayLiteral
 public meta section
@@ -16,7 +17,12 @@ private def ratExpr (n : Int) (d : Nat) : Expr :=
   let val := match n with
     | .ofNat k => mkApp (mkConst `Int.ofNat) (mkRawNatLit k)
     | .negSucc k => mkApp (mkConst `Int.negSucc) (mkRawNatLit k)
-  mkApp2 (mkConst `mkRat) val (mkRawNatLit d)
+  if d != 0 && n.natAbs.gcd d == 1 then
+    let nz := mkApp (mkConst `Nat.succ_ne_zero) (mkRawNatLit (d - 1))
+    let cop := mkApp2 (mkConst `Eq.refl [.succ .zero]) (mkConst `Nat) (mkRawNatLit 1)
+    mkApp4 (mkConst `Rat.mk') val (mkRawNatLit d) nz cop
+  else
+    mkApp2 (mkConst `mkRat) val (mkRawNatLit d)
 
 private def decode (s : String) (pattern : Bool) : Option Expr := do
   let fields := s.splitOn " "
