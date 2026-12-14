@@ -8,7 +8,7 @@ public import Mathlib.Analysis.Real.Sqrt
 
 /- EN.Stability.PathDegree -/
 section
-/-! The degree split at the two positions used in Lemma 6.2. -/
+/-! The degree split at the two positions used in Section 6. -/
 
 namespace EN.Stability
 
@@ -25,75 +25,74 @@ private theorem sum_signatures (i : Fin 4) (f : (Fin 4 → Bool) → ℝ) :
   exact Fintype.sum_equiv
     (Equiv.ofBijective pathSignature (by decide)) _ _ (fun _ => rfl)
 
-/-- Inequality (16) in the proof of Lemma 6.2. Here mask 2 is the
-signature consisting of c alone in the order b, c, a, d. -/
-theorem pathSingleExtension_le (hD : 0 < D) (hmax : H.maxDegree ≤ D)
+/-- Section 6, closing paths. Coordinates are b,c,a,d. Extensions adjacent
+to both a and c cancel from the two degree sums. Of the four signatures
+adjacent to a but not c, only {a,d} closes the induced five-cycle. -/
+theorem close_paths (hD : 0 < D) (hmax : H.maxDegree ≤ D)
     (hw : ∀ e, 0 ≤ w e) :
-    pathExtensionDensity H w D (pathSignature 2) ≤ tK cyclePattern H w D +
-      7 * badPatternMass H w D := by
+    pathExtensionDensity H w D (pathSignature 2) +
+    pathExtensionDensity H w D (pathSignature 10) ≤ tK cyclePattern H w D +
+      4 * badPatternMass H w D := by
   let f (m : Fin 16) := pathExtensionDensity H w D (pathSignature m)
   let p := doubleMarkedDensity H w D pathFourAdj pathMark (fun _ => 0)
   let ε := badPatternMass H w D
+  let both : Finset (Fin 16) := {6, 7, 14, 15}
+  let bad : Finset (Fin 16) := {4, 5, 13}
   have hf (m : Fin 16) : 0 ≤ f m :=
     doubleMarkedDensity_nonneg H w D _ _ _ hmax
-  have hc :
-      f 2 + f 6 ≤ p := by
-    have hsplit := doubleMarkedDensity_degreeSplit H w D pathFourAdj pathMark 1 (by decide) hD
-    change p = (∑ sig with sig (1 : Fin 4) = true, pathExtensionDensity H w D sig) + _ at hsplit
-    rw [sum_signatures] at hsplit
-    change p = (∑ m : Fin 16 with pathSignature m 1 = true, f m) + _ at hsplit
-    have hsub : ({2, 6} : Finset (Fin 16)) ⊆ Finset.univ.filter (fun m => pathSignature m 1 = true) := by
-      decide
+  have hc : f 2 + (f 10 + ∑ m ∈ both, f m) ≤ p := by
+    have hs := doubleMarkedDensity_degreeSplit H w D pathFourAdj pathMark 1 (by decide) hD
+    change p = (∑ sig with sig (1 : Fin 4) = true, pathExtensionDensity H w D sig) + _ at hs
+    rw [sum_signatures] at hs
+    change p = (∑ m : Fin 16 with pathSignature m 1 = true, f m) + _ at hs
+    have hsub : insert 2 (insert 10 both) ⊆ Finset.univ.filter
+        (fun m : Fin 16 => pathSignature m 1 = true) := by decide
     have hsum := Finset.sum_le_sum_of_subset_of_nonneg (f := f) hsub (fun m _ _ => hf m)
-    have hl := doubleMarkedDensity_nonneg H w D pathFourAdj pathMark
-      (fun i => if i = 1 then 1 else 0) hmax
-    simp [Finset.sum_insert, Finset.sum_singleton] at hsum
-    linarith
-  have ha :
-      p ≤ f 6 + f 12 + 7 * ε := by
-    have hsplit := doubleMarkedDensity_degreeSplit H w D pathFourAdj pathMark 2 (by decide) hD
-    change p = (∑ sig with sig (2 : Fin 4) = true, pathExtensionDensity H w D sig) + _ at hsplit
-    rw [sum_signatures] at hsplit
-    change p = (∑ m : Fin 16 with pathSignature m 2 = true, f m) + _ at hsplit
-    let badA : Finset (Fin 16) := {4, 5, 7, 13, 14, 15}
-    have hset : Finset.univ.filter (fun m : Fin 16 => pathSignature m 2 = true) =
-        insert 6 (insert 12 badA) := by decide
-    have hb :
-        (∑ m ∈ badA, f m) ≤ 6 * ε := by
-      have hsub : badA ⊆ exceptionalSignatures := by decide
-      have hsum := Finset.sum_le_sum (s := badA)
-        (fun i hi => pathExtensionDensity_le_bad H w D i (hsub hi) hmax hw)
-      have hcard : badA.card = 6 := by decide
+    rw [Finset.sum_insert (by decide : (2 : Fin 16) ∉ insert 10 both),
+      Finset.sum_insert (by decide : (10 : Fin 16) ∉ both)] at hsum
+    exact hsum.trans (hs.symm ▸ le_add_of_nonneg_right
+      (doubleMarkedDensity_nonneg H w D pathFourAdj pathMark (fun i => if i = 1 then 1 else 0) hmax))
+  have ha : p ≤ (∑ m ∈ both, f m) + f 12 + 4 * ε := by
+    have hs := doubleMarkedDensity_degreeSplit H w D pathFourAdj pathMark 2 (by decide) hD
+    change p = (∑ sig with sig (2 : Fin 4) = true, pathExtensionDensity H w D sig) + _ at hs
+    rw [sum_signatures] at hs
+    change p = (∑ m : Fin 16 with pathSignature m 2 = true, f m) + _ at hs
+    have split : Finset.univ.filter (fun m : Fin 16 => pathSignature m 2 = true) =
+        both ∪ insert 12 bad := by decide
+    rw [split, Finset.sum_union (by decide : Disjoint both (insert 12 bad)),
+      Finset.sum_insert (by decide : (12 : Fin 16) ∉ bad)] at hs
+    have hb : (∑ m ∈ bad, f m) ≤ 3 * ε := by
+      have sub : bad ⊆ exceptionalSignatures := by decide
+      have hsum := Finset.sum_le_sum (s := bad)
+        (fun i hi => pathExtensionDensity_le_bad H w D i (sub hi) hmax hw)
+      have hcard : bad.card = 3 := by decide
       simpa only [Finset.sum_const, hcard, nsmul_eq_mul, Nat.cast_ofNat] using hsum
-    have hl :
-        doubleMarkedDensity H w D pathFourAdj pathMark (fun i => if i = 2 then 1 else 0) ≤ ε := by
+    have hl : doubleMarkedDensity H w D pathFourAdj pathMark
+        (fun i => if i = 2 then 1 else 0) ≤ ε := by
       rw [pathLeafDensity_eq]
       exact tK_le_badPatternMass pathLeaf pathLeaf_outside hmax hw
-    have h6 : (6 : Fin 16) ∉ insert 12 badA := by decide
-    have h12 : (12 : Fin 16) ∉ badA := by decide
-    rw [hset, Finset.sum_insert h6, Finset.sum_insert h12] at hsplit
-    linarith
+    linarith only [hs, hb, hl]
   rw [← cycleDensity_eq]
-  change f 2 ≤ f 12 + 7 * ε
-  linarith
+  change f 2 + f 10 ≤ f 12 + 4 * ε
+  linarith only [ha, hc]
 
 end EN.Stability
 end
 
 /- EN.Stability.Path -/
 section
-/-! Lemma 6.2 of the manuscript. -/
+/-! Section 6 of the manuscript. -/
 
 namespace EN.Stability
 
 variable {V : Type*} [Fintype V] [DecidableEq V]
 variable (H : SimpleGraph V) [DecidableRel H.Adj] (w : Edge H → ℝ) (D : ℕ)
 
-/-- Lemma 6.2. The squared density of the marked path is bounded by the
-density of the marked five-cycle plus eight times the exceptional mass. -/
+/-- Section 6. The squared density of the marked path is bounded by the
+density of the marked five-cycle plus four times the exceptional mass. -/
 theorem pathDensity_sq_le_cycle (hD : 0 < D) (hmax : H.maxDegree ≤ D)
     (hw : ∀ e, 0 ≤ w e) (hne : w ≠ 0) :
-    tK pathPattern H w D ^ 2 ≤ tK cyclePattern H w D + 8 * badPatternMass H w D := by
+    tK pathPattern H w D ^ 2 ≤ tK cyclePattern H w D + 4 * badPatternMass H w D := by
   have hd : (0 : ℝ) < D := by exact_mod_cast hD
   have hw2 := W₂_pos hne
   have hP : markedMapSum H w pathFourAdj pathMark =
@@ -114,16 +113,14 @@ theorem pathDensity_sq_le_cycle (hD : 0 < D) (hmax : H.maxDegree ≤ D)
       pathExtensionDensity H w D (pathSignature 2) + pathExtensionDensity H w D (pathSignature 10) := by
     apply le_of_mul_le_mul_left _ hfactor
     convert hbound using 1 <;> ring
-  have hs := pathSingleExtension_le H w D hD hmax hw
-  have ht := pathExtensionDensity_le_bad H w D 10 (by decide) hmax hw
-  linarith
+  exact hcs.trans (close_paths H w D hD hmax hw)
 
 end EN.Stability
 end
 
 /- EN.Stability.Loss -/
 section
-/-! Comparing the potential before and after deletion in Lemma 6.3. -/
+/-! Comparing the potential before and after deletion in Section 6. -/
 
 namespace EN
 
@@ -290,7 +287,7 @@ theorem card_incident_edges (v : V) :
       right_inv := fun _ => rfl }
   rw [← Fintype.card_subtype, Fintype.card_congr toIncidence, H.card_incidenceSet_eq_degree]
 
-/-- The coarse closed conflict degree bound used in the second sum of Lemma 6.3. -/
+/-- The coarse closed conflict degree bound used in the second sum of Section 6. -/
 theorem card_closedConflictSet_le {D : ℕ} (hD : H.maxDegree ≤ D) (e : Edge H) :
     (closedConflictSet H e).card ≤ 2 * D ^ 2 := by
   have hset : closedConflictSet H e = (deletionSet H e).biUnion
@@ -314,7 +311,7 @@ end
 
 /- EN.Stability.LossAverage -/
 section
-/-! The two weighted sums in the proof of Lemma 6.3. -/
+/-! The two weighted sums in the proof of Section 6. -/
 
 namespace EN
 
@@ -346,97 +343,57 @@ private theorem sum_closedConflict_self (f : Edge H → ℝ) :
       ∑ e, f e * ((closedConflictSet H e).card : ℝ) := by
   simp [nsmul_eq_mul, mul_comm]
 
-private theorem sum_closedConflict_self_le {D : ℕ} (hm : H.maxDegree ≤ D)
-    (f : Edge H → ℝ) (hf : ∀ e, 0 ≤ f e) :
-    (∑ e, ∑ _d ∈ closedConflictSet H e, f e) ≤
-      2 * (D : ℝ) ^ 2 * ∑ e, f e := by
-  rw [sum_closedConflict_self, Finset.mul_sum]
-  refine Finset.sum_le_sum fun e _ => ?_
-  rw [mul_comm (f e)]
-  exact mul_le_mul_of_nonneg_right (by exact_mod_cast card_closedConflictSet_le hm e) (hf e)
+/-- Section 6. Bound the quadratic potential directly before summing. -/
+theorem potential_factor {s : ℝ} (h : 0 ≤ s) (h' : s ≤ 2) :
+    1 + Φ s ^ 2 / 4 ≤ 2 + 35 * s / 2 := by
+  have hp := Φ_sub_two_le h h'
+  have h₀ : 0 ≤ Φ s - 2 := by unfold Φ; nlinarith only [h, sq_nonneg s]
+  have hb : Φ s + 2 ≤ 14 := by linarith only [hp, h']
+  nlinarith only [hp, mul_le_mul_of_nonneg_left hb h₀]
 
-private theorem sum_closedConflict_cauchy (f g : Edge H → ℝ) :
-    (∑ e, ∑ d ∈ closedConflictSet H e, f e * g d) ^ 2 ≤
-      (∑ e, ∑ _d ∈ closedConflictSet H e, f e ^ 2) *
-        (∑ e, ∑ d ∈ closedConflictSet H e, g d ^ 2) := by
-  let pairs : Finset (Edge H × Edge H) :=
-    Finset.univ.filter fun p => p.2 ∈ closedConflictSet H p.1
-  have hsum (h : Edge H → Edge H → ℝ) :
-      (∑ p ∈ pairs, h p.1 p.2) = ∑ e, ∑ d ∈ closedConflictSet H e, h e d := by
-    unfold pairs
-    rw [Finset.sum_filter, Fintype.sum_prod_type]
-    refine Finset.sum_congr rfl fun e _ => ?_
-    exact (sum_mem_as_ite (H := H) (closedConflictSet H e) (h e)).symm
-  have h := Finset.sum_mul_sq_le_sq_mul_sq pairs (fun p => f p.1) (fun p => g p.2)
-  rw [hsum (fun e d => f e * g d), hsum (fun e _ => f e ^ 2),
-    hsum (fun _ d => g d ^ 2)] at h
-  exact h
-
-/-- Before using the refined count at a single edge, the loss estimate separates into
-a degree sum and a square-root term involving the second moment of the slacks. -/
+/-- Separate the constant term (which uses the sharp conflict count) from
+the slack term (for which the bound by 2D² suffices). -/
 theorem sum_loss_le_conflict_and_slack {D : ℕ} (hm : H.maxDegree ≤ D)
     {w : Edge H → ℝ} (hw : ∀ e, 0 ≤ w e) :
     (∑ e, w e * loss H D w e) ≤
       2 * (∑ e, w e ^ 2 * ((closedConflictSet H e).card : ℝ)) +
-        10 * (D : ℝ) ^ 2 * √(W₂ H w * ∑ e, (w e * edgeSlack H D e) ^ 2) := by
-  let g (e : Edge H) := w e * edgeSlack H D e
-  let P := ∑ e, ∑ d ∈ closedConflictSet H e, w e * g d
-  let A := ∑ e, w e ^ 2 * ((closedConflictSet H e).card : ℝ)
-  have hA : (∑ e, ∑ d ∈ closedConflictSet H e, 2 * w e * w d) ≤ 2 * A := by
-    calc
-      _ ≤ ∑ e, ∑ d ∈ closedConflictSet H e, (w e ^ 2 + w d ^ 2) := by
-        refine Finset.sum_le_sum fun e _ => Finset.sum_le_sum fun d _ => ?_
-        nlinarith [sq_nonneg (w e - w d)]
-      _ = _ := by
-        simp_rw [Finset.sum_add_distrib]
-        rw [← sum_closedConflict_comm (fun e _ => w e ^ 2), sum_closedConflict_self]
-        change A + A = 2 * A
-        ring
-  have hP : P ≤ 2 * (D : ℝ) ^ 2 * √(W₂ H w * ∑ e, g e ^ 2) := by
-    have hsq := sum_closedConflict_cauchy w g
-    rw [← sum_closedConflict_comm (fun e _ => g e ^ 2)] at hsq
-    have hw₂ := sum_closedConflict_self_le hm (fun e => w e ^ 2) (fun _ => sq_nonneg _)
-    have hg₂ := sum_closedConflict_self_le hm (fun e => g e ^ 2) (fun _ => sq_nonneg _)
-    have hg : 0 ≤ ∑ e, ∑ _d ∈ closedConflictSet H e, g e ^ 2 :=
-      Finset.sum_nonneg fun _ _ => Finset.sum_nonneg fun _ _ => sq_nonneg _
-    have hW : 0 ≤ 2 * (D : ℝ) ^ 2 * ∑ e, w e ^ 2 := by positivity
-    have hs := hsq.trans (mul_le_mul hw₂ hg₂ hg hW)
-    have hconst : 0 ≤ 2 * (D : ℝ) ^ 2 := by positivity
-    calc
-      P ≤ √((2 * (D : ℝ) ^ 2 * W₂ H w) * (2 * (D : ℝ) ^ 2 * ∑ e, g e ^ 2)) :=
-        Real.le_sqrt_of_sq_le hs
-      _ = _ := by
-        rw [show (2 * (D : ℝ) ^ 2 * W₂ H w) * (2 * (D : ℝ) ^ 2 * ∑ e, g e ^ 2) =
-          (2 * (D : ℝ) ^ 2) ^ 2 * (W₂ H w * ∑ e, g e ^ 2) by ring,
-          Real.sqrt_mul (sq_nonneg _), Real.sqrt_sq hconst]
-  have hmain : (∑ e, w e * loss H D w e) ≤
-      (∑ e, ∑ d ∈ closedConflictSet H e, 2 * w e * w d) + 5 * P := by
-    unfold P
-    simp only [Finset.mul_sum, ← Finset.sum_add_distrib]
-    refine Finset.sum_le_sum fun e _ => ?_
-    calc
-      _ ≤ w e * ∑ d ∈ closedConflictSet H e, w d * Φ (edgeSlack H D d) :=
-        mul_le_mul_of_nonneg_left (loss_le_deletedPotential hm hw e) (hw e)
-      _ ≤ _ := by
-        rw [Finset.mul_sum]
-        refine Finset.sum_le_sum fun d _ => ?_
-        have hs := edgeSlack_bounds hm d
-        have hpoly : Φ (edgeSlack H D d) ≤ 2 + 5 * edgeSlack H D d := by
-          linarith [Φ_sub_two_le hs.1 hs.2]
-        calc
-          _ ≤ (w e * w d) * (2 + 5 * edgeSlack H D d) := by
-            rw [← mul_assoc]
-            exact mul_le_mul_of_nonneg_left hpoly (mul_nonneg (hw e) (hw d))
-          _ = _ := by unfold g; ring
-  change _ ≤ 2 * A + 10 * (D : ℝ) ^ 2 * √(W₂ H w * ∑ e, g e ^ 2)
-  linarith
+      35 * (D : ℝ)^2 * ∑ e, w e ^ 2 * edgeSlack H D e := by
+  let f (e : Edge H) := w e ^ 2 * Φ (edgeSlack H D e) ^ 2 / 4
+  calc
+    _ ≤ ∑ e, ∑ d ∈ closedConflictSet H e, (w e ^ 2 + f d) := by
+      refine Finset.sum_le_sum fun e _ => ?_
+      apply (mul_le_mul_of_nonneg_left (loss_le_deletedPotential hm hw e) (hw e)).trans
+      rw [Finset.mul_sum]
+      refine Finset.sum_le_sum fun d _ => ?_
+      unfold f
+      nlinarith only [sq_nonneg (w e - w d * Φ (edgeSlack H D d) / 2)]
+    _ = ∑ e, w e ^ 2 * (1 + Φ (edgeSlack H D e) ^ 2 / 4) *
+          ((closedConflictSet H e).card : ℝ) := by
+      simp_rw [Finset.sum_add_distrib]
+      rw [← sum_closedConflict_comm (fun e _ => f e), sum_closedConflict_self,
+        sum_closedConflict_self, ← Finset.sum_add_distrib]
+      refine Finset.sum_congr rfl fun e _ => ?_
+      unfold f
+      ring
+    _ ≤ _ := by
+      rw [Finset.mul_sum, Finset.mul_sum, ← Finset.sum_add_distrib]
+      refine Finset.sum_le_sum fun e _ => ?_
+      have hs := edgeSlack_bounds hm e
+      have hc : ((closedConflictSet H e).card : ℝ) ≤ 2 * (D : ℝ)^2 := by
+        exact_mod_cast card_closedConflictSet_le hm e
+      have hw₂ := sq_nonneg (w e)
+      have h1 := mul_le_mul_of_nonneg_right
+        (mul_le_mul_of_nonneg_left (potential_factor hs.1 hs.2) hw₂)
+        (Nat.cast_nonneg (α := ℝ) (closedConflictSet H e).card)
+      have h2 := mul_le_mul_of_nonneg_left hc (mul_nonneg hw₂ hs.1)
+      linarith only [h1, h2]
 
 end EN
 end
 
 /- EN.Stability.LossCount -/
 section
-/-! Counting the edges incident to a deletion set in Lemma 6.3. -/
+/-! Counting the edges incident to a deletion set in Section 6. -/
 
 namespace EN
 
@@ -491,7 +448,7 @@ theorem closedConflict_card_add_internal_le (e : Edge H) {D : ℕ}
   rw [closedConflict_card_add_internal]
   exact (Finset.sum_le_sum (fun v _ => (H.degree_le_maxDegree v).trans hD)).trans (by simp)
 
-/-- The number of common neighbours of the two endpoints in Lemma 6.3. -/
+/-- The number of common neighbours of the two endpoints in Section 6. -/
 def commonCount (x y : V) : ℕ := (H.neighborFinset x ∩ H.neighborFinset y).card
 
 /-- The exclusive neighbours of x other than the opposite endpoint y. -/
@@ -503,22 +460,6 @@ induced path. -/
 def pathCount (x y : V) : ℕ :=
   ((exclusiveNeighbors H x y ×ˢ exclusiveNeighbors H y x).filter
     (fun p => ¬H.Adj p.1 p.2)).card
-
-private theorem card_exclusiveNeighbors {x y : V} (hxy : H.Adj x y) :
-    (exclusiveNeighbors H x y).card + commonCount H x y + 1 = H.degree x := by
-  have hsub : insert y (H.neighborFinset x ∩ H.neighborFinset y) ⊆ H.neighborFinset x := by
-    simp [Finset.insert_subset_iff, hxy, Finset.inter_subset_left]
-  have hy : y ∉ H.neighborFinset x ∩ H.neighborFinset y := by simp
-  have h := Finset.card_sdiff_add_card_eq_card hsub
-  simpa [exclusiveNeighbors, commonCount, Finset.card_insert_of_notMem hy, add_assoc] using h
-
-private theorem exclusiveNeighbors_disjoint (x y : V) :
-    Disjoint (exclusiveNeighbors H x y) (exclusiveNeighbors H y x) := by
-  rw [Finset.disjoint_left]
-  intro v hv h
-  simp only [exclusiveNeighbors, Finset.mem_sdiff, Finset.mem_insert, Finset.mem_inter,
-    not_or] at hv h
-  exact hv.2.2 ⟨hv.1, h.1⟩
 
 private theorem adjacentPairs_card_le {B X Y : Finset V} (hX : X ⊆ B) (hY : Y ⊆ B)
     (hdisj : Disjoint X Y) :
@@ -545,55 +486,65 @@ private theorem deletionSet_mk {x y : V} (hxy : H.Adj x y) :
   ext v
   simp [deletionSet, Sym2.toFinset_mk_eq]
 
-/-- The refined count in Lemma 6.3, before division by D². -/
+/-- In Section 6 the two exclusive sets include the endpoints. A missing
+cross pair automatically avoids both endpoints and gives an induced path. -/
 theorem card_closedConflict_refined {x y : V} (hxy : H.Adj x y) {D : ℕ}
     (hD : H.maxDegree ≤ D) :
     (closedConflictSet H ⟨s(x, y), H.mem_edgeSet.mpr hxy⟩).card ≤
-      D ^ 2 + pathCount H x y + 2 * D * (commonCount H x y + 1) := by
+      D ^ 2 + pathCount H x y + D * commonCount H x y := by
   let e : Edge H := ⟨s(x, y), H.mem_edgeSet.mpr hxy⟩
   let B := deletionSet H e
-  let X := exclusiveNeighbors H x y
-  let Y := exclusiveNeighbors H y x
-  let a := H.degree x
-  let b := H.degree y
-  let c := commonCount H x y + 1
-  have ha : a ≤ D := (H.degree_le_maxDegree x).trans hD
-  have hb : b ≤ D := (H.degree_le_maxDegree y).trans hD
-  have hX : X.card + c = a := by simpa [a, X, c, add_assoc] using card_exclusiveNeighbors H hxy
-  have hY : Y.card + c = b := by
-    simpa [b, Y, c, add_assoc, commonCount, Finset.inter_comm] using
-      card_exclusiveNeighbors H hxy.symm
-  have hB : B.card ≤ a + b := by
-    rw [show B = H.neighborFinset x ∪ H.neighborFinset y from deletionSet_mk H hxy]
-    exact Finset.card_union_le _ _
-  have hBudget := closedConflict_card_add_internal_le H e hD
-  have hXS : X ⊆ B := by
-    rw [show B = H.neighborFinset x ∪ H.neighborFinset y from deletionSet_mk H hxy]
-    exact Finset.sdiff_subset.trans Finset.subset_union_left
-  have hYS : Y ⊆ B := by
-    rw [show B = H.neighborFinset x ∪ H.neighborFinset y from deletionSet_mk H hxy]
-    exact Finset.sdiff_subset.trans Finset.subset_union_right
-  have hCross := adjacentPairs_card_le H hXS hYS (exclusiveNeighbors_disjoint H x y)
-  have hPair : ((X ×ˢ Y).filter fun p => H.Adj p.1 p.2).card + pathCount H x y =
+  let X := H.neighborFinset x \ H.neighborFinset y
+  let Y := H.neighborFinset y \ H.neighborFinset x
+  have hx : X.card ≤ D := (Finset.card_le_card Finset.sdiff_subset).trans
+    (by simpa using (H.degree_le_maxDegree x).trans hD)
+  have hy : Y.card ≤ D := (Finset.card_le_card Finset.sdiff_subset).trans
+    (by simpa using (H.degree_le_maxDegree y).trans hD)
+  have hB : B = H.neighborFinset x ∪ H.neighborFinset y := deletionSet_mk H hxy
+  have hSize : B.card = X.card + Y.card + commonCount H x y := by
+    rw [hB]
+    have ha := Finset.card_sdiff_add_card_inter (H.neighborFinset x) (H.neighborFinset y)
+    have hb := Finset.card_sdiff_add_card_inter (H.neighborFinset y) (H.neighborFinset x)
+    have hu := Finset.card_union_add_card_inter (H.neighborFinset x) (H.neighborFinset y)
+    rw [Finset.inter_comm] at hb
+    unfold X Y commonCount
+    omega
+  have hCross := adjacentPairs_card_le H
+    (show X ⊆ B by rw [hB]; exact Finset.sdiff_subset.trans Finset.subset_union_left)
+    (show Y ⊆ B by rw [hB]; exact Finset.sdiff_subset.trans Finset.subset_union_right)
+    (by
+      rw [Finset.disjoint_left]
+      exact fun v ha hb => (Finset.mem_sdiff.mp ha).2 (Finset.mem_sdiff.mp hb).1)
+  have hmiss : ((X ×ˢ Y).filter fun p => ¬ H.Adj p.1 p.2).card = pathCount H x y := by
+    unfold pathCount
+    congr 1
+    ext p
+    simp only [X, Y, exclusiveNeighbors, Finset.mem_filter, Finset.mem_product,
+      Finset.mem_sdiff, Finset.mem_inter, Finset.mem_insert, H.mem_neighborFinset]
+    constructor
+    · rintro ⟨⟨⟨ha, ha'⟩, hb, hb'⟩, hn⟩
+      exact ⟨⟨⟨ha, not_or.mpr ⟨fun eq => hn (eq.symm ▸ hb), fun h => ha' h.2⟩⟩,
+        hb, not_or.mpr ⟨fun eq => hn (eq.symm ▸ ha.symm), fun h => hb' h.2⟩⟩, hn⟩
+    · rintro ⟨⟨⟨ha, ha'⟩, hb, hb'⟩, hn⟩
+      exact ⟨⟨⟨ha, fun h => ha' (Or.inr ⟨ha, h⟩)⟩,
+        hb, fun h => hb' (Or.inr ⟨hb, h⟩)⟩, hn⟩
+  have hpair : ((X ×ˢ Y).filter fun p => H.Adj p.1 p.2).card + pathCount H x y =
       X.card * Y.card := by
-    rw [← Finset.card_product]
+    rw [← hmiss, ← Finset.card_product]
     exact Finset.card_filter_add_card_filter_not _
-  have hInside : X.card * Y.card ≤ (internalEdges H B).card + pathCount H x y := by omega
-  have hI : a * b ≤ X.card * Y.card + 2 * D * c := by
-    have hx : X.card ≤ D := by omega
+  have hprod : (X.card + Y.card) * D ≤ D^2 + X.card * Y.card := by
+    have hprod' := Nat.mul_le_mul_left (D - X.card) hy
+    have hc : X.card + (D - X.card) = D := Nat.add_sub_of_le hx
     calc
-      a * b = X.card * Y.card + (X.card + b) * c := by nth_rw 1 [← hX]; rw [← hY]; ring
-      _ ≤ _ := by gcongr; omega
-  have hNum : D * (a + b) ≤ D ^ 2 + a * b := by
-    have hn := Nat.mul_sub_left_distrib (D - a) D b
-    have hn' := Nat.mul_sub_right_distrib D a D
-    have ha' : a + (D - a) = D := by omega
-    have hb' : b + (D - b) = D := by omega
-    nlinarith
-  have hBudget' : (closedConflictSet H e).card + (internalEdges H B).card ≤ D * (a + b) := by
-    apply hBudget.trans
-    simpa [mul_comm] using Nat.mul_le_mul_right D hB
-  change (closedConflictSet H e).card ≤ D ^ 2 + pathCount H x y + 2 * D * c
+      _ = X.card * D + (X.card + (D - X.card)) * Y.card := by rw [hc]; ring
+      _ = X.card * D + X.card * Y.card + (D - X.card) * Y.card := by ring
+      _ ≤ X.card * D + X.card * Y.card + (D - X.card) * D := Nat.add_le_add_left hprod' _
+      _ = (X.card + (D - X.card)) * D + X.card * Y.card := by ring
+      _ = _ := by rw [hc]; ring
+  have hbudget : (closedConflictSet H e).card + (internalEdges H B).card ≤ B.card * D :=
+    closedConflict_card_add_internal_le H e hD
+  rw [hSize, Nat.add_mul, Nat.mul_comm (commonCount H x y)] at hbudget
+  change (closedConflictSet H e).card ≤ _
   omega
 
 end EN
