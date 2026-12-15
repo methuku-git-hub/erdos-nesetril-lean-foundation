@@ -1,9 +1,10 @@
 module
-
 public import EN.Certificate.ReplayCompactKeys
 
 @[expose] public section
 
+/- EN.Certificate.ReplayCompact.Counts6Part019 -/
+section
 namespace EN.Certificate.ReplayCompact.Counts6
 
 def actions152 : List CompactAction := [
@@ -282,3 +283,792 @@ theorem partCheck19 : maskPart19.map (fun m =>
   simp only [maskPart19, countPart19, List.map_cons, List.map_nil, maskCount152, maskCount153, maskCount154, maskCount155]
 
 end EN.Certificate.ReplayCompact.Counts6
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part002 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount16 : (compactKeysOfMask (95 : ActiveMask 5)
+    (compactStabilizer (95 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount17 : (compactKeysOfMask (124 : ActiveMask 5)
+    (compactStabilizer (124 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions18 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 2, 4, 5, 3, 6], #[0, 1, 2, 5, 3, 4, 6]⟩, ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩, ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩, ⟨#[0, 1, 2, 4, 6, 3, 5], #[0, 1, 2, 5, 3, 6, 4]⟩,
+  ⟨#[0, 1, 2, 5, 4, 3, 6], #[0, 1, 2, 5, 4, 3, 6]⟩, ⟨#[0, 1, 2, 5, 4, 6, 3], #[0, 1, 2, 6, 4, 3, 5]⟩, ⟨#[0, 1, 2, 5, 3, 4, 6], #[0, 1, 2, 4, 5, 3, 6]⟩, ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩,
+  ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩, ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩, ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩, ⟨#[0, 1, 2, 6, 4, 3, 5], #[0, 1, 2, 5, 4, 6, 3]⟩,
+  ⟨#[0, 1, 2, 6, 5, 4, 3], #[0, 1, 2, 6, 5, 4, 3]⟩, ⟨#[0, 1, 2, 6, 5, 3, 4], #[0, 1, 2, 5, 6, 4, 3]⟩, ⟨#[0, 1, 2, 6, 3, 5, 4], #[0, 1, 2, 4, 6, 5, 3]⟩, ⟨#[0, 1, 2, 6, 3, 4, 5], #[0, 1, 2, 4, 5, 6, 3]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK18 : compactStabilizer (125 : ActiveMask 5) = actions18 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount18 : (compactKeysOfMask (125 : ActiveMask 5)
+    (compactStabilizer (125 : ActiveMask 5))).length = 7 := by
+  rw [actionsOK18]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions19 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 2, 4, 5, 3, 6], #[0, 1, 2, 5, 3, 4, 6]⟩, ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩, ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩, ⟨#[0, 1, 2, 4, 6, 3, 5], #[0, 1, 2, 5, 3, 6, 4]⟩,
+  ⟨#[0, 1, 2, 5, 4, 3, 6], #[0, 1, 2, 5, 4, 3, 6]⟩, ⟨#[0, 1, 2, 5, 4, 6, 3], #[0, 1, 2, 6, 4, 3, 5]⟩, ⟨#[0, 1, 2, 5, 3, 4, 6], #[0, 1, 2, 4, 5, 3, 6]⟩, ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩,
+  ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩, ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩, ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩, ⟨#[0, 1, 2, 6, 4, 3, 5], #[0, 1, 2, 5, 4, 6, 3]⟩,
+  ⟨#[0, 1, 2, 6, 5, 4, 3], #[0, 1, 2, 6, 5, 4, 3]⟩, ⟨#[0, 1, 2, 6, 5, 3, 4], #[0, 1, 2, 5, 6, 4, 3]⟩, ⟨#[0, 1, 2, 6, 3, 5, 4], #[0, 1, 2, 4, 6, 5, 3]⟩, ⟨#[0, 1, 2, 6, 3, 4, 5], #[0, 1, 2, 4, 5, 6, 3]⟩,
+  ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩, ⟨#[0, 2, 1, 3, 4, 6, 5], #[0, 2, 1, 3, 4, 6, 5]⟩, ⟨#[0, 2, 1, 3, 5, 4, 6], #[0, 2, 1, 3, 5, 4, 6]⟩, ⟨#[0, 2, 1, 3, 5, 6, 4], #[0, 2, 1, 3, 6, 4, 5]⟩,
+  ⟨#[0, 2, 1, 3, 6, 5, 4], #[0, 2, 1, 3, 6, 5, 4]⟩, ⟨#[0, 2, 1, 3, 6, 4, 5], #[0, 2, 1, 3, 5, 6, 4]⟩, ⟨#[0, 2, 1, 4, 3, 5, 6], #[0, 2, 1, 4, 3, 5, 6]⟩, ⟨#[0, 2, 1, 4, 3, 6, 5], #[0, 2, 1, 4, 3, 6, 5]⟩,
+  ⟨#[0, 2, 1, 4, 5, 3, 6], #[0, 2, 1, 5, 3, 4, 6]⟩, ⟨#[0, 2, 1, 4, 5, 6, 3], #[0, 2, 1, 6, 3, 4, 5]⟩, ⟨#[0, 2, 1, 4, 6, 5, 3], #[0, 2, 1, 6, 3, 5, 4]⟩, ⟨#[0, 2, 1, 4, 6, 3, 5], #[0, 2, 1, 5, 3, 6, 4]⟩,
+  ⟨#[0, 2, 1, 5, 4, 3, 6], #[0, 2, 1, 5, 4, 3, 6]⟩, ⟨#[0, 2, 1, 5, 4, 6, 3], #[0, 2, 1, 6, 4, 3, 5]⟩, ⟨#[0, 2, 1, 5, 3, 4, 6], #[0, 2, 1, 4, 5, 3, 6]⟩, ⟨#[0, 2, 1, 5, 3, 6, 4], #[0, 2, 1, 4, 6, 3, 5]⟩,
+  ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩, ⟨#[0, 2, 1, 5, 6, 4, 3], #[0, 2, 1, 6, 5, 3, 4]⟩, ⟨#[0, 2, 1, 6, 4, 5, 3], #[0, 2, 1, 6, 4, 5, 3]⟩, ⟨#[0, 2, 1, 6, 4, 3, 5], #[0, 2, 1, 5, 4, 6, 3]⟩,
+  ⟨#[0, 2, 1, 6, 5, 4, 3], #[0, 2, 1, 6, 5, 4, 3]⟩, ⟨#[0, 2, 1, 6, 5, 3, 4], #[0, 2, 1, 5, 6, 4, 3]⟩, ⟨#[0, 2, 1, 6, 3, 5, 4], #[0, 2, 1, 4, 6, 5, 3]⟩, ⟨#[0, 2, 1, 6, 3, 4, 5], #[0, 2, 1, 4, 5, 6, 3]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK19 : compactStabilizer (127 : ActiveMask 5) = actions19 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount19 : (compactKeysOfMask (127 : ActiveMask 5)
+    (compactStabilizer (127 : ActiveMask 5))).length = 8 := by
+  rw [actionsOK19]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount20 : (compactKeysOfMask (198 : ActiveMask 5)
+    (compactStabilizer (198 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount21 : (compactKeysOfMask (199 : ActiveMask 5)
+    (compactStabilizer (199 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount22 : (compactKeysOfMask (202 : ActiveMask 5)
+    (compactStabilizer (202 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount23 : (compactKeysOfMask (203 : ActiveMask 5)
+    (compactStabilizer (203 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+def maskPart2 : List (ActiveMask 5) := [95, 124, 125, 127, 198, 199, 202, 203]
+def countPart2 : List Nat := [0, 0, 7, 8, 0, 0, 0, 0]
+
+theorem partCheck2 : maskPart2.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart2 := by
+  simp only [maskPart2, countPart2, List.map_cons, List.map_nil, maskCount16, maskCount17, maskCount18, maskCount19, maskCount20, maskCount21, maskCount22, maskCount23]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part004 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount32 : (compactKeysOfMask (248 : ActiveMask 5)
+    (compactStabilizer (248 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions33 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩, ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK33 : compactStabilizer (249 : ActiveMask 5) = actions33 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount33 : (compactKeysOfMask (249 : ActiveMask 5)
+    (compactStabilizer (249 : ActiveMask 5))).length = 8 := by
+  rw [actionsOK33]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions34 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK34 : compactStabilizer (250 : ActiveMask 5) = actions34 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount34 : (compactKeysOfMask (250 : ActiveMask 5)
+    (compactStabilizer (250 : ActiveMask 5))).length = 11 := by
+  rw [actionsOK34]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions35 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK35 : compactStabilizer (251 : ActiveMask 5) = actions35 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount35 : (compactKeysOfMask (251 : ActiveMask 5)
+    (compactStabilizer (251 : ActiveMask 5))).length = 16 := by
+  rw [actionsOK35]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions36 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩, ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK36 : compactStabilizer (254 : ActiveMask 5) = actions36 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount36 : (compactKeysOfMask (254 : ActiveMask 5)
+    (compactStabilizer (254 : ActiveMask 5))).length = 10 := by
+  rw [actionsOK36]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions37 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩, ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK37 : compactStabilizer (255 : ActiveMask 5) = actions37 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount37 : (compactKeysOfMask (255 : ActiveMask 5)
+    (compactStabilizer (255 : ActiveMask 5))).length = 14 := by
+  rw [actionsOK37]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount38 : (compactKeysOfMask (462 : ActiveMask 5)
+    (compactStabilizer (462 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount39 : (compactKeysOfMask (463 : ActiveMask 5)
+    (compactStabilizer (463 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+def maskPart4 : List (ActiveMask 5) := [248, 249, 250, 251, 254, 255, 462, 463]
+def countPart4 : List Nat := [0, 8, 11, 16, 10, 14, 0, 0]
+
+theorem partCheck4 : maskPart4.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart4 := by
+  simp only [maskPart4, countPart4, List.map_cons, List.map_nil, maskCount32, maskCount33, maskCount34, maskCount35, maskCount36, maskCount37, maskCount38, maskCount39]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part005 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount40 : (compactKeysOfMask (470 : ActiveMask 5)
+    (compactStabilizer (470 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount41 : (compactKeysOfMask (471 : ActiveMask 5)
+    (compactStabilizer (471 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount42 : (compactKeysOfMask (478 : ActiveMask 5)
+    (compactStabilizer (478 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount43 : (compactKeysOfMask (479 : ActiveMask 5)
+    (compactStabilizer (479 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions44 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩, ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩, ⟨#[1, 0, 2, 6, 5, 4, 3], #[1, 0, 2, 6, 5, 4, 3]⟩, ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK44 : compactStabilizer (498 : ActiveMask 5) = actions44 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount44 : (compactKeysOfMask (498 : ActiveMask 5)
+    (compactStabilizer (498 : ActiveMask 5))).length = 7 := by
+  rw [actionsOK44]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions45 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩, ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩, ⟨#[1, 0, 2, 6, 5, 4, 3], #[1, 0, 2, 6, 5, 4, 3]⟩, ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK45 : compactStabilizer (499 : ActiveMask 5) = actions45 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount45 : (compactKeysOfMask (499 : ActiveMask 5)
+    (compactStabilizer (499 : ActiveMask 5))).length = 10 := by
+  rw [actionsOK45]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions46 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK46 : compactStabilizer (502 : ActiveMask 5) = actions46 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount46 : (compactKeysOfMask (502 : ActiveMask 5)
+    (compactStabilizer (502 : ActiveMask 5))).length = 14 := by
+  rw [actionsOK46]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions47 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK47 : compactStabilizer (503 : ActiveMask 5) = actions47 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount47 : (compactKeysOfMask (503 : ActiveMask 5)
+    (compactStabilizer (503 : ActiveMask 5))).length = 19 := by
+  rw [actionsOK47]
+  decide +kernel
+
+def maskPart5 : List (ActiveMask 5) := [470, 471, 478, 479, 498, 499, 502, 503]
+def countPart5 : List Nat := [0, 0, 0, 0, 7, 10, 14, 19]
+
+theorem partCheck5 : maskPart5.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart5 := by
+  simp only [maskPart5, countPart5, List.map_cons, List.map_nil, maskCount40, maskCount41, maskCount42, maskCount43, maskCount44, maskCount45, maskCount46, maskCount47]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part006 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions48 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK48 : compactStabilizer (510 : ActiveMask 5) = actions48 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount48 : (compactKeysOfMask (510 : ActiveMask 5)
+    (compactStabilizer (510 : ActiveMask 5))).length = 10 := by
+  rw [actionsOK48]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions49 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK49 : compactStabilizer (511 : ActiveMask 5) = actions49 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount49 : (compactKeysOfMask (511 : ActiveMask 5)
+    (compactStabilizer (511 : ActiveMask 5))).length = 14 := by
+  rw [actionsOK49]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount50 : (compactKeysOfMask (990 : ActiveMask 5)
+    (compactStabilizer (990 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount51 : (compactKeysOfMask (991 : ActiveMask 5)
+    (compactStabilizer (991 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions52 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK52 : compactStabilizer (1006 : ActiveMask 5) = actions52 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount52 : (compactKeysOfMask (1006 : ActiveMask 5)
+    (compactStabilizer (1006 : ActiveMask 5))).length = 8 := by
+  rw [actionsOK52]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions53 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK53 : compactStabilizer (1007 : ActiveMask 5) = actions53 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount53 : (compactKeysOfMask (1007 : ActiveMask 5)
+    (compactStabilizer (1007 : ActiveMask 5))).length = 11 := by
+  rw [actionsOK53]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions54 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 5, 3, 6], #[0, 1, 2, 5, 3, 4, 6]⟩,
+  ⟨#[0, 1, 2, 5, 4, 3, 6], #[0, 1, 2, 5, 4, 3, 6]⟩, ⟨#[0, 1, 2, 5, 3, 4, 6], #[0, 1, 2, 4, 5, 3, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩,
+  ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 5, 2, 6], #[0, 1, 5, 2, 3, 4, 6]⟩, ⟨#[0, 1, 3, 5, 4, 2, 6], #[0, 1, 5, 2, 4, 3, 6]⟩, ⟨#[0, 1, 3, 5, 2, 4, 6], #[0, 1, 4, 2, 5, 3, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 5, 2, 6], #[0, 1, 5, 3, 2, 4, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 5, 3, 6], #[0, 1, 3, 5, 2, 4, 6]⟩,
+  ⟨#[0, 1, 4, 5, 2, 3, 6], #[0, 1, 4, 5, 2, 3, 6]⟩, ⟨#[0, 1, 4, 5, 3, 2, 6], #[0, 1, 5, 4, 2, 3, 6]⟩, ⟨#[0, 1, 5, 3, 4, 2, 6], #[0, 1, 5, 3, 4, 2, 6]⟩, ⟨#[0, 1, 5, 3, 2, 4, 6], #[0, 1, 4, 3, 5, 2, 6]⟩,
+  ⟨#[0, 1, 5, 4, 3, 2, 6], #[0, 1, 5, 4, 3, 2, 6]⟩, ⟨#[0, 1, 5, 4, 2, 3, 6], #[0, 1, 4, 5, 3, 2, 6]⟩, ⟨#[0, 1, 5, 2, 4, 3, 6], #[0, 1, 3, 5, 4, 2, 6]⟩, ⟨#[0, 1, 5, 2, 3, 4, 6], #[0, 1, 3, 4, 5, 2, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK54 : compactStabilizer (1022 : ActiveMask 5) = actions54 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount54 : (compactKeysOfMask (1022 : ActiveMask 5)
+    (compactStabilizer (1022 : ActiveMask 5))).length = 9 := by
+  rw [actionsOK54]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions55 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 5, 3, 6], #[0, 1, 2, 5, 3, 4, 6]⟩,
+  ⟨#[0, 1, 2, 5, 4, 3, 6], #[0, 1, 2, 5, 4, 3, 6]⟩, ⟨#[0, 1, 2, 5, 3, 4, 6], #[0, 1, 2, 4, 5, 3, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩,
+  ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 5, 2, 6], #[0, 1, 5, 2, 3, 4, 6]⟩, ⟨#[0, 1, 3, 5, 4, 2, 6], #[0, 1, 5, 2, 4, 3, 6]⟩, ⟨#[0, 1, 3, 5, 2, 4, 6], #[0, 1, 4, 2, 5, 3, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 5, 2, 6], #[0, 1, 5, 3, 2, 4, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 5, 3, 6], #[0, 1, 3, 5, 2, 4, 6]⟩,
+  ⟨#[0, 1, 4, 5, 2, 3, 6], #[0, 1, 4, 5, 2, 3, 6]⟩, ⟨#[0, 1, 4, 5, 3, 2, 6], #[0, 1, 5, 4, 2, 3, 6]⟩, ⟨#[0, 1, 5, 3, 4, 2, 6], #[0, 1, 5, 3, 4, 2, 6]⟩, ⟨#[0, 1, 5, 3, 2, 4, 6], #[0, 1, 4, 3, 5, 2, 6]⟩,
+  ⟨#[0, 1, 5, 4, 3, 2, 6], #[0, 1, 5, 4, 3, 2, 6]⟩, ⟨#[0, 1, 5, 4, 2, 3, 6], #[0, 1, 4, 5, 3, 2, 6]⟩, ⟨#[0, 1, 5, 2, 4, 3, 6], #[0, 1, 3, 5, 4, 2, 6]⟩, ⟨#[0, 1, 5, 2, 3, 4, 6], #[0, 1, 3, 4, 5, 2, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK55 : compactStabilizer (1023 : ActiveMask 5) = actions55 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount55 : (compactKeysOfMask (1023 : ActiveMask 5)
+    (compactStabilizer (1023 : ActiveMask 5))).length = 13 := by
+  rw [actionsOK55]
+  decide +kernel
+
+def maskPart6 : List (ActiveMask 5) := [510, 511, 990, 991, 1006, 1007, 1022, 1023]
+def countPart6 : List Nat := [10, 14, 0, 0, 8, 11, 9, 13]
+
+theorem partCheck6 : maskPart6.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart6 := by
+  simp only [maskPart6, countPart6, List.map_cons, List.map_nil, maskCount48, maskCount49, maskCount50, maskCount51, maskCount52, maskCount53, maskCount54, maskCount55]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part007 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions56 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 2, 4, 5, 3, 6], #[0, 1, 2, 5, 3, 4, 6]⟩, ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩, ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩, ⟨#[0, 1, 2, 4, 6, 3, 5], #[0, 1, 2, 5, 3, 6, 4]⟩,
+  ⟨#[0, 1, 2, 5, 4, 3, 6], #[0, 1, 2, 5, 4, 3, 6]⟩, ⟨#[0, 1, 2, 5, 4, 6, 3], #[0, 1, 2, 6, 4, 3, 5]⟩, ⟨#[0, 1, 2, 5, 3, 4, 6], #[0, 1, 2, 4, 5, 3, 6]⟩, ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩,
+  ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩, ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩, ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩, ⟨#[0, 1, 2, 6, 4, 3, 5], #[0, 1, 2, 5, 4, 6, 3]⟩,
+  ⟨#[0, 1, 2, 6, 5, 4, 3], #[0, 1, 2, 6, 5, 4, 3]⟩, ⟨#[0, 1, 2, 6, 5, 3, 4], #[0, 1, 2, 5, 6, 4, 3]⟩, ⟨#[0, 1, 2, 6, 3, 5, 4], #[0, 1, 2, 4, 6, 5, 3]⟩, ⟨#[0, 1, 2, 6, 3, 4, 5], #[0, 1, 2, 4, 5, 6, 3]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩,
+  ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 4, 5, 2, 6], #[0, 1, 5, 2, 3, 4, 6]⟩, ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩, ⟨#[0, 1, 3, 4, 6, 5, 2], #[0, 1, 6, 2, 3, 5, 4]⟩, ⟨#[0, 1, 3, 4, 6, 2, 5], #[0, 1, 5, 2, 3, 6, 4]⟩,
+  ⟨#[0, 1, 3, 5, 4, 2, 6], #[0, 1, 5, 2, 4, 3, 6]⟩, ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩, ⟨#[0, 1, 3, 5, 2, 4, 6], #[0, 1, 4, 2, 5, 3, 6]⟩, ⟨#[0, 1, 3, 5, 2, 6, 4], #[0, 1, 4, 2, 6, 3, 5]⟩,
+  ⟨#[0, 1, 3, 5, 6, 2, 4], #[0, 1, 5, 2, 6, 3, 4]⟩, ⟨#[0, 1, 3, 5, 6, 4, 2], #[0, 1, 6, 2, 5, 3, 4]⟩, ⟨#[0, 1, 3, 6, 4, 5, 2], #[0, 1, 6, 2, 4, 5, 3]⟩, ⟨#[0, 1, 3, 6, 4, 2, 5], #[0, 1, 5, 2, 4, 6, 3]⟩,
+  ⟨#[0, 1, 3, 6, 5, 4, 2], #[0, 1, 6, 2, 5, 4, 3]⟩, ⟨#[0, 1, 3, 6, 5, 2, 4], #[0, 1, 5, 2, 6, 4, 3]⟩, ⟨#[0, 1, 3, 6, 2, 5, 4], #[0, 1, 4, 2, 6, 5, 3]⟩, ⟨#[0, 1, 3, 6, 2, 4, 5], #[0, 1, 4, 2, 5, 6, 3]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 3, 5, 2, 6], #[0, 1, 5, 3, 2, 4, 6]⟩, ⟨#[0, 1, 4, 3, 5, 6, 2], #[0, 1, 6, 3, 2, 4, 5]⟩,
+  ⟨#[0, 1, 4, 3, 6, 5, 2], #[0, 1, 6, 3, 2, 5, 4]⟩, ⟨#[0, 1, 4, 3, 6, 2, 5], #[0, 1, 5, 3, 2, 6, 4]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩,
+  ⟨#[0, 1, 4, 2, 5, 3, 6], #[0, 1, 3, 5, 2, 4, 6]⟩, ⟨#[0, 1, 4, 2, 5, 6, 3], #[0, 1, 3, 6, 2, 4, 5]⟩, ⟨#[0, 1, 4, 2, 6, 5, 3], #[0, 1, 3, 6, 2, 5, 4]⟩, ⟨#[0, 1, 4, 2, 6, 3, 5], #[0, 1, 3, 5, 2, 6, 4]⟩,
+  ⟨#[0, 1, 4, 5, 2, 3, 6], #[0, 1, 4, 5, 2, 3, 6]⟩, ⟨#[0, 1, 4, 5, 2, 6, 3], #[0, 1, 4, 6, 2, 3, 5]⟩, ⟨#[0, 1, 4, 5, 3, 2, 6], #[0, 1, 5, 4, 2, 3, 6]⟩, ⟨#[0, 1, 4, 5, 3, 6, 2], #[0, 1, 6, 4, 2, 3, 5]⟩,
+  ⟨#[0, 1, 4, 5, 6, 3, 2], #[0, 1, 6, 5, 2, 3, 4]⟩, ⟨#[0, 1, 4, 5, 6, 2, 3], #[0, 1, 5, 6, 2, 3, 4]⟩, ⟨#[0, 1, 4, 6, 2, 5, 3], #[0, 1, 4, 6, 2, 5, 3]⟩, ⟨#[0, 1, 4, 6, 2, 3, 5], #[0, 1, 4, 5, 2, 6, 3]⟩,
+  ⟨#[0, 1, 4, 6, 5, 2, 3], #[0, 1, 5, 6, 2, 4, 3]⟩, ⟨#[0, 1, 4, 6, 5, 3, 2], #[0, 1, 6, 5, 2, 4, 3]⟩, ⟨#[0, 1, 4, 6, 3, 5, 2], #[0, 1, 6, 4, 2, 5, 3]⟩, ⟨#[0, 1, 4, 6, 3, 2, 5], #[0, 1, 5, 4, 2, 6, 3]⟩,
+  ⟨#[0, 1, 5, 3, 4, 2, 6], #[0, 1, 5, 3, 4, 2, 6]⟩, ⟨#[0, 1, 5, 3, 4, 6, 2], #[0, 1, 6, 3, 4, 2, 5]⟩, ⟨#[0, 1, 5, 3, 2, 4, 6], #[0, 1, 4, 3, 5, 2, 6]⟩, ⟨#[0, 1, 5, 3, 2, 6, 4], #[0, 1, 4, 3, 6, 2, 5]⟩,
+  ⟨#[0, 1, 5, 3, 6, 2, 4], #[0, 1, 5, 3, 6, 2, 4]⟩, ⟨#[0, 1, 5, 3, 6, 4, 2], #[0, 1, 6, 3, 5, 2, 4]⟩, ⟨#[0, 1, 5, 4, 3, 2, 6], #[0, 1, 5, 4, 3, 2, 6]⟩, ⟨#[0, 1, 5, 4, 3, 6, 2], #[0, 1, 6, 4, 3, 2, 5]⟩,
+  ⟨#[0, 1, 5, 4, 2, 3, 6], #[0, 1, 4, 5, 3, 2, 6]⟩, ⟨#[0, 1, 5, 4, 2, 6, 3], #[0, 1, 4, 6, 3, 2, 5]⟩, ⟨#[0, 1, 5, 4, 6, 2, 3], #[0, 1, 5, 6, 3, 2, 4]⟩, ⟨#[0, 1, 5, 4, 6, 3, 2], #[0, 1, 6, 5, 3, 2, 4]⟩,
+  ⟨#[0, 1, 5, 2, 4, 3, 6], #[0, 1, 3, 5, 4, 2, 6]⟩, ⟨#[0, 1, 5, 2, 4, 6, 3], #[0, 1, 3, 6, 4, 2, 5]⟩, ⟨#[0, 1, 5, 2, 3, 4, 6], #[0, 1, 3, 4, 5, 2, 6]⟩, ⟨#[0, 1, 5, 2, 3, 6, 4], #[0, 1, 3, 4, 6, 2, 5]⟩,
+  ⟨#[0, 1, 5, 2, 6, 3, 4], #[0, 1, 3, 5, 6, 2, 4]⟩, ⟨#[0, 1, 5, 2, 6, 4, 3], #[0, 1, 3, 6, 5, 2, 4]⟩, ⟨#[0, 1, 5, 6, 4, 2, 3], #[0, 1, 5, 6, 4, 2, 3]⟩, ⟨#[0, 1, 5, 6, 4, 3, 2], #[0, 1, 6, 5, 4, 2, 3]⟩,
+  ⟨#[0, 1, 5, 6, 2, 4, 3], #[0, 1, 4, 6, 5, 2, 3]⟩, ⟨#[0, 1, 5, 6, 2, 3, 4], #[0, 1, 4, 5, 6, 2, 3]⟩, ⟨#[0, 1, 5, 6, 3, 2, 4], #[0, 1, 5, 4, 6, 2, 3]⟩, ⟨#[0, 1, 5, 6, 3, 4, 2], #[0, 1, 6, 4, 5, 2, 3]⟩,
+  ⟨#[0, 1, 6, 3, 4, 5, 2], #[0, 1, 6, 3, 4, 5, 2]⟩, ⟨#[0, 1, 6, 3, 4, 2, 5], #[0, 1, 5, 3, 4, 6, 2]⟩, ⟨#[0, 1, 6, 3, 5, 4, 2], #[0, 1, 6, 3, 5, 4, 2]⟩, ⟨#[0, 1, 6, 3, 5, 2, 4], #[0, 1, 5, 3, 6, 4, 2]⟩,
+  ⟨#[0, 1, 6, 3, 2, 5, 4], #[0, 1, 4, 3, 6, 5, 2]⟩, ⟨#[0, 1, 6, 3, 2, 4, 5], #[0, 1, 4, 3, 5, 6, 2]⟩, ⟨#[0, 1, 6, 4, 3, 5, 2], #[0, 1, 6, 4, 3, 5, 2]⟩, ⟨#[0, 1, 6, 4, 3, 2, 5], #[0, 1, 5, 4, 3, 6, 2]⟩,
+  ⟨#[0, 1, 6, 4, 5, 3, 2], #[0, 1, 6, 5, 3, 4, 2]⟩, ⟨#[0, 1, 6, 4, 5, 2, 3], #[0, 1, 5, 6, 3, 4, 2]⟩, ⟨#[0, 1, 6, 4, 2, 5, 3], #[0, 1, 4, 6, 3, 5, 2]⟩, ⟨#[0, 1, 6, 4, 2, 3, 5], #[0, 1, 4, 5, 3, 6, 2]⟩,
+  ⟨#[0, 1, 6, 5, 4, 3, 2], #[0, 1, 6, 5, 4, 3, 2]⟩, ⟨#[0, 1, 6, 5, 4, 2, 3], #[0, 1, 5, 6, 4, 3, 2]⟩, ⟨#[0, 1, 6, 5, 3, 4, 2], #[0, 1, 6, 4, 5, 3, 2]⟩, ⟨#[0, 1, 6, 5, 3, 2, 4], #[0, 1, 5, 4, 6, 3, 2]⟩,
+  ⟨#[0, 1, 6, 5, 2, 3, 4], #[0, 1, 4, 5, 6, 3, 2]⟩, ⟨#[0, 1, 6, 5, 2, 4, 3], #[0, 1, 4, 6, 5, 3, 2]⟩, ⟨#[0, 1, 6, 2, 4, 5, 3], #[0, 1, 3, 6, 4, 5, 2]⟩, ⟨#[0, 1, 6, 2, 4, 3, 5], #[0, 1, 3, 5, 4, 6, 2]⟩,
+  ⟨#[0, 1, 6, 2, 5, 4, 3], #[0, 1, 3, 6, 5, 4, 2]⟩, ⟨#[0, 1, 6, 2, 5, 3, 4], #[0, 1, 3, 5, 6, 4, 2]⟩, ⟨#[0, 1, 6, 2, 3, 5, 4], #[0, 1, 3, 4, 6, 5, 2]⟩, ⟨#[0, 1, 6, 2, 3, 4, 5], #[0, 1, 3, 4, 5, 6, 2]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 3, 5, 4, 6], #[1, 0, 2, 3, 5, 4, 6]⟩, ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩,
+  ⟨#[1, 0, 2, 3, 6, 5, 4], #[1, 0, 2, 3, 6, 5, 4]⟩, ⟨#[1, 0, 2, 3, 6, 4, 5], #[1, 0, 2, 3, 5, 6, 4]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 2, 4, 5, 3, 6], #[1, 0, 2, 5, 3, 4, 6]⟩, ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩, ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩, ⟨#[1, 0, 2, 4, 6, 3, 5], #[1, 0, 2, 5, 3, 6, 4]⟩,
+  ⟨#[1, 0, 2, 5, 4, 3, 6], #[1, 0, 2, 5, 4, 3, 6]⟩, ⟨#[1, 0, 2, 5, 4, 6, 3], #[1, 0, 2, 6, 4, 3, 5]⟩, ⟨#[1, 0, 2, 5, 3, 4, 6], #[1, 0, 2, 4, 5, 3, 6]⟩, ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩,
+  ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩, ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩, ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩, ⟨#[1, 0, 2, 6, 4, 3, 5], #[1, 0, 2, 5, 4, 6, 3]⟩,
+  ⟨#[1, 0, 2, 6, 5, 4, 3], #[1, 0, 2, 6, 5, 4, 3]⟩, ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩, ⟨#[1, 0, 2, 6, 3, 5, 4], #[1, 0, 2, 4, 6, 5, 3]⟩, ⟨#[1, 0, 2, 6, 3, 4, 5], #[1, 0, 2, 4, 5, 6, 3]⟩,
+  ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 2, 5, 4, 6], #[1, 0, 3, 2, 5, 4, 6]⟩, ⟨#[1, 0, 3, 2, 5, 6, 4], #[1, 0, 3, 2, 6, 4, 5]⟩,
+  ⟨#[1, 0, 3, 2, 6, 5, 4], #[1, 0, 3, 2, 6, 5, 4]⟩, ⟨#[1, 0, 3, 2, 6, 4, 5], #[1, 0, 3, 2, 5, 6, 4]⟩, ⟨#[1, 0, 3, 4, 2, 5, 6], #[1, 0, 4, 2, 3, 5, 6]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 4, 5, 2, 6], #[1, 0, 5, 2, 3, 4, 6]⟩, ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩, ⟨#[1, 0, 3, 4, 6, 5, 2], #[1, 0, 6, 2, 3, 5, 4]⟩, ⟨#[1, 0, 3, 4, 6, 2, 5], #[1, 0, 5, 2, 3, 6, 4]⟩,
+  ⟨#[1, 0, 3, 5, 4, 2, 6], #[1, 0, 5, 2, 4, 3, 6]⟩, ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩, ⟨#[1, 0, 3, 5, 2, 4, 6], #[1, 0, 4, 2, 5, 3, 6]⟩, ⟨#[1, 0, 3, 5, 2, 6, 4], #[1, 0, 4, 2, 6, 3, 5]⟩,
+  ⟨#[1, 0, 3, 5, 6, 2, 4], #[1, 0, 5, 2, 6, 3, 4]⟩, ⟨#[1, 0, 3, 5, 6, 4, 2], #[1, 0, 6, 2, 5, 3, 4]⟩, ⟨#[1, 0, 3, 6, 4, 5, 2], #[1, 0, 6, 2, 4, 5, 3]⟩, ⟨#[1, 0, 3, 6, 4, 2, 5], #[1, 0, 5, 2, 4, 6, 3]⟩,
+  ⟨#[1, 0, 3, 6, 5, 4, 2], #[1, 0, 6, 2, 5, 4, 3]⟩, ⟨#[1, 0, 3, 6, 5, 2, 4], #[1, 0, 5, 2, 6, 4, 3]⟩, ⟨#[1, 0, 3, 6, 2, 5, 4], #[1, 0, 4, 2, 6, 5, 3]⟩, ⟨#[1, 0, 3, 6, 2, 4, 5], #[1, 0, 4, 2, 5, 6, 3]⟩,
+  ⟨#[1, 0, 4, 3, 2, 5, 6], #[1, 0, 4, 3, 2, 5, 6]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 3, 5, 2, 6], #[1, 0, 5, 3, 2, 4, 6]⟩, ⟨#[1, 0, 4, 3, 5, 6, 2], #[1, 0, 6, 3, 2, 4, 5]⟩,
+  ⟨#[1, 0, 4, 3, 6, 5, 2], #[1, 0, 6, 3, 2, 5, 4]⟩, ⟨#[1, 0, 4, 3, 6, 2, 5], #[1, 0, 5, 3, 2, 6, 4]⟩, ⟨#[1, 0, 4, 2, 3, 5, 6], #[1, 0, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩,
+  ⟨#[1, 0, 4, 2, 5, 3, 6], #[1, 0, 3, 5, 2, 4, 6]⟩, ⟨#[1, 0, 4, 2, 5, 6, 3], #[1, 0, 3, 6, 2, 4, 5]⟩, ⟨#[1, 0, 4, 2, 6, 5, 3], #[1, 0, 3, 6, 2, 5, 4]⟩, ⟨#[1, 0, 4, 2, 6, 3, 5], #[1, 0, 3, 5, 2, 6, 4]⟩,
+  ⟨#[1, 0, 4, 5, 2, 3, 6], #[1, 0, 4, 5, 2, 3, 6]⟩, ⟨#[1, 0, 4, 5, 2, 6, 3], #[1, 0, 4, 6, 2, 3, 5]⟩, ⟨#[1, 0, 4, 5, 3, 2, 6], #[1, 0, 5, 4, 2, 3, 6]⟩, ⟨#[1, 0, 4, 5, 3, 6, 2], #[1, 0, 6, 4, 2, 3, 5]⟩,
+  ⟨#[1, 0, 4, 5, 6, 3, 2], #[1, 0, 6, 5, 2, 3, 4]⟩, ⟨#[1, 0, 4, 5, 6, 2, 3], #[1, 0, 5, 6, 2, 3, 4]⟩, ⟨#[1, 0, 4, 6, 2, 5, 3], #[1, 0, 4, 6, 2, 5, 3]⟩, ⟨#[1, 0, 4, 6, 2, 3, 5], #[1, 0, 4, 5, 2, 6, 3]⟩,
+  ⟨#[1, 0, 4, 6, 5, 2, 3], #[1, 0, 5, 6, 2, 4, 3]⟩, ⟨#[1, 0, 4, 6, 5, 3, 2], #[1, 0, 6, 5, 2, 4, 3]⟩, ⟨#[1, 0, 4, 6, 3, 5, 2], #[1, 0, 6, 4, 2, 5, 3]⟩, ⟨#[1, 0, 4, 6, 3, 2, 5], #[1, 0, 5, 4, 2, 6, 3]⟩,
+  ⟨#[1, 0, 5, 3, 4, 2, 6], #[1, 0, 5, 3, 4, 2, 6]⟩, ⟨#[1, 0, 5, 3, 4, 6, 2], #[1, 0, 6, 3, 4, 2, 5]⟩, ⟨#[1, 0, 5, 3, 2, 4, 6], #[1, 0, 4, 3, 5, 2, 6]⟩, ⟨#[1, 0, 5, 3, 2, 6, 4], #[1, 0, 4, 3, 6, 2, 5]⟩,
+  ⟨#[1, 0, 5, 3, 6, 2, 4], #[1, 0, 5, 3, 6, 2, 4]⟩, ⟨#[1, 0, 5, 3, 6, 4, 2], #[1, 0, 6, 3, 5, 2, 4]⟩, ⟨#[1, 0, 5, 4, 3, 2, 6], #[1, 0, 5, 4, 3, 2, 6]⟩, ⟨#[1, 0, 5, 4, 3, 6, 2], #[1, 0, 6, 4, 3, 2, 5]⟩,
+  ⟨#[1, 0, 5, 4, 2, 3, 6], #[1, 0, 4, 5, 3, 2, 6]⟩, ⟨#[1, 0, 5, 4, 2, 6, 3], #[1, 0, 4, 6, 3, 2, 5]⟩, ⟨#[1, 0, 5, 4, 6, 2, 3], #[1, 0, 5, 6, 3, 2, 4]⟩, ⟨#[1, 0, 5, 4, 6, 3, 2], #[1, 0, 6, 5, 3, 2, 4]⟩,
+  ⟨#[1, 0, 5, 2, 4, 3, 6], #[1, 0, 3, 5, 4, 2, 6]⟩, ⟨#[1, 0, 5, 2, 4, 6, 3], #[1, 0, 3, 6, 4, 2, 5]⟩, ⟨#[1, 0, 5, 2, 3, 4, 6], #[1, 0, 3, 4, 5, 2, 6]⟩, ⟨#[1, 0, 5, 2, 3, 6, 4], #[1, 0, 3, 4, 6, 2, 5]⟩,
+  ⟨#[1, 0, 5, 2, 6, 3, 4], #[1, 0, 3, 5, 6, 2, 4]⟩, ⟨#[1, 0, 5, 2, 6, 4, 3], #[1, 0, 3, 6, 5, 2, 4]⟩, ⟨#[1, 0, 5, 6, 4, 2, 3], #[1, 0, 5, 6, 4, 2, 3]⟩, ⟨#[1, 0, 5, 6, 4, 3, 2], #[1, 0, 6, 5, 4, 2, 3]⟩,
+  ⟨#[1, 0, 5, 6, 2, 4, 3], #[1, 0, 4, 6, 5, 2, 3]⟩, ⟨#[1, 0, 5, 6, 2, 3, 4], #[1, 0, 4, 5, 6, 2, 3]⟩, ⟨#[1, 0, 5, 6, 3, 2, 4], #[1, 0, 5, 4, 6, 2, 3]⟩, ⟨#[1, 0, 5, 6, 3, 4, 2], #[1, 0, 6, 4, 5, 2, 3]⟩,
+  ⟨#[1, 0, 6, 3, 4, 5, 2], #[1, 0, 6, 3, 4, 5, 2]⟩, ⟨#[1, 0, 6, 3, 4, 2, 5], #[1, 0, 5, 3, 4, 6, 2]⟩, ⟨#[1, 0, 6, 3, 5, 4, 2], #[1, 0, 6, 3, 5, 4, 2]⟩, ⟨#[1, 0, 6, 3, 5, 2, 4], #[1, 0, 5, 3, 6, 4, 2]⟩,
+  ⟨#[1, 0, 6, 3, 2, 5, 4], #[1, 0, 4, 3, 6, 5, 2]⟩, ⟨#[1, 0, 6, 3, 2, 4, 5], #[1, 0, 4, 3, 5, 6, 2]⟩, ⟨#[1, 0, 6, 4, 3, 5, 2], #[1, 0, 6, 4, 3, 5, 2]⟩, ⟨#[1, 0, 6, 4, 3, 2, 5], #[1, 0, 5, 4, 3, 6, 2]⟩,
+  ⟨#[1, 0, 6, 4, 5, 3, 2], #[1, 0, 6, 5, 3, 4, 2]⟩, ⟨#[1, 0, 6, 4, 5, 2, 3], #[1, 0, 5, 6, 3, 4, 2]⟩, ⟨#[1, 0, 6, 4, 2, 5, 3], #[1, 0, 4, 6, 3, 5, 2]⟩, ⟨#[1, 0, 6, 4, 2, 3, 5], #[1, 0, 4, 5, 3, 6, 2]⟩,
+  ⟨#[1, 0, 6, 5, 4, 3, 2], #[1, 0, 6, 5, 4, 3, 2]⟩, ⟨#[1, 0, 6, 5, 4, 2, 3], #[1, 0, 5, 6, 4, 3, 2]⟩, ⟨#[1, 0, 6, 5, 3, 4, 2], #[1, 0, 6, 4, 5, 3, 2]⟩, ⟨#[1, 0, 6, 5, 3, 2, 4], #[1, 0, 5, 4, 6, 3, 2]⟩,
+  ⟨#[1, 0, 6, 5, 2, 3, 4], #[1, 0, 4, 5, 6, 3, 2]⟩, ⟨#[1, 0, 6, 5, 2, 4, 3], #[1, 0, 4, 6, 5, 3, 2]⟩, ⟨#[1, 0, 6, 2, 4, 5, 3], #[1, 0, 3, 6, 4, 5, 2]⟩, ⟨#[1, 0, 6, 2, 4, 3, 5], #[1, 0, 3, 5, 4, 6, 2]⟩,
+  ⟨#[1, 0, 6, 2, 5, 4, 3], #[1, 0, 3, 6, 5, 4, 2]⟩, ⟨#[1, 0, 6, 2, 5, 3, 4], #[1, 0, 3, 5, 6, 4, 2]⟩, ⟨#[1, 0, 6, 2, 3, 5, 4], #[1, 0, 3, 4, 6, 5, 2]⟩, ⟨#[1, 0, 6, 2, 3, 4, 5], #[1, 0, 3, 4, 5, 6, 2]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK56 : compactStabilizer (2046 : ActiveMask 5) = actions56 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount56 : (compactKeysOfMask (2046 : ActiveMask 5)
+    (compactStabilizer (2046 : ActiveMask 5))).length = 4 := by
+  rw [actionsOK56]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions57 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 2, 4, 5, 3, 6], #[0, 1, 2, 5, 3, 4, 6]⟩, ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩, ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩, ⟨#[0, 1, 2, 4, 6, 3, 5], #[0, 1, 2, 5, 3, 6, 4]⟩,
+  ⟨#[0, 1, 2, 5, 4, 3, 6], #[0, 1, 2, 5, 4, 3, 6]⟩, ⟨#[0, 1, 2, 5, 4, 6, 3], #[0, 1, 2, 6, 4, 3, 5]⟩, ⟨#[0, 1, 2, 5, 3, 4, 6], #[0, 1, 2, 4, 5, 3, 6]⟩, ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩,
+  ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩, ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩, ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩, ⟨#[0, 1, 2, 6, 4, 3, 5], #[0, 1, 2, 5, 4, 6, 3]⟩,
+  ⟨#[0, 1, 2, 6, 5, 4, 3], #[0, 1, 2, 6, 5, 4, 3]⟩, ⟨#[0, 1, 2, 6, 5, 3, 4], #[0, 1, 2, 5, 6, 4, 3]⟩, ⟨#[0, 1, 2, 6, 3, 5, 4], #[0, 1, 2, 4, 6, 5, 3]⟩, ⟨#[0, 1, 2, 6, 3, 4, 5], #[0, 1, 2, 4, 5, 6, 3]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩,
+  ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 4, 5, 2, 6], #[0, 1, 5, 2, 3, 4, 6]⟩, ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩, ⟨#[0, 1, 3, 4, 6, 5, 2], #[0, 1, 6, 2, 3, 5, 4]⟩, ⟨#[0, 1, 3, 4, 6, 2, 5], #[0, 1, 5, 2, 3, 6, 4]⟩,
+  ⟨#[0, 1, 3, 5, 4, 2, 6], #[0, 1, 5, 2, 4, 3, 6]⟩, ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩, ⟨#[0, 1, 3, 5, 2, 4, 6], #[0, 1, 4, 2, 5, 3, 6]⟩, ⟨#[0, 1, 3, 5, 2, 6, 4], #[0, 1, 4, 2, 6, 3, 5]⟩,
+  ⟨#[0, 1, 3, 5, 6, 2, 4], #[0, 1, 5, 2, 6, 3, 4]⟩, ⟨#[0, 1, 3, 5, 6, 4, 2], #[0, 1, 6, 2, 5, 3, 4]⟩, ⟨#[0, 1, 3, 6, 4, 5, 2], #[0, 1, 6, 2, 4, 5, 3]⟩, ⟨#[0, 1, 3, 6, 4, 2, 5], #[0, 1, 5, 2, 4, 6, 3]⟩,
+  ⟨#[0, 1, 3, 6, 5, 4, 2], #[0, 1, 6, 2, 5, 4, 3]⟩, ⟨#[0, 1, 3, 6, 5, 2, 4], #[0, 1, 5, 2, 6, 4, 3]⟩, ⟨#[0, 1, 3, 6, 2, 5, 4], #[0, 1, 4, 2, 6, 5, 3]⟩, ⟨#[0, 1, 3, 6, 2, 4, 5], #[0, 1, 4, 2, 5, 6, 3]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 3, 5, 2, 6], #[0, 1, 5, 3, 2, 4, 6]⟩, ⟨#[0, 1, 4, 3, 5, 6, 2], #[0, 1, 6, 3, 2, 4, 5]⟩,
+  ⟨#[0, 1, 4, 3, 6, 5, 2], #[0, 1, 6, 3, 2, 5, 4]⟩, ⟨#[0, 1, 4, 3, 6, 2, 5], #[0, 1, 5, 3, 2, 6, 4]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩,
+  ⟨#[0, 1, 4, 2, 5, 3, 6], #[0, 1, 3, 5, 2, 4, 6]⟩, ⟨#[0, 1, 4, 2, 5, 6, 3], #[0, 1, 3, 6, 2, 4, 5]⟩, ⟨#[0, 1, 4, 2, 6, 5, 3], #[0, 1, 3, 6, 2, 5, 4]⟩, ⟨#[0, 1, 4, 2, 6, 3, 5], #[0, 1, 3, 5, 2, 6, 4]⟩,
+  ⟨#[0, 1, 4, 5, 2, 3, 6], #[0, 1, 4, 5, 2, 3, 6]⟩, ⟨#[0, 1, 4, 5, 2, 6, 3], #[0, 1, 4, 6, 2, 3, 5]⟩, ⟨#[0, 1, 4, 5, 3, 2, 6], #[0, 1, 5, 4, 2, 3, 6]⟩, ⟨#[0, 1, 4, 5, 3, 6, 2], #[0, 1, 6, 4, 2, 3, 5]⟩,
+  ⟨#[0, 1, 4, 5, 6, 3, 2], #[0, 1, 6, 5, 2, 3, 4]⟩, ⟨#[0, 1, 4, 5, 6, 2, 3], #[0, 1, 5, 6, 2, 3, 4]⟩, ⟨#[0, 1, 4, 6, 2, 5, 3], #[0, 1, 4, 6, 2, 5, 3]⟩, ⟨#[0, 1, 4, 6, 2, 3, 5], #[0, 1, 4, 5, 2, 6, 3]⟩,
+  ⟨#[0, 1, 4, 6, 5, 2, 3], #[0, 1, 5, 6, 2, 4, 3]⟩, ⟨#[0, 1, 4, 6, 5, 3, 2], #[0, 1, 6, 5, 2, 4, 3]⟩, ⟨#[0, 1, 4, 6, 3, 5, 2], #[0, 1, 6, 4, 2, 5, 3]⟩, ⟨#[0, 1, 4, 6, 3, 2, 5], #[0, 1, 5, 4, 2, 6, 3]⟩,
+  ⟨#[0, 1, 5, 3, 4, 2, 6], #[0, 1, 5, 3, 4, 2, 6]⟩, ⟨#[0, 1, 5, 3, 4, 6, 2], #[0, 1, 6, 3, 4, 2, 5]⟩, ⟨#[0, 1, 5, 3, 2, 4, 6], #[0, 1, 4, 3, 5, 2, 6]⟩, ⟨#[0, 1, 5, 3, 2, 6, 4], #[0, 1, 4, 3, 6, 2, 5]⟩,
+  ⟨#[0, 1, 5, 3, 6, 2, 4], #[0, 1, 5, 3, 6, 2, 4]⟩, ⟨#[0, 1, 5, 3, 6, 4, 2], #[0, 1, 6, 3, 5, 2, 4]⟩, ⟨#[0, 1, 5, 4, 3, 2, 6], #[0, 1, 5, 4, 3, 2, 6]⟩, ⟨#[0, 1, 5, 4, 3, 6, 2], #[0, 1, 6, 4, 3, 2, 5]⟩,
+  ⟨#[0, 1, 5, 4, 2, 3, 6], #[0, 1, 4, 5, 3, 2, 6]⟩, ⟨#[0, 1, 5, 4, 2, 6, 3], #[0, 1, 4, 6, 3, 2, 5]⟩, ⟨#[0, 1, 5, 4, 6, 2, 3], #[0, 1, 5, 6, 3, 2, 4]⟩, ⟨#[0, 1, 5, 4, 6, 3, 2], #[0, 1, 6, 5, 3, 2, 4]⟩,
+  ⟨#[0, 1, 5, 2, 4, 3, 6], #[0, 1, 3, 5, 4, 2, 6]⟩, ⟨#[0, 1, 5, 2, 4, 6, 3], #[0, 1, 3, 6, 4, 2, 5]⟩, ⟨#[0, 1, 5, 2, 3, 4, 6], #[0, 1, 3, 4, 5, 2, 6]⟩, ⟨#[0, 1, 5, 2, 3, 6, 4], #[0, 1, 3, 4, 6, 2, 5]⟩,
+  ⟨#[0, 1, 5, 2, 6, 3, 4], #[0, 1, 3, 5, 6, 2, 4]⟩, ⟨#[0, 1, 5, 2, 6, 4, 3], #[0, 1, 3, 6, 5, 2, 4]⟩, ⟨#[0, 1, 5, 6, 4, 2, 3], #[0, 1, 5, 6, 4, 2, 3]⟩, ⟨#[0, 1, 5, 6, 4, 3, 2], #[0, 1, 6, 5, 4, 2, 3]⟩,
+  ⟨#[0, 1, 5, 6, 2, 4, 3], #[0, 1, 4, 6, 5, 2, 3]⟩, ⟨#[0, 1, 5, 6, 2, 3, 4], #[0, 1, 4, 5, 6, 2, 3]⟩, ⟨#[0, 1, 5, 6, 3, 2, 4], #[0, 1, 5, 4, 6, 2, 3]⟩, ⟨#[0, 1, 5, 6, 3, 4, 2], #[0, 1, 6, 4, 5, 2, 3]⟩,
+  ⟨#[0, 1, 6, 3, 4, 5, 2], #[0, 1, 6, 3, 4, 5, 2]⟩, ⟨#[0, 1, 6, 3, 4, 2, 5], #[0, 1, 5, 3, 4, 6, 2]⟩, ⟨#[0, 1, 6, 3, 5, 4, 2], #[0, 1, 6, 3, 5, 4, 2]⟩, ⟨#[0, 1, 6, 3, 5, 2, 4], #[0, 1, 5, 3, 6, 4, 2]⟩,
+  ⟨#[0, 1, 6, 3, 2, 5, 4], #[0, 1, 4, 3, 6, 5, 2]⟩, ⟨#[0, 1, 6, 3, 2, 4, 5], #[0, 1, 4, 3, 5, 6, 2]⟩, ⟨#[0, 1, 6, 4, 3, 5, 2], #[0, 1, 6, 4, 3, 5, 2]⟩, ⟨#[0, 1, 6, 4, 3, 2, 5], #[0, 1, 5, 4, 3, 6, 2]⟩,
+  ⟨#[0, 1, 6, 4, 5, 3, 2], #[0, 1, 6, 5, 3, 4, 2]⟩, ⟨#[0, 1, 6, 4, 5, 2, 3], #[0, 1, 5, 6, 3, 4, 2]⟩, ⟨#[0, 1, 6, 4, 2, 5, 3], #[0, 1, 4, 6, 3, 5, 2]⟩, ⟨#[0, 1, 6, 4, 2, 3, 5], #[0, 1, 4, 5, 3, 6, 2]⟩,
+  ⟨#[0, 1, 6, 5, 4, 3, 2], #[0, 1, 6, 5, 4, 3, 2]⟩, ⟨#[0, 1, 6, 5, 4, 2, 3], #[0, 1, 5, 6, 4, 3, 2]⟩, ⟨#[0, 1, 6, 5, 3, 4, 2], #[0, 1, 6, 4, 5, 3, 2]⟩, ⟨#[0, 1, 6, 5, 3, 2, 4], #[0, 1, 5, 4, 6, 3, 2]⟩,
+  ⟨#[0, 1, 6, 5, 2, 3, 4], #[0, 1, 4, 5, 6, 3, 2]⟩, ⟨#[0, 1, 6, 5, 2, 4, 3], #[0, 1, 4, 6, 5, 3, 2]⟩, ⟨#[0, 1, 6, 2, 4, 5, 3], #[0, 1, 3, 6, 4, 5, 2]⟩, ⟨#[0, 1, 6, 2, 4, 3, 5], #[0, 1, 3, 5, 4, 6, 2]⟩,
+  ⟨#[0, 1, 6, 2, 5, 4, 3], #[0, 1, 3, 6, 5, 4, 2]⟩, ⟨#[0, 1, 6, 2, 5, 3, 4], #[0, 1, 3, 5, 6, 4, 2]⟩, ⟨#[0, 1, 6, 2, 3, 5, 4], #[0, 1, 3, 4, 6, 5, 2]⟩, ⟨#[0, 1, 6, 2, 3, 4, 5], #[0, 1, 3, 4, 5, 6, 2]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 3, 5, 4, 6], #[1, 0, 2, 3, 5, 4, 6]⟩, ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩,
+  ⟨#[1, 0, 2, 3, 6, 5, 4], #[1, 0, 2, 3, 6, 5, 4]⟩, ⟨#[1, 0, 2, 3, 6, 4, 5], #[1, 0, 2, 3, 5, 6, 4]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 2, 4, 5, 3, 6], #[1, 0, 2, 5, 3, 4, 6]⟩, ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩, ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩, ⟨#[1, 0, 2, 4, 6, 3, 5], #[1, 0, 2, 5, 3, 6, 4]⟩,
+  ⟨#[1, 0, 2, 5, 4, 3, 6], #[1, 0, 2, 5, 4, 3, 6]⟩, ⟨#[1, 0, 2, 5, 4, 6, 3], #[1, 0, 2, 6, 4, 3, 5]⟩, ⟨#[1, 0, 2, 5, 3, 4, 6], #[1, 0, 2, 4, 5, 3, 6]⟩, ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩,
+  ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩, ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩, ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩, ⟨#[1, 0, 2, 6, 4, 3, 5], #[1, 0, 2, 5, 4, 6, 3]⟩,
+  ⟨#[1, 0, 2, 6, 5, 4, 3], #[1, 0, 2, 6, 5, 4, 3]⟩, ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩, ⟨#[1, 0, 2, 6, 3, 5, 4], #[1, 0, 2, 4, 6, 5, 3]⟩, ⟨#[1, 0, 2, 6, 3, 4, 5], #[1, 0, 2, 4, 5, 6, 3]⟩,
+  ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 2, 5, 4, 6], #[1, 0, 3, 2, 5, 4, 6]⟩, ⟨#[1, 0, 3, 2, 5, 6, 4], #[1, 0, 3, 2, 6, 4, 5]⟩,
+  ⟨#[1, 0, 3, 2, 6, 5, 4], #[1, 0, 3, 2, 6, 5, 4]⟩, ⟨#[1, 0, 3, 2, 6, 4, 5], #[1, 0, 3, 2, 5, 6, 4]⟩, ⟨#[1, 0, 3, 4, 2, 5, 6], #[1, 0, 4, 2, 3, 5, 6]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 4, 5, 2, 6], #[1, 0, 5, 2, 3, 4, 6]⟩, ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩, ⟨#[1, 0, 3, 4, 6, 5, 2], #[1, 0, 6, 2, 3, 5, 4]⟩, ⟨#[1, 0, 3, 4, 6, 2, 5], #[1, 0, 5, 2, 3, 6, 4]⟩,
+  ⟨#[1, 0, 3, 5, 4, 2, 6], #[1, 0, 5, 2, 4, 3, 6]⟩, ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩, ⟨#[1, 0, 3, 5, 2, 4, 6], #[1, 0, 4, 2, 5, 3, 6]⟩, ⟨#[1, 0, 3, 5, 2, 6, 4], #[1, 0, 4, 2, 6, 3, 5]⟩,
+  ⟨#[1, 0, 3, 5, 6, 2, 4], #[1, 0, 5, 2, 6, 3, 4]⟩, ⟨#[1, 0, 3, 5, 6, 4, 2], #[1, 0, 6, 2, 5, 3, 4]⟩, ⟨#[1, 0, 3, 6, 4, 5, 2], #[1, 0, 6, 2, 4, 5, 3]⟩, ⟨#[1, 0, 3, 6, 4, 2, 5], #[1, 0, 5, 2, 4, 6, 3]⟩,
+  ⟨#[1, 0, 3, 6, 5, 4, 2], #[1, 0, 6, 2, 5, 4, 3]⟩, ⟨#[1, 0, 3, 6, 5, 2, 4], #[1, 0, 5, 2, 6, 4, 3]⟩, ⟨#[1, 0, 3, 6, 2, 5, 4], #[1, 0, 4, 2, 6, 5, 3]⟩, ⟨#[1, 0, 3, 6, 2, 4, 5], #[1, 0, 4, 2, 5, 6, 3]⟩,
+  ⟨#[1, 0, 4, 3, 2, 5, 6], #[1, 0, 4, 3, 2, 5, 6]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 3, 5, 2, 6], #[1, 0, 5, 3, 2, 4, 6]⟩, ⟨#[1, 0, 4, 3, 5, 6, 2], #[1, 0, 6, 3, 2, 4, 5]⟩,
+  ⟨#[1, 0, 4, 3, 6, 5, 2], #[1, 0, 6, 3, 2, 5, 4]⟩, ⟨#[1, 0, 4, 3, 6, 2, 5], #[1, 0, 5, 3, 2, 6, 4]⟩, ⟨#[1, 0, 4, 2, 3, 5, 6], #[1, 0, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩,
+  ⟨#[1, 0, 4, 2, 5, 3, 6], #[1, 0, 3, 5, 2, 4, 6]⟩, ⟨#[1, 0, 4, 2, 5, 6, 3], #[1, 0, 3, 6, 2, 4, 5]⟩, ⟨#[1, 0, 4, 2, 6, 5, 3], #[1, 0, 3, 6, 2, 5, 4]⟩, ⟨#[1, 0, 4, 2, 6, 3, 5], #[1, 0, 3, 5, 2, 6, 4]⟩,
+  ⟨#[1, 0, 4, 5, 2, 3, 6], #[1, 0, 4, 5, 2, 3, 6]⟩, ⟨#[1, 0, 4, 5, 2, 6, 3], #[1, 0, 4, 6, 2, 3, 5]⟩, ⟨#[1, 0, 4, 5, 3, 2, 6], #[1, 0, 5, 4, 2, 3, 6]⟩, ⟨#[1, 0, 4, 5, 3, 6, 2], #[1, 0, 6, 4, 2, 3, 5]⟩,
+  ⟨#[1, 0, 4, 5, 6, 3, 2], #[1, 0, 6, 5, 2, 3, 4]⟩, ⟨#[1, 0, 4, 5, 6, 2, 3], #[1, 0, 5, 6, 2, 3, 4]⟩, ⟨#[1, 0, 4, 6, 2, 5, 3], #[1, 0, 4, 6, 2, 5, 3]⟩, ⟨#[1, 0, 4, 6, 2, 3, 5], #[1, 0, 4, 5, 2, 6, 3]⟩,
+  ⟨#[1, 0, 4, 6, 5, 2, 3], #[1, 0, 5, 6, 2, 4, 3]⟩, ⟨#[1, 0, 4, 6, 5, 3, 2], #[1, 0, 6, 5, 2, 4, 3]⟩, ⟨#[1, 0, 4, 6, 3, 5, 2], #[1, 0, 6, 4, 2, 5, 3]⟩, ⟨#[1, 0, 4, 6, 3, 2, 5], #[1, 0, 5, 4, 2, 6, 3]⟩,
+  ⟨#[1, 0, 5, 3, 4, 2, 6], #[1, 0, 5, 3, 4, 2, 6]⟩, ⟨#[1, 0, 5, 3, 4, 6, 2], #[1, 0, 6, 3, 4, 2, 5]⟩, ⟨#[1, 0, 5, 3, 2, 4, 6], #[1, 0, 4, 3, 5, 2, 6]⟩, ⟨#[1, 0, 5, 3, 2, 6, 4], #[1, 0, 4, 3, 6, 2, 5]⟩,
+  ⟨#[1, 0, 5, 3, 6, 2, 4], #[1, 0, 5, 3, 6, 2, 4]⟩, ⟨#[1, 0, 5, 3, 6, 4, 2], #[1, 0, 6, 3, 5, 2, 4]⟩, ⟨#[1, 0, 5, 4, 3, 2, 6], #[1, 0, 5, 4, 3, 2, 6]⟩, ⟨#[1, 0, 5, 4, 3, 6, 2], #[1, 0, 6, 4, 3, 2, 5]⟩,
+  ⟨#[1, 0, 5, 4, 2, 3, 6], #[1, 0, 4, 5, 3, 2, 6]⟩, ⟨#[1, 0, 5, 4, 2, 6, 3], #[1, 0, 4, 6, 3, 2, 5]⟩, ⟨#[1, 0, 5, 4, 6, 2, 3], #[1, 0, 5, 6, 3, 2, 4]⟩, ⟨#[1, 0, 5, 4, 6, 3, 2], #[1, 0, 6, 5, 3, 2, 4]⟩,
+  ⟨#[1, 0, 5, 2, 4, 3, 6], #[1, 0, 3, 5, 4, 2, 6]⟩, ⟨#[1, 0, 5, 2, 4, 6, 3], #[1, 0, 3, 6, 4, 2, 5]⟩, ⟨#[1, 0, 5, 2, 3, 4, 6], #[1, 0, 3, 4, 5, 2, 6]⟩, ⟨#[1, 0, 5, 2, 3, 6, 4], #[1, 0, 3, 4, 6, 2, 5]⟩,
+  ⟨#[1, 0, 5, 2, 6, 3, 4], #[1, 0, 3, 5, 6, 2, 4]⟩, ⟨#[1, 0, 5, 2, 6, 4, 3], #[1, 0, 3, 6, 5, 2, 4]⟩, ⟨#[1, 0, 5, 6, 4, 2, 3], #[1, 0, 5, 6, 4, 2, 3]⟩, ⟨#[1, 0, 5, 6, 4, 3, 2], #[1, 0, 6, 5, 4, 2, 3]⟩,
+  ⟨#[1, 0, 5, 6, 2, 4, 3], #[1, 0, 4, 6, 5, 2, 3]⟩, ⟨#[1, 0, 5, 6, 2, 3, 4], #[1, 0, 4, 5, 6, 2, 3]⟩, ⟨#[1, 0, 5, 6, 3, 2, 4], #[1, 0, 5, 4, 6, 2, 3]⟩, ⟨#[1, 0, 5, 6, 3, 4, 2], #[1, 0, 6, 4, 5, 2, 3]⟩,
+  ⟨#[1, 0, 6, 3, 4, 5, 2], #[1, 0, 6, 3, 4, 5, 2]⟩, ⟨#[1, 0, 6, 3, 4, 2, 5], #[1, 0, 5, 3, 4, 6, 2]⟩, ⟨#[1, 0, 6, 3, 5, 4, 2], #[1, 0, 6, 3, 5, 4, 2]⟩, ⟨#[1, 0, 6, 3, 5, 2, 4], #[1, 0, 5, 3, 6, 4, 2]⟩,
+  ⟨#[1, 0, 6, 3, 2, 5, 4], #[1, 0, 4, 3, 6, 5, 2]⟩, ⟨#[1, 0, 6, 3, 2, 4, 5], #[1, 0, 4, 3, 5, 6, 2]⟩, ⟨#[1, 0, 6, 4, 3, 5, 2], #[1, 0, 6, 4, 3, 5, 2]⟩, ⟨#[1, 0, 6, 4, 3, 2, 5], #[1, 0, 5, 4, 3, 6, 2]⟩,
+  ⟨#[1, 0, 6, 4, 5, 3, 2], #[1, 0, 6, 5, 3, 4, 2]⟩, ⟨#[1, 0, 6, 4, 5, 2, 3], #[1, 0, 5, 6, 3, 4, 2]⟩, ⟨#[1, 0, 6, 4, 2, 5, 3], #[1, 0, 4, 6, 3, 5, 2]⟩, ⟨#[1, 0, 6, 4, 2, 3, 5], #[1, 0, 4, 5, 3, 6, 2]⟩,
+  ⟨#[1, 0, 6, 5, 4, 3, 2], #[1, 0, 6, 5, 4, 3, 2]⟩, ⟨#[1, 0, 6, 5, 4, 2, 3], #[1, 0, 5, 6, 4, 3, 2]⟩, ⟨#[1, 0, 6, 5, 3, 4, 2], #[1, 0, 6, 4, 5, 3, 2]⟩, ⟨#[1, 0, 6, 5, 3, 2, 4], #[1, 0, 5, 4, 6, 3, 2]⟩,
+  ⟨#[1, 0, 6, 5, 2, 3, 4], #[1, 0, 4, 5, 6, 3, 2]⟩, ⟨#[1, 0, 6, 5, 2, 4, 3], #[1, 0, 4, 6, 5, 3, 2]⟩, ⟨#[1, 0, 6, 2, 4, 5, 3], #[1, 0, 3, 6, 4, 5, 2]⟩, ⟨#[1, 0, 6, 2, 4, 3, 5], #[1, 0, 3, 5, 4, 6, 2]⟩,
+  ⟨#[1, 0, 6, 2, 5, 4, 3], #[1, 0, 3, 6, 5, 4, 2]⟩, ⟨#[1, 0, 6, 2, 5, 3, 4], #[1, 0, 3, 5, 6, 4, 2]⟩, ⟨#[1, 0, 6, 2, 3, 5, 4], #[1, 0, 3, 4, 6, 5, 2]⟩, ⟨#[1, 0, 6, 2, 3, 4, 5], #[1, 0, 3, 4, 5, 6, 2]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK57 : compactStabilizer (2047 : ActiveMask 5) = actions57 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount57 : (compactKeysOfMask (2047 : ActiveMask 5)
+    (compactStabilizer (2047 : ActiveMask 5))).length = 6 := by
+  rw [actionsOK57]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount58 : (compactKeysOfMask (2247 : ActiveMask 5)
+    (compactStabilizer (2247 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount59 : (compactKeysOfMask (2248 : ActiveMask 5)
+    (compactStabilizer (2248 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount60 : (compactKeysOfMask (2249 : ActiveMask 5)
+    (compactStabilizer (2249 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount61 : (compactKeysOfMask (2251 : ActiveMask 5)
+    (compactStabilizer (2251 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount62 : (compactKeysOfMask (2255 : ActiveMask 5)
+    (compactStabilizer (2255 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount63 : (compactKeysOfMask (2264 : ActiveMask 5)
+    (compactStabilizer (2264 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+def maskPart7 : List (ActiveMask 5) := [2046, 2047, 2247, 2248, 2249, 2251, 2255, 2264]
+def countPart7 : List Nat := [4, 6, 0, 0, 0, 0, 0, 0]
+
+theorem partCheck7 : maskPart7.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart7 := by
+  simp only [maskPart7, countPart7, List.map_cons, List.map_nil, maskCount56, maskCount57, maskCount58, maskCount59, maskCount60, maskCount61, maskCount62, maskCount63]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part008 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount64 : (compactKeysOfMask (2265 : ActiveMask 5)
+    (compactStabilizer (2265 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount65 : (compactKeysOfMask (2267 : ActiveMask 5)
+    (compactStabilizer (2267 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount66 : (compactKeysOfMask (2271 : ActiveMask 5)
+    (compactStabilizer (2271 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount67 : (compactKeysOfMask (2296 : ActiveMask 5)
+    (compactStabilizer (2296 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions68 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩, ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK68 : compactStabilizer (2297 : ActiveMask 5) = actions68 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount68 : (compactKeysOfMask (2297 : ActiveMask 5)
+    (compactStabilizer (2297 : ActiveMask 5))).length = 12 := by
+  rw [actionsOK68]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions69 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩, ⟨#[0, 2, 1, 3, 4, 6, 5], #[0, 2, 1, 3, 4, 6, 5]⟩,
+  ⟨#[0, 2, 1, 3, 5, 4, 6], #[0, 2, 1, 3, 5, 4, 6]⟩, ⟨#[0, 2, 1, 3, 5, 6, 4], #[0, 2, 1, 3, 6, 4, 5]⟩, ⟨#[0, 2, 1, 3, 6, 5, 4], #[0, 2, 1, 3, 6, 5, 4]⟩, ⟨#[0, 2, 1, 3, 6, 4, 5], #[0, 2, 1, 3, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK69 : compactStabilizer (2299 : ActiveMask 5) = actions69 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount69 : (compactKeysOfMask (2299 : ActiveMask 5)
+    (compactStabilizer (2299 : ActiveMask 5))).length = 14 := by
+  rw [actionsOK69]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions70 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 3, 5, 4, 6], #[0, 1, 2, 3, 5, 4, 6]⟩, ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩,
+  ⟨#[0, 1, 2, 3, 6, 5, 4], #[0, 1, 2, 3, 6, 5, 4]⟩, ⟨#[0, 1, 2, 3, 6, 4, 5], #[0, 1, 2, 3, 5, 6, 4]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 2, 5, 6, 4], #[0, 1, 3, 2, 6, 4, 5]⟩, ⟨#[0, 1, 3, 2, 6, 5, 4], #[0, 1, 3, 2, 6, 5, 4]⟩, ⟨#[0, 1, 3, 2, 6, 4, 5], #[0, 1, 3, 2, 5, 6, 4]⟩,
+  ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩, ⟨#[0, 2, 1, 3, 4, 6, 5], #[0, 2, 1, 3, 4, 6, 5]⟩, ⟨#[0, 2, 1, 3, 5, 4, 6], #[0, 2, 1, 3, 5, 4, 6]⟩, ⟨#[0, 2, 1, 3, 5, 6, 4], #[0, 2, 1, 3, 6, 4, 5]⟩,
+  ⟨#[0, 2, 1, 3, 6, 5, 4], #[0, 2, 1, 3, 6, 5, 4]⟩, ⟨#[0, 2, 1, 3, 6, 4, 5], #[0, 2, 1, 3, 5, 6, 4]⟩, ⟨#[0, 2, 3, 1, 4, 5, 6], #[0, 3, 1, 2, 4, 5, 6]⟩, ⟨#[0, 2, 3, 1, 4, 6, 5], #[0, 3, 1, 2, 4, 6, 5]⟩,
+  ⟨#[0, 2, 3, 1, 5, 4, 6], #[0, 3, 1, 2, 5, 4, 6]⟩, ⟨#[0, 2, 3, 1, 5, 6, 4], #[0, 3, 1, 2, 6, 4, 5]⟩, ⟨#[0, 2, 3, 1, 6, 5, 4], #[0, 3, 1, 2, 6, 5, 4]⟩, ⟨#[0, 2, 3, 1, 6, 4, 5], #[0, 3, 1, 2, 5, 6, 4]⟩,
+  ⟨#[0, 3, 2, 1, 4, 5, 6], #[0, 3, 2, 1, 4, 5, 6]⟩, ⟨#[0, 3, 2, 1, 4, 6, 5], #[0, 3, 2, 1, 4, 6, 5]⟩, ⟨#[0, 3, 2, 1, 5, 4, 6], #[0, 3, 2, 1, 5, 4, 6]⟩, ⟨#[0, 3, 2, 1, 5, 6, 4], #[0, 3, 2, 1, 6, 4, 5]⟩,
+  ⟨#[0, 3, 2, 1, 6, 5, 4], #[0, 3, 2, 1, 6, 5, 4]⟩, ⟨#[0, 3, 2, 1, 6, 4, 5], #[0, 3, 2, 1, 5, 6, 4]⟩, ⟨#[0, 3, 1, 2, 4, 5, 6], #[0, 2, 3, 1, 4, 5, 6]⟩, ⟨#[0, 3, 1, 2, 4, 6, 5], #[0, 2, 3, 1, 4, 6, 5]⟩,
+  ⟨#[0, 3, 1, 2, 5, 4, 6], #[0, 2, 3, 1, 5, 4, 6]⟩, ⟨#[0, 3, 1, 2, 5, 6, 4], #[0, 2, 3, 1, 6, 4, 5]⟩, ⟨#[0, 3, 1, 2, 6, 5, 4], #[0, 2, 3, 1, 6, 5, 4]⟩, ⟨#[0, 3, 1, 2, 6, 4, 5], #[0, 2, 3, 1, 5, 6, 4]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK70 : compactStabilizer (2303 : ActiveMask 5) = actions70 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount70 : (compactKeysOfMask (2303 : ActiveMask 5)
+    (compactStabilizer (2303 : ActiveMask 5))).length = 10 := by
+  rw [actionsOK70]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount71 : (compactKeysOfMask (2319 : ActiveMask 5)
+    (compactStabilizer (2319 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+def maskPart8 : List (ActiveMask 5) := [2265, 2267, 2271, 2296, 2297, 2299, 2303, 2319]
+def countPart8 : List Nat := [0, 0, 0, 0, 12, 14, 10, 0]
+
+theorem partCheck8 : maskPart8.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart8 := by
+  simp only [maskPart8, countPart8, List.map_cons, List.map_nil, maskCount64, maskCount65, maskCount66, maskCount67, maskCount68, maskCount69, maskCount70, maskCount71]
+
+end EN.Certificate.ReplayCompact.Counts7
+end

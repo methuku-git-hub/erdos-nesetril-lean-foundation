@@ -1,4 +1,5 @@
 module
+public import ENReplay.RunCollect
 
 public import EN.Certificate.ReplayBlockSlices
 public import EN.Certificate.ReplayStagedMerge
@@ -65,16 +66,16 @@ private theorem coefficient_expand_fold {A : Type*} [DecidableEq A]
 theorem replayExpand_collect {A : Type*} [DecidableEq A]
     (keys : A → List PatternKey) (le : A → A → Bool) (terms : List (A × ℚ)) :
     ReplayCoefficientsEq (expandOrbitTerms keys terms)
-      (expandOrbitTerms keys (replayCollect le terms)) := by
+      (expandOrbitTerms keys (RunCollect.replayCollect le terms)) := by
   intro p
-  rw [replayCollect, coefficient_expand_fold]
+  rw [RunCollect.replayCollect, coefficient_expand_fold]
   simp only [expandOrbitTerms, List.flatMap_nil, sparseCoefficient, List.map_nil, List.sum_nil,
     zero_add]
-  exact (((replaySort_perm _ _ terms).flatMap_right _).map _).sum_eq.symm
+  exact (((RunCollect.replayRunSort_perm _ _ terms).flatMap_right _).map _).sum_eq.symm
 
 private theorem mem_collect_representatives {A : Type*} [DecidableEq A]
     (le : A → A → Bool) (terms : List (A × ℚ)) (a : A) :
-    a ∈ (replayCollect le terms).map Prod.fst ↔ a ∈ terms.map Prod.fst := by
+    a ∈ (RunCollect.replayCollect le terms).map Prod.fst ↔ a ∈ terms.map Prod.fst := by
   have step (out : List (A × ℚ)) (term : A × ℚ) :
       a ∈ (combineHead out term).map Prod.fst ↔ a ∈ out.map Prod.fst ∨ a = term.1 := by
     cases out with
@@ -89,9 +90,9 @@ private theorem mem_collect_representatives {A : Type*} [DecidableEq A]
     | cons x rest ih =>
       simp only [List.foldl_cons, ih, step, List.map_cons, List.mem_cons]
       tauto
-  rw [replayCollect, fold]
+  rw [RunCollect.replayCollect, fold]
   simp only [List.map_nil, List.not_mem_nil, false_or]
-  exact ((replaySort_perm _ _ _).map Prod.fst).mem_iff
+  exact ((RunCollect.replayRunSort_perm _ _ _).map Prod.fst).mem_iff
 
 private theorem mem_expandOrbitTerms {A : Type*} (keys : A → List PatternKey)
     (terms : List (A × ℚ)) (p : PatternKey) :
@@ -110,7 +111,7 @@ private theorem mem_expandOrbitTerms {A : Type*} (keys : A → List PatternKey)
 theorem replayExpand_sameKeys {A : Type*} [DecidableEq A]
     (keys : A → List PatternKey) (le : A → A → Bool) (terms : List (A × ℚ)) :
     ReplaySameKeys (expandOrbitTerms keys terms)
-      (expandOrbitTerms keys (replayCollect le terms)) := by
+      (expandOrbitTerms keys (RunCollect.replayCollect le terms)) := by
   intro p
   simp only [mem_expandOrbitTerms, mem_collect_representatives]
 

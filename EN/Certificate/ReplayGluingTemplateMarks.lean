@@ -67,6 +67,9 @@ structure CheckedGluingMark (root : TypeKey) (flag : FlagKey) where
   present : (decodeFlag root flag).isSome
   data : GluingMarkData
   checked : (preparedFlag root flag present).gluingMarkData = data
+  /-- The shape is shared by every gluing that uses this flag. -/
+  cachedShape : ℕ × ℕ × ℕ
+  shape_eq : cachedShape = flag.shape
 
 def checkedMarkGluingCellOK (block : CertificateBlock) (root : TypeKey)
     (i j : Fin block.flags.size)
@@ -75,8 +78,8 @@ def checkedMarkGluingCellOK (block : CertificateBlock) (root : TypeKey)
     (template : CheckedGluingTemplate root)
     (witnesses : List (VerifiedReplayKey × CheckedMaskMove)) (keys : List PatternKey) : Bool :=
   let marks := left.data.combine right.data
-  decide (block.flags[i.val].shape = template.left.shape ∧
-    block.flags[j.val].shape = template.right.shape) &&
+  decide (left.cachedShape = template.left.shape ∧
+    right.cachedShape = template.right.shape) &&
     decide (replayMaskMoveKeys (template.data.labels marks.1 marks.2) witnesses = some keys)
 
 theorem checkedMarkGluingCellOK_sound (block : CertificateBlock) (root : TypeKey)
@@ -91,6 +94,6 @@ theorem checkedMarkGluingCellOK_sound (block : CertificateBlock) (root : TypeKey
       RootedFlag.replayGluing F G = some keys := by
   apply templateMaskGluingCellOK_sound block root ht i j left.present right.present template witnesses keys
   simpa only [checkedMarkGluingCellOK, templateMaskGluingCellOK, gluingMarks_eq_data,
-    left.checked, right.checked] using h
+    left.checked, right.checked, left.shape_eq, right.shape_eq] using h
 
 end EN.Certificate

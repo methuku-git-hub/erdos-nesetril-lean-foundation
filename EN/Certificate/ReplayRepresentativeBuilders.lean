@@ -98,6 +98,49 @@ theorem sameKey_iff {n : Fin 6} (u : LabelledPattern (n.val + 2)) (k : PatternKe
   simp only [sameKey, Bool.and_eq_true, beq_iff_eq, smallLeaves_eq, Array.toList_inj,
     replayLabelFields, PatternKey.mk.injEq, and_assoc]
 
+/-- When all seven leaves are zero, permuting the leaf vector leaves it
+    unchanged. Keep the original calculation in all other cases. -/
+def testedLeaves {n : Fin 6} (raw : ReplayLabel) (u : LabelledPattern (n.val + 2)) : Array Nat :=
+  if n.val == 5 && raw.leaves.toList == [0,0,0,0,0,0,0] then #[0,0,0,0,0,0,0]
+  else smallLeaves u
+
+theorem testedLeaves_eq (n : Fin 6) (raw : ReplayLabel)
+    (σ : Equiv.Perm (Fin (n.val + 2))) (mask : ActiveMask n) :
+    let u := { relabel (raw.toLabel n) σ with mask := mask }
+    testedLeaves raw u = smallLeaves u := by
+  intro u
+  unfold testedLeaves
+  split
+  · rename_i h
+    simp only [Bool.and_eq_true, beq_iff_eq] at h
+    obtain ⟨hn, hz⟩ := h
+    have hl : raw.leaves = #[0,0,0,0,0,0,0] := Array.toList_inj.mp hz
+    have hu (i : Fin (n.val + 2)) : (u.leaves i).val = 0 := by
+      change ((relabel (raw.toLabel n) σ).leaves i).val = 0
+      rw [relabel_leaves]
+      generalize σ.symm i = j
+      simp only [ReplayLabel.toLabel, hl]
+      rcases j with ⟨j,hj⟩
+      rw [hn] at hj
+      interval_cases j <;> rfl
+    unfold smallLeaves
+    simp only [hu, hn]
+  · rfl
+
+def quickKey {n : Fin 6} (raw : ReplayLabel) (u : LabelledPattern (n.val + 2)) (k : PatternKey) : Bool :=
+  (n.val + 2 == k.activeSize) && (u.mask.val == k.mask) &&
+    (replayMarkNumber u.firstMark == k.firstMark) &&
+    (replayMarkNumber u.secondMark == k.secondMark) &&
+    (testedLeaves raw u).toList == k.leaves.toList
+
+theorem quickKey_eq (n : Fin 6) (raw : ReplayLabel)
+    (σ : Equiv.Perm (Fin (n.val + 2))) (mask : ActiveMask n) (k : PatternKey) :
+    let u := { relabel (raw.toLabel n) σ with mask := mask }
+    quickKey raw u k = sameKey u k := by
+  intro u
+  unfold quickKey sameKey
+  rw [testedLeaves_eq n raw σ mask]
+
 def fastMatch (n : Fin 6) (raw : ReplayLabel) (key : PatternKey)
     (p : CheckedMaskMove) : Bool :=
   if n = p.level then
@@ -106,14 +149,14 @@ def fastMatch (n : Fin 6) (raw : ReplayLabel) (key : PatternKey)
       { relabel t (p.witness.checked p.level p.valid) with mask := p.destination }
     decide (t.mask = p.source) &&
       (decide (u.firstMark.1 < u.firstMark.2 ∧ u.secondMark.1 < u.secondMark.2 ∧
-        replayMarkNumber u.firstMark ≤ replayMarkNumber u.secondMark) && sameKey u key)
+        replayMarkNumber u.firstMark ≤ replayMarkNumber u.secondMark) && quickKey raw u key)
   else false
 
 theorem fastMatch_eq (n : Fin 6) (raw : ReplayLabel) (key : PatternKey) (p : CheckedMaskMove) :
     fastMatch n raw key p = maskMoveMatches n raw key p := by
   apply Bool.eq_iff_iff.mpr
   unfold fastMatch maskMoveMatches
-  split <;> simp only [Bool.and_eq_true, sameKey_iff, decide_eq_true_eq, and_assoc]
+  split <;> simp only [Bool.and_eq_true, quickKey_eq, sameKey_iff, decide_eq_true_eq, and_assoc]
 
 /-- A successful move already determines the next output key. -/
 def moves : List (Fin 6 × ReplayLabel) → List (VerifiedReplayKey × CheckedMaskMove) → Bool
@@ -150,8 +193,8 @@ def markedOK (block : CertificateBlock) (root : TypeKey)
     (right : CheckedGluingMark root block.flags[j.val]) (template : CheckedGluingTemplate root)
     (witnesses : List (VerifiedReplayKey × CheckedMaskMove)) : Bool :=
   let marks := left.data.combine right.data
-  decide (block.flags[i.val].shape = template.left.shape ∧
-    block.flags[j.val].shape = template.right.shape) &&
+  decide (left.cachedShape = template.left.shape ∧
+    right.cachedShape = template.right.shape) &&
     moves (template.data.labels marks.1 marks.2) witnesses
 
 theorem markedOK_eq (block : CertificateBlock) (root : TypeKey)

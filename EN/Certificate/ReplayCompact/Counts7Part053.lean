@@ -1,9 +1,10 @@
 module
-
 public import EN.Certificate.ReplayCompactKeys
 
 @[expose] public section
 
+/- EN.Certificate.ReplayCompact.Counts7Part053 -/
+section
 namespace EN.Certificate.ReplayCompact.Counts7
 
 set_option maxRecDepth 50000 in
@@ -150,3 +151,854 @@ theorem partCheck53 : maskPart53.map (fun m =>
   simp only [maskPart53, countPart53, List.map_cons, List.map_nil, maskCount424, maskCount425, maskCount426, maskCount427, maskCount428, maskCount429, maskCount430, maskCount431]
 
 end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part054 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions432 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK432 : compactStabilizer (39673 : ActiveMask 5) = actions432 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount432 : (compactKeysOfMask (39673 : ActiveMask 5)
+    (compactStabilizer (39673 : ActiveMask 5))).length = 39 := by
+  rw [actionsOK432]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions433 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK433 : compactStabilizer (39674 : ActiveMask 5) = actions433 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount433 : (compactKeysOfMask (39674 : ActiveMask 5)
+    (compactStabilizer (39674 : ActiveMask 5))).length = 55 := by
+  rw [actionsOK433]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions434 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK434 : compactStabilizer (39675 : ActiveMask 5) = actions434 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount434 : (compactKeysOfMask (39675 : ActiveMask 5)
+    (compactStabilizer (39675 : ActiveMask 5))).length = 66 := by
+  rw [actionsOK434]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions435 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK435 : compactStabilizer (39678 : ActiveMask 5) = actions435 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount435 : (compactKeysOfMask (39678 : ActiveMask 5)
+    (compactStabilizer (39678 : ActiveMask 5))).length = 42 := by
+  rw [actionsOK435]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions436 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK436 : compactStabilizer (39679 : ActiveMask 5) = actions436 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount436 : (compactKeysOfMask (39679 : ActiveMask 5)
+    (compactStabilizer (39679 : ActiveMask 5))).length = 51 := by
+  rw [actionsOK436]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount437 : (compactKeysOfMask (39902 : ActiveMask 5)
+    (compactStabilizer (39902 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount438 : (compactKeysOfMask (39903 : ActiveMask 5)
+    (compactStabilizer (39903 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions439 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK439 : compactStabilizer (39918 : ActiveMask 5) = actions439 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount439 : (compactKeysOfMask (39918 : ActiveMask 5)
+    (compactStabilizer (39918 : ActiveMask 5))).length = 13 := by
+  rw [actionsOK439]
+  decide +kernel
+
+def maskPart54 : List (ActiveMask 5) := [39673, 39674, 39675, 39678, 39679, 39902, 39903, 39918]
+def countPart54 : List Nat := [39, 55, 66, 42, 51, 0, 0, 13]
+
+theorem partCheck54 : maskPart54.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart54 := by
+  simp only [maskPart54, countPart54, List.map_cons, List.map_nil, maskCount432, maskCount433, maskCount434, maskCount435, maskCount436, maskCount437, maskCount438, maskCount439]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part055 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions440 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK440 : compactStabilizer (39919 : ActiveMask 5) = actions440 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount440 : (compactKeysOfMask (39919 : ActiveMask 5)
+    (compactStabilizer (39919 : ActiveMask 5))).length = 17 := by
+  rw [actionsOK440]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions441 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK441 : compactStabilizer (39920 : ActiveMask 5) = actions441 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount441 : (compactKeysOfMask (39920 : ActiveMask 5)
+    (compactStabilizer (39920 : ActiveMask 5))).length = 18 := by
+  rw [actionsOK441]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions442 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK442 : compactStabilizer (39921 : ActiveMask 5) = actions442 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount442 : (compactKeysOfMask (39921 : ActiveMask 5)
+    (compactStabilizer (39921 : ActiveMask 5))).length = 24 := by
+  rw [actionsOK442]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions443 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK443 : compactStabilizer (39922 : ActiveMask 5) = actions443 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount443 : (compactKeysOfMask (39922 : ActiveMask 5)
+    (compactStabilizer (39922 : ActiveMask 5))).length = 39 := by
+  rw [actionsOK443]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions444 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK444 : compactStabilizer (39923 : ActiveMask 5) = actions444 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount444 : (compactKeysOfMask (39923 : ActiveMask 5)
+    (compactStabilizer (39923 : ActiveMask 5))).length = 48 := by
+  rw [actionsOK444]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions445 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK445 : compactStabilizer (39926 : ActiveMask 5) = actions445 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount445 : (compactKeysOfMask (39926 : ActiveMask 5)
+    (compactStabilizer (39926 : ActiveMask 5))).length = 42 := by
+  rw [actionsOK445]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions446 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK446 : compactStabilizer (39927 : ActiveMask 5) = actions446 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount446 : (compactKeysOfMask (39927 : ActiveMask 5)
+    (compactStabilizer (39927 : ActiveMask 5))).length = 51 := by
+  rw [actionsOK446]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions447 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK447 : compactStabilizer (39934 : ActiveMask 5) = actions447 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount447 : (compactKeysOfMask (39934 : ActiveMask 5)
+    (compactStabilizer (39934 : ActiveMask 5))).length = 27 := by
+  rw [actionsOK447]
+  decide +kernel
+
+def maskPart55 : List (ActiveMask 5) := [39919, 39920, 39921, 39922, 39923, 39926, 39927, 39934]
+def countPart55 : List Nat := [17, 18, 24, 39, 48, 42, 51, 27]
+
+theorem partCheck55 : maskPart55.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart55 := by
+  simp only [maskPart55, countPart55, List.map_cons, List.map_nil, maskCount440, maskCount441, maskCount442, maskCount443, maskCount444, maskCount445, maskCount446, maskCount447]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part056 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions448 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK448 : compactStabilizer (39935 : ActiveMask 5) = actions448 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount448 : (compactKeysOfMask (39935 : ActiveMask 5)
+    (compactStabilizer (39935 : ActiveMask 5))).length = 34 := by
+  rw [actionsOK448]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount449 : (compactKeysOfMask (40496 : ActiveMask 5)
+    (compactStabilizer (40496 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount450 : (compactKeysOfMask (40497 : ActiveMask 5)
+    (compactStabilizer (40497 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions451 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK451 : compactStabilizer (40498 : ActiveMask 5) = actions451 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount451 : (compactKeysOfMask (40498 : ActiveMask 5)
+    (compactStabilizer (40498 : ActiveMask 5))).length = 19 := by
+  rw [actionsOK451]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions452 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK452 : compactStabilizer (40499 : ActiveMask 5) = actions452 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount452 : (compactKeysOfMask (40499 : ActiveMask 5)
+    (compactStabilizer (40499 : ActiveMask 5))).length = 25 := by
+  rw [actionsOK452]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions453 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK453 : compactStabilizer (40502 : ActiveMask 5) = actions453 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount453 : (compactKeysOfMask (40502 : ActiveMask 5)
+    (compactStabilizer (40502 : ActiveMask 5))).length = 21 := by
+  rw [actionsOK453]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions454 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK454 : compactStabilizer (40503 : ActiveMask 5) = actions454 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount454 : (compactKeysOfMask (40503 : ActiveMask 5)
+    (compactStabilizer (40503 : ActiveMask 5))).length = 27 := by
+  rw [actionsOK454]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions455 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK455 : compactStabilizer (40510 : ActiveMask 5) = actions455 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount455 : (compactKeysOfMask (40510 : ActiveMask 5)
+    (compactStabilizer (40510 : ActiveMask 5))).length = 16 := by
+  rw [actionsOK455]
+  decide +kernel
+
+def maskPart56 : List (ActiveMask 5) := [39935, 40496, 40497, 40498, 40499, 40502, 40503, 40510]
+def countPart56 : List Nat := [34, 0, 0, 19, 25, 21, 27, 16]
+
+theorem partCheck56 : maskPart56.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart56 := by
+  simp only [maskPart56, countPart56, List.map_cons, List.map_nil, maskCount448, maskCount449, maskCount450, maskCount451, maskCount452, maskCount453, maskCount454, maskCount455]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part057 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions456 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK456 : compactStabilizer (40511 : ActiveMask 5) = actions456 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount456 : (compactKeysOfMask (40511 : ActiveMask 5)
+    (compactStabilizer (40511 : ActiveMask 5))).length = 21 := by
+  rw [actionsOK456]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions457 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK457 : compactStabilizer (40562 : ActiveMask 5) = actions457 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount457 : (compactKeysOfMask (40562 : ActiveMask 5)
+    (compactStabilizer (40562 : ActiveMask 5))).length = 16 := by
+  rw [actionsOK457]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions458 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK458 : compactStabilizer (40563 : ActiveMask 5) = actions458 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount458 : (compactKeysOfMask (40563 : ActiveMask 5)
+    (compactStabilizer (40563 : ActiveMask 5))).length = 21 := by
+  rw [actionsOK458]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions459 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK459 : compactStabilizer (40564 : ActiveMask 5) = actions459 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount459 : (compactKeysOfMask (40564 : ActiveMask 5)
+    (compactStabilizer (40564 : ActiveMask 5))).length = 18 := by
+  rw [actionsOK459]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions460 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK460 : compactStabilizer (40565 : ActiveMask 5) = actions460 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount460 : (compactKeysOfMask (40565 : ActiveMask 5)
+    (compactStabilizer (40565 : ActiveMask 5))).length = 23 := by
+  rw [actionsOK460]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions461 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK461 : compactStabilizer (40566 : ActiveMask 5) = actions461 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount461 : (compactKeysOfMask (40566 : ActiveMask 5)
+    (compactStabilizer (40566 : ActiveMask 5))).length = 39 := by
+  rw [actionsOK461]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions462 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK462 : compactStabilizer (40567 : ActiveMask 5) = actions462 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount462 : (compactKeysOfMask (40567 : ActiveMask 5)
+    (compactStabilizer (40567 : ActiveMask 5))).length = 48 := by
+  rw [actionsOK462]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions463 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK463 : compactStabilizer (40572 : ActiveMask 5) = actions463 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount463 : (compactKeysOfMask (40572 : ActiveMask 5)
+    (compactStabilizer (40572 : ActiveMask 5))).length = 27 := by
+  rw [actionsOK463]
+  decide +kernel
+
+def maskPart57 : List (ActiveMask 5) := [40511, 40562, 40563, 40564, 40565, 40566, 40567, 40572]
+def countPart57 : List Nat := [21, 16, 21, 18, 23, 39, 48, 27]
+
+theorem partCheck57 : maskPart57.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart57 := by
+  simp only [maskPart57, countPart57, List.map_cons, List.map_nil, maskCount456, maskCount457, maskCount458, maskCount459, maskCount460, maskCount461, maskCount462, maskCount463]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part058 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions464 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK464 : compactStabilizer (40573 : ActiveMask 5) = actions464 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount464 : (compactKeysOfMask (40573 : ActiveMask 5)
+    (compactStabilizer (40573 : ActiveMask 5))).length = 34 := by
+  rw [actionsOK464]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions465 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK465 : compactStabilizer (40574 : ActiveMask 5) = actions465 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount465 : (compactKeysOfMask (40574 : ActiveMask 5)
+    (compactStabilizer (40574 : ActiveMask 5))).length = 34 := by
+  rw [actionsOK465]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions466 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK466 : compactStabilizer (40575 : ActiveMask 5) = actions466 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount466 : (compactKeysOfMask (40575 : ActiveMask 5)
+    (compactStabilizer (40575 : ActiveMask 5))).length = 42 := by
+  rw [actionsOK466]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions467 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK467 : compactStabilizer (40694 : ActiveMask 5) = actions467 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount467 : (compactKeysOfMask (40694 : ActiveMask 5)
+    (compactStabilizer (40694 : ActiveMask 5))).length = 19 := by
+  rw [actionsOK467]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions468 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK468 : compactStabilizer (40695 : ActiveMask 5) = actions468 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount468 : (compactKeysOfMask (40695 : ActiveMask 5)
+    (compactStabilizer (40695 : ActiveMask 5))).length = 24 := by
+  rw [actionsOK468]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions469 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK469 : compactStabilizer (40698 : ActiveMask 5) = actions469 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount469 : (compactKeysOfMask (40698 : ActiveMask 5)
+    (compactStabilizer (40698 : ActiveMask 5))).length = 27 := by
+  rw [actionsOK469]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions470 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK470 : compactStabilizer (40699 : ActiveMask 5) = actions470 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount470 : (compactKeysOfMask (40699 : ActiveMask 5)
+    (compactStabilizer (40699 : ActiveMask 5))).length = 33 := by
+  rw [actionsOK470]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions471 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK471 : compactStabilizer (40702 : ActiveMask 5) = actions471 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount471 : (compactKeysOfMask (40702 : ActiveMask 5)
+    (compactStabilizer (40702 : ActiveMask 5))).length = 37 := by
+  rw [actionsOK471]
+  decide +kernel
+
+def maskPart58 : List (ActiveMask 5) := [40573, 40574, 40575, 40694, 40695, 40698, 40699, 40702]
+def countPart58 : List Nat := [34, 34, 42, 19, 24, 27, 33, 37]
+
+theorem partCheck58 : maskPart58.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart58 := by
+  simp only [maskPart58, countPart58, List.map_cons, List.map_nil, maskCount464, maskCount465, maskCount466, maskCount467, maskCount468, maskCount469, maskCount470, maskCount471]
+
+end EN.Certificate.ReplayCompact.Counts7
+end
+
+/- EN.Certificate.ReplayCompact.Counts7Part059 -/
+section
+namespace EN.Certificate.ReplayCompact.Counts7
+
+set_option maxRecDepth 50000 in
+def actions472 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK472 : compactStabilizer (40703 : ActiveMask 5) = actions472 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount472 : (compactKeysOfMask (40703 : ActiveMask 5)
+    (compactStabilizer (40703 : ActiveMask 5))).length = 45 := by
+  rw [actionsOK472]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions473 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 4, 2, 5, 6], #[1, 0, 4, 2, 3, 5, 6]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩,
+  ⟨#[1, 0, 4, 3, 2, 5, 6], #[1, 0, 4, 3, 2, 5, 6]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 2, 3, 5, 6], #[1, 0, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK473 : compactStabilizer (40958 : ActiveMask 5) = actions473 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount473 : (compactKeysOfMask (40958 : ActiveMask 5)
+    (compactStabilizer (40958 : ActiveMask 5))).length = 15 := by
+  rw [actionsOK473]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions474 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 6, 5], #[0, 1, 2, 4, 3, 6, 5]⟩,
+  ⟨#[0, 1, 3, 2, 4, 5, 6], #[0, 1, 3, 2, 4, 5, 6]⟩, ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩, ⟨#[0, 1, 3, 4, 2, 5, 6], #[0, 1, 4, 2, 3, 5, 6]⟩, ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩,
+  ⟨#[0, 1, 4, 3, 2, 5, 6], #[0, 1, 4, 3, 2, 5, 6]⟩, ⟨#[0, 1, 4, 3, 2, 6, 5], #[0, 1, 4, 3, 2, 6, 5]⟩, ⟨#[0, 1, 4, 2, 3, 5, 6], #[0, 1, 3, 4, 2, 5, 6]⟩, ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩,
+  ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩, ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩, ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩, ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩,
+  ⟨#[1, 0, 3, 2, 4, 5, 6], #[1, 0, 3, 2, 4, 5, 6]⟩, ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩, ⟨#[1, 0, 3, 4, 2, 5, 6], #[1, 0, 4, 2, 3, 5, 6]⟩, ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩,
+  ⟨#[1, 0, 4, 3, 2, 5, 6], #[1, 0, 4, 3, 2, 5, 6]⟩, ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩, ⟨#[1, 0, 4, 2, 3, 5, 6], #[1, 0, 3, 4, 2, 5, 6]⟩, ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK474 : compactStabilizer (40959 : ActiveMask 5) = actions474 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount474 : (compactKeysOfMask (40959 : ActiveMask 5)
+    (compactStabilizer (40959 : ActiveMask 5))).length = 19 := by
+  rw [actionsOK474]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount475 : (compactKeysOfMask (41950 : ActiveMask 5)
+    (compactStabilizer (41950 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount476 : (compactKeysOfMask (41951 : ActiveMask 5)
+    (compactStabilizer (41951 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount477 : (compactKeysOfMask (41952 : ActiveMask 5)
+    (compactStabilizer (41952 : ActiveMask 5))).length = 0 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions478 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩, ⟨#[0, 1, 3, 2, 5, 4, 6], #[0, 1, 3, 2, 5, 4, 6]⟩, ⟨#[0, 1, 3, 5, 2, 4, 6], #[0, 1, 4, 2, 5, 3, 6]⟩,
+  ⟨#[0, 1, 4, 2, 5, 3, 6], #[0, 1, 3, 5, 2, 4, 6]⟩, ⟨#[0, 1, 4, 5, 2, 3, 6], #[0, 1, 4, 5, 2, 3, 6]⟩, ⟨#[0, 1, 5, 3, 4, 2, 6], #[0, 1, 5, 3, 4, 2, 6]⟩, ⟨#[0, 1, 5, 4, 3, 2, 6], #[0, 1, 5, 4, 3, 2, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK478 : compactStabilizer (41953 : ActiveMask 5) = actions478 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount478 : (compactKeysOfMask (41953 : ActiveMask 5)
+    (compactStabilizer (41953 : ActiveMask 5))).length = 14 := by
+  rw [actionsOK478]
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+def actions479 : List CompactAction := [
+  ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩, ⟨#[0, 1, 2, 4, 3, 5, 6], #[0, 1, 2, 4, 3, 5, 6]⟩
+]
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem actionsOK479 : compactStabilizer (41954 : ActiveMask 5) = actions479 := by
+  decide +kernel
+
+set_option maxRecDepth 50000 in
+set_option maxHeartbeats 15000000 in
+theorem maskCount479 : (compactKeysOfMask (41954 : ActiveMask 5)
+    (compactStabilizer (41954 : ActiveMask 5))).length = 29 := by
+  rw [actionsOK479]
+  decide +kernel
+
+def maskPart59 : List (ActiveMask 5) := [40703, 40958, 40959, 41950, 41951, 41952, 41953, 41954]
+def countPart59 : List Nat := [45, 15, 19, 0, 0, 0, 14, 29]
+
+theorem partCheck59 : maskPart59.map (fun m =>
+    (compactKeysOfMask m (compactStabilizer m)).length) = countPart59 := by
+  simp only [maskPart59, countPart59, List.map_cons, List.map_nil, maskCount472, maskCount473, maskCount474, maskCount475, maskCount476, maskCount477, maskCount478, maskCount479]
+
+end EN.Certificate.ReplayCompact.Counts7
+end

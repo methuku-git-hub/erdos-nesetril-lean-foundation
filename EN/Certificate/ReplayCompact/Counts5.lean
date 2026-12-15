@@ -2,11 +2,11 @@ module
 
 public import EN.Certificate.ReplayCompactKeys
 public import EN.Certificate.ReplayMin.Minimum5
-public import EN.Certificate.ReplayCompact.Counts5Part000
+public import EN.Certificate.ReplayCompact.Counts2Part000
 
 
 
-public import EN.Certificate.ReplayCompact.Counts5Part004
+
 
 @[expose] public section
 

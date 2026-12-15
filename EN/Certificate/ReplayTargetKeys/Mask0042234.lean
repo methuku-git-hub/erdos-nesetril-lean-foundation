@@ -2,7 +2,7 @@ module
 
 public import EN.Certificate.ReplayCompactTargets
 public import EN.Certificate.ReplayMin.Minimum7
-public import EN.Certificate.ReplayCompact.Counts7Part063
+public import EN.Certificate.ReplayCompact.Counts7Part060
 public import EN.Certificate.ReplayPreparedTargets
 
 @[expose] public section

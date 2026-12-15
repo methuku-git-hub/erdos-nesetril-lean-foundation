@@ -2,7 +2,7 @@ module
 
 public import EN.Certificate.ReplayCompactKeys
 public import EN.Certificate.ReplayMin.Minimum3
-public import EN.Certificate.ReplayCompact.Counts3Part000
+public import EN.Certificate.ReplayCompact.Counts2Part000
 
 @[expose] public section
 

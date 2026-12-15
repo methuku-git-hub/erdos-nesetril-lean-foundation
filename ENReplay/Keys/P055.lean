@@ -2,8 +2,8 @@ module
 public import EN.Certificate.ReplayDirectWitness
 public import EN.Certificate.ReplayMin.Minimum7
 public import EN.Certificate.ReplaySevenTargets
-public import EN.Certificate.ReplayTargetKeys.Mask0048822
-public import EN.Certificate.ReplayTargetKeys.Mask0048824
+public import EN.Certificate.ReplayTargetKeys.Mask0048756
+
 
 @[expose] public section
 

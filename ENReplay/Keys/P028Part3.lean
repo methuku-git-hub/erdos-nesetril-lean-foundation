@@ -1,5 +1,5 @@
 module
-public import EN.Certificate.ReplayCompact.Counts6Part018
+public import EN.Certificate.ReplayCompact.Counts6Part008
 public import EN.Certificate.ReplayCompact.Counts6Part019
 public import EN.Certificate.ReplayPreparedTargets
 public import EN.Certificate.ReplayDirectWitness

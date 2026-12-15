@@ -2,8 +2,8 @@ module
 
 public import EN.Certificate.ReplayPentagonProfile
 public import EN.Certificate.ReplayMin.Minimum4
-public import EN.Certificate.ReplayPentagon.Pentagon4Part00
-public import EN.Certificate.ReplayPentagon.Pentagon4Part01
+public import EN.Certificate.ReplayPentagon.Pentagon2Part00
+
 
 @[expose] public section
 

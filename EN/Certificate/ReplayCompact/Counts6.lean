@@ -2,11 +2,11 @@ module
 
 public import EN.Certificate.ReplayCompactKeys
 public import EN.Certificate.ReplayMin.Minimum6
-public import EN.Certificate.ReplayCompact.Counts6Part000
+public import EN.Certificate.ReplayCompact.Counts2Part000
 
 
 
-public import EN.Certificate.ReplayCompact.Counts6Part004
+
 
 
 
@@ -14,13 +14,13 @@ public import EN.Certificate.ReplayCompact.Counts6Part008
 
 
 
-public import EN.Certificate.ReplayCompact.Counts6Part012
 
-public import EN.Certificate.ReplayCompact.Counts6Part014
-public import EN.Certificate.ReplayCompact.Counts6Part015
-public import EN.Certificate.ReplayCompact.Counts6Part016
-public import EN.Certificate.ReplayCompact.Counts6Part017
-public import EN.Certificate.ReplayCompact.Counts6Part018
+
+
+
+
+
+
 public import EN.Certificate.ReplayCompact.Counts6Part019
 
 @[expose] public section
