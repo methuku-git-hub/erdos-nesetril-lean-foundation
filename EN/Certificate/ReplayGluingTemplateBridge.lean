@@ -29,6 +29,6 @@ theorem treeMaskGluingCellOK_of_checkedMarks (block : CertificateBlock) (root : 
     treeMaskGluingCellOK block root i j left.present right.present witnesses keys = true := by
   apply treeMaskGluingCellOK_of_template block root i j left.present right.present t witnesses keys
   simpa only [checkedMarkGluingCellOK, templateMaskGluingCellOK, RootedFlag.gluingMarks_eq_data,
-    left.checked, right.checked] using h
+    left.checked, right.checked, left.shape_eq, right.shape_eq] using h
 
 end EN.Certificate

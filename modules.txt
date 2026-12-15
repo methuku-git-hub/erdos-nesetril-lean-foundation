@@ -384,3 +384,4 @@ ENReplay.StreamRow
 ENReplay.PackedOrbits
 ENReplay.RouteLiteral
 ENReplay.SparseVectorLiteral
+ENReplay.RowLiteral
