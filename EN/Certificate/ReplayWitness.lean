@@ -18,11 +18,28 @@ structure ReplayPermutation where
   images : Array ℕ
   inverseImages : Array ℕ
 
+/-- On a finite set the left inverse law already implies both inverse laws.
+Check just one list of images. The result decides the original conjunction. -/
+def inverseDecision {k : ℕ} (f g : Fin k → Fin k) :
+    Decidable ((∀ i, g (f i) = i) ∧ (∀ i, f (g i) = i)) :=
+  if h : (List.finRange k).all (fun i => g (f i) == i) = true then
+    isTrue (by
+      have left : Function.LeftInverse g f := fun i =>
+        beq_iff_eq.mp (List.all_eq_true.mp h i (List.mem_finRange i))
+      have surj := Finite.surjective_of_injective left.injective
+      refine ⟨left, ?_⟩
+      intro i
+      obtain ⟨j, rfl⟩ := surj i
+      exact congrArg f (left j))
+  else
+    isFalse (fun laws => h (List.all_eq_true.mpr fun i _ => beq_iff_eq.mpr (laws.1 i)))
+
 /-- Check both inverse laws using the finite domain. -/
 def ReplayPermutation.decode (p : ReplayPermutation) (n : Fin 6) :
     Option (Equiv.Perm (Fin (n.val + 2))) :=
   let f (i : Fin (n.val + 2)) : Fin (n.val + 2) := Fin.ofNat _ p.images[i.val]!
   let g (i : Fin (n.val + 2)) : Fin (n.val + 2) := Fin.ofNat _ p.inverseImages[i.val]!
+  letI := inverseDecision f g
   if h : (∀ i, g (f i) = i) ∧ (∀ i, f (g i) = i) then some ⟨f, g, h.1, h.2⟩ else none
 
 /-- Relabel one graph using bit remapping for the adjacency mask. -/

@@ -271,3 +271,23 @@ theorem minimumMasks_of_headWitnesses {n : Fin 6} (h : n.val + 1 < 6)
   exact maskHeadBoundChunks_sound h reps candidates witnesses hc hb d hd
 
 end EN.Certificate
+
+namespace EN.Certificate
+
+/-- Check the numeric lower bound in head order directly. -/
+def lowerHeads {n : Fin 6} (lookup : ℕ → Option (ActiveMask n)) (cs : List (ActiveMask n))
+    (ws : List MaskWitness) : Bool :=
+  (cs.zip ws).all fun (c, w) =>
+    (lookup w.representative).any fun r => decide (r ≤ c)
+
+theorem headBound_direct {n : Fin 6} (h : n.val + 1 < 6)
+    (reps : Array (ActiveMask (Next n h))) (old : List (ActiveMask n)) (ws : List MaskWitness)
+    (lookup : ℕ → Option (ActiveMask (Next n h))) (he : ∀ i, lookup i = reps[i]?) :
+    maskHeadBoundOK h reps (extensionMasks h old) ws =
+    lowerHeads lookup (headExtensions h old) ws := by
+  rw [headExtensions_eq_move]
+  simp only [lowerHeads, maskHeadBoundOK, List.zip_map_left, List.all_map,
+    Function.comp_def, permuteMaskFast_eq, he]
+  rfl
+
+end EN.Certificate

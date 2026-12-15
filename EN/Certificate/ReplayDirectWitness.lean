@@ -13,6 +13,13 @@ structure VerifiedReplayKey where
   key : PatternKey
   canonical : ∃ K, serialize K = key
 
+/-- Reuse a proof for a list of canonical keys. The stored field is the
+literal key, so subsequent projections need no lookup in the list. -/
+def VerifiedReplayKey.entry (ks : List PatternKey)
+    (valid : ∀ k ∈ ks, ∃ K, serialize K = k)
+    (i : ℕ) (key : PatternKey) (h : ks[i]? = some key) : VerifiedReplayKey :=
+  ⟨key, valid _ (List.mem_of_getElem? h)⟩
+
 def replayDirectKeys : List (Fin 6 × ReplayLabel) →
     List (VerifiedReplayKey × ReplayPermutation) → Option (List PatternKey)
   | [], [] => some []

@@ -43,50 +43,66 @@ namespace EN.Certificate.ReplayMin.Minimum7
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck0 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [0]) ReplayGraph.Masks7.witnesses0 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [0]) ReplayGraph.Masks7.witnesses0 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [0]
+    ReplayGraph.Masks7.witnesses0 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck1 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [1]) ReplayGraph.Masks7.witnesses1 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [1]) ReplayGraph.Masks7.witnesses1 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [1]
+    ReplayGraph.Masks7.witnesses1 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck2 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [3]) ReplayGraph.Masks7.witnesses2 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [3]) ReplayGraph.Masks7.witnesses2 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [3]
+    ReplayGraph.Masks7.witnesses2 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck3 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [7]) ReplayGraph.Masks7.witnesses3 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [7]) ReplayGraph.Masks7.witnesses3 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [7]
+    ReplayGraph.Masks7.witnesses3 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck4 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [15]) ReplayGraph.Masks7.witnesses4 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [15]) ReplayGraph.Masks7.witnesses4 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [15]
+    ReplayGraph.Masks7.witnesses4 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck5 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [31]) ReplayGraph.Masks7.witnesses5 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [31]) ReplayGraph.Masks7.witnesses5 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [31]
+    ReplayGraph.Masks7.witnesses5 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck6 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [35]) ReplayGraph.Masks7.witnesses6 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [35]) ReplayGraph.Masks7.witnesses6 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [35]
+    ReplayGraph.Masks7.witnesses6 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck7 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [36]) ReplayGraph.Masks7.witnesses7 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [36]) ReplayGraph.Masks7.witnesses7 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [36]
+    ReplayGraph.Masks7.witnesses7 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 end EN.Certificate.ReplayMin.Minimum7
 end
@@ -98,50 +114,66 @@ namespace EN.Certificate.ReplayMin.Minimum7
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck8 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [37]) ReplayGraph.Masks7.witnesses8 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [37]) ReplayGraph.Masks7.witnesses8 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [37]
+    ReplayGraph.Masks7.witnesses8 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck9 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [39]) ReplayGraph.Masks7.witnesses9 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [39]) ReplayGraph.Masks7.witnesses9 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [39]
+    ReplayGraph.Masks7.witnesses9 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck10 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [44]) ReplayGraph.Masks7.witnesses10 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [44]) ReplayGraph.Masks7.witnesses10 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [44]
+    ReplayGraph.Masks7.witnesses10 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck11 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [45]) ReplayGraph.Masks7.witnesses11 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [45]) ReplayGraph.Masks7.witnesses11 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [45]
+    ReplayGraph.Masks7.witnesses11 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck12 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [47]) ReplayGraph.Masks7.witnesses12 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [47]) ReplayGraph.Masks7.witnesses12 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [47]
+    ReplayGraph.Masks7.witnesses12 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck13 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [60]) ReplayGraph.Masks7.witnesses13 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [60]) ReplayGraph.Masks7.witnesses13 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [60]
+    ReplayGraph.Masks7.witnesses13 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck14 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [61]) ReplayGraph.Masks7.witnesses14 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [61]) ReplayGraph.Masks7.witnesses14 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [61]
+    ReplayGraph.Masks7.witnesses14 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 5000000 in
 theorem headCheck15 : maskHeadBoundOK (n := 4) (by decide) ReplayGraph.Masks7.masks
-    (extensionMasks (n := 4) (by decide) [63]) ReplayGraph.Masks7.witnesses15 = true := by
-  decide +kernel
+    (extensionMasks (n := 4) (by decide) [63]) ReplayGraph.Masks7.witnesses15 = true :=
+  (headBound_direct (n := 4) (by decide) ReplayGraph.Masks7.masks [63]
+    ReplayGraph.Masks7.witnesses15 _ ReplayGraph.Masks7.lookupMask_eq).trans
+    (by decide +kernel)
 
 end EN.Certificate.ReplayMin.Minimum7
 end

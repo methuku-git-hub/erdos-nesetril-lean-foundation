@@ -79,3 +79,59 @@ theorem connected_iff_reached :
     exact ⟨fun a b => (reach a).symm.trans (reach b)⟩
 
 end EN.Certificate
+
+namespace EN.Certificate
+
+variable {V : Type*} [Fintype V] [DecidableEq V] (G : SimpleGraph V) [DecidableRel G.Adj]
+
+/-- Stop expanding when the current layer covers every vertex, or when
+the next layer has the same cardinality. Neighbour expansion is extensive,
+so either test establishes a fixed point. -/
+def reachUntil : ℕ → Finset V → Finset V
+  | 0, s => s
+  | k + 1, s =>
+    if s.card = Fintype.card V then s else
+    let t := addNeighbours G s
+    if s.card = t.card then s else reachUntil k t
+
+private theorem reach_fixed (v : V) (a k : ℕ)
+    (h : reached G v (a+1) = reached G v a) :
+    reached G v (a+k) = reached G v a := by
+  induction k with
+  | zero => rfl
+  | succ k ih => rw [← Nat.add_assoc, reached, ih]; exact h
+
+theorem reachUntil_eq (v : V) (a k : ℕ) :
+    reachUntil G k (reached G v a) = reached G v (a+k) := by
+  induction k generalizing a with
+  | zero => rfl
+  | succ k ih =>
+    have hs := reached_step_subset G v a
+    rw [reachUntil]
+    split
+    · rename_i h
+      apply (reach_fixed G v a (k+1) _).symm
+      exact (Finset.eq_of_subset_of_card_le hs
+        (by rw [h]; apply Finset.card_le_univ)).symm
+    · dsimp only
+      split
+      · rename_i h
+        exact (reach_fixed G v a (k+1) (Finset.eq_of_subset_of_card_le hs h.ge).symm).symm
+      · rw [show a + (k+1) = a+1+k by omega]
+        exact ih (a+1)
+
+theorem connected_iff_until :
+    G.Connected ↔ ∃ v : V, (reachUntil G (Fintype.card V) {v}).card = Fintype.card V := by
+  rw [connected_iff_reached]
+  apply exists_congr
+  intro v
+  have he := reachUntil_eq G v 0 (Fintype.card V)
+  rw [Nat.zero_add, reached] at he
+  rw [he]
+  constructor
+  · intro h
+    rw [h, Finset.card_univ]
+  · intro h
+    exact Finset.eq_of_subset_of_card_le (Finset.subset_univ _) (by rw [h, Finset.card_univ])
+
+end EN.Certificate

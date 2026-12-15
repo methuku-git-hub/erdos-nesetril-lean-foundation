@@ -154,3 +154,34 @@ theorem squareRowsFrom_append (block : CertificateBlock) (n den start a b : ℕ)
   simp only [Fin.val_castLE, Fin.val_natAdd, Nat.add_assoc]
 
 end EN.Certificate
+
+namespace EN.Certificate
+
+/-- A row group of a verified tile has exactly the required local offset. -/
+theorem squareRowsFrom_slice (block : CertificateBlock) (n den start width skip count : ℕ)
+    (h : skip + count ≤ width) :
+    ((squareRowsFrom block n den start width).drop skip).take count =
+      squareRowsFrom block n den (start + skip) count := by
+  apply List.ext_getElem
+  · simp only [List.length_take, List.length_drop, squareRowsFrom, List.length_ofFn]
+    omega
+  · intro i hi hi'
+    simp only [squareRowsFrom, List.getElem_take, List.getElem_drop, List.getElem_ofFn,
+      Nat.add_assoc]
+
+theorem squareRowsFrom_subtile (block : CertificateBlock) (n den start width skip count : ℕ)
+    (xs ys : List (List ℤ)) (h : skip + count ≤ width)
+    (hall : xs = squareRowsFrom block n den start width)
+    (hpart : (xs.drop skip).take count = ys) :
+    ys = squareRowsFrom block n den (start + skip) count := by
+  rw [← hpart, hall]
+  exact squareRowsFrom_slice _ _ _ _ _ _ _ h
+
+theorem matrixAppendBound (b n : ℕ) {xs ys : List (List ℤ)}
+    (hx : ∀ row ∈ xs, row.length = n ∧ ∀ d ∈ row, d.natAbs ≤ b)
+    (hy : ∀ row ∈ ys, row.length = n ∧ ∀ d ∈ row, d.natAbs ≤ b) :
+    ∀ row ∈ xs ++ ys, row.length = n ∧ ∀ d ∈ row, d.natAbs ≤ b := by
+  intro row hr
+  exact (List.mem_append.mp hr).elim (hx row) (hy row)
+
+end EN.Certificate

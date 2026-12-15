@@ -14,246 +14,246 @@ noncomputable def group6_8191 : List PatternKey := [⟨6, 8191, 0, 0, #[0, 0, 0,
 theorem group6_8191_valid : ∀ k ∈ group6_8191, ∃ K, serialize K = k :=
   sharedTargetsWithActionsOK_sound (8191 : ActiveMask 4) (ReplayMin.Minimum6.minimum _ (by decide +kernel)) ReplayCompact.Counts6.actions151 ReplayCompact.Counts6.actionsOK151 _ (by decide +kernel)
 noncomputable def v15699 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 0, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[0]? = some ⟨6, 8191, 0, 0, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 0 ⟨6, 8191, 0, 0, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15700 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 0, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[1]? = some ⟨6, 8191, 0, 0, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 1 ⟨6, 8191, 0, 0, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15701 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 0, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[2]? = some ⟨6, 8191, 0, 0, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 2 ⟨6, 8191, 0, 0, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15702 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 0, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[3]? = some ⟨6, 8191, 0, 0, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 3 ⟨6, 8191, 0, 0, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15703 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 0, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[4]? = some ⟨6, 8191, 0, 0, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 4 ⟨6, 8191, 0, 0, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15704 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 1, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[5]? = some ⟨6, 8191, 0, 1, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 5 ⟨6, 8191, 0, 1, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15705 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 1, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[6]? = some ⟨6, 8191, 0, 1, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 6 ⟨6, 8191, 0, 1, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15706 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 1, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[7]? = some ⟨6, 8191, 0, 1, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 7 ⟨6, 8191, 0, 1, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15707 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 1, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[8]? = some ⟨6, 8191, 0, 1, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 8 ⟨6, 8191, 0, 1, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15708 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 1, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[9]? = some ⟨6, 8191, 0, 1, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 9 ⟨6, 8191, 0, 1, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15709 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[10]? = some ⟨6, 8191, 0, 2, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 10 ⟨6, 8191, 0, 2, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15710 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[11]? = some ⟨6, 8191, 0, 2, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 11 ⟨6, 8191, 0, 2, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15711 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[12]? = some ⟨6, 8191, 0, 2, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 12 ⟨6, 8191, 0, 2, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15712 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[13]? = some ⟨6, 8191, 0, 2, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 13 ⟨6, 8191, 0, 2, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15713 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[14]? = some ⟨6, 8191, 0, 2, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 14 ⟨6, 8191, 0, 2, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15714 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[15]? = some ⟨6, 8191, 0, 2, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 15 ⟨6, 8191, 0, 2, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15715 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 2, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[16]? = some ⟨6, 8191, 0, 2, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 16 ⟨6, 8191, 0, 2, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15716 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 4, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[17]? = some ⟨6, 8191, 0, 4, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 17 ⟨6, 8191, 0, 4, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15717 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 4, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[18]? = some ⟨6, 8191, 0, 4, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 18 ⟨6, 8191, 0, 4, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15718 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 4, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[19]? = some ⟨6, 8191, 0, 4, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 19 ⟨6, 8191, 0, 4, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15719 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 4, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[20]? = some ⟨6, 8191, 0, 4, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 20 ⟨6, 8191, 0, 4, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15720 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 4, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[21]? = some ⟨6, 8191, 0, 4, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 21 ⟨6, 8191, 0, 4, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15721 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 4, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[22]? = some ⟨6, 8191, 0, 4, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 22 ⟨6, 8191, 0, 4, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15722 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 9, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[23]? = some ⟨6, 8191, 0, 9, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 23 ⟨6, 8191, 0, 9, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15723 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 9, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[24]? = some ⟨6, 8191, 0, 9, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 24 ⟨6, 8191, 0, 9, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15724 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 9, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[25]? = some ⟨6, 8191, 0, 9, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 25 ⟨6, 8191, 0, 9, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15725 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 9, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[26]? = some ⟨6, 8191, 0, 9, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 26 ⟨6, 8191, 0, 9, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15726 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 9, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[27]? = some ⟨6, 8191, 0, 9, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 27 ⟨6, 8191, 0, 9, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15727 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 9, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[28]? = some ⟨6, 8191, 0, 9, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 28 ⟨6, 8191, 0, 9, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15728 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 11, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[29]? = some ⟨6, 8191, 0, 11, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 29 ⟨6, 8191, 0, 11, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15729 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 11, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[30]? = some ⟨6, 8191, 0, 11, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 30 ⟨6, 8191, 0, 11, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15730 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 11, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[31]? = some ⟨6, 8191, 0, 11, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 31 ⟨6, 8191, 0, 11, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15731 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 11, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[32]? = some ⟨6, 8191, 0, 11, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 32 ⟨6, 8191, 0, 11, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15732 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 11, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[33]? = some ⟨6, 8191, 0, 11, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 33 ⟨6, 8191, 0, 11, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15733 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 12, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[34]? = some ⟨6, 8191, 0, 12, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 34 ⟨6, 8191, 0, 12, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15734 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 12, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[35]? = some ⟨6, 8191, 0, 12, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 35 ⟨6, 8191, 0, 12, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15735 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 12, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[36]? = some ⟨6, 8191, 0, 12, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 36 ⟨6, 8191, 0, 12, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15736 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 12, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[37]? = some ⟨6, 8191, 0, 12, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 37 ⟨6, 8191, 0, 12, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15737 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 0, 12, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[38]? = some ⟨6, 8191, 0, 12, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 38 ⟨6, 8191, 0, 12, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15738 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 2, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[39]? = some ⟨6, 8191, 2, 2, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 39 ⟨6, 8191, 2, 2, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15739 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 2, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[40]? = some ⟨6, 8191, 2, 2, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 40 ⟨6, 8191, 2, 2, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15740 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 2, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[41]? = some ⟨6, 8191, 2, 2, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 41 ⟨6, 8191, 2, 2, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15741 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 2, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[42]? = some ⟨6, 8191, 2, 2, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 42 ⟨6, 8191, 2, 2, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15742 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 2, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[43]? = some ⟨6, 8191, 2, 2, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 43 ⟨6, 8191, 2, 2, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15743 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 2, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[44]? = some ⟨6, 8191, 2, 2, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 44 ⟨6, 8191, 2, 2, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15744 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 3, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[45]? = some ⟨6, 8191, 2, 3, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 45 ⟨6, 8191, 2, 3, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15745 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 3, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[46]? = some ⟨6, 8191, 2, 3, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 46 ⟨6, 8191, 2, 3, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15746 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 3, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[47]? = some ⟨6, 8191, 2, 3, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 47 ⟨6, 8191, 2, 3, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15747 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 3, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[48]? = some ⟨6, 8191, 2, 3, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 48 ⟨6, 8191, 2, 3, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15748 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 3, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[49]? = some ⟨6, 8191, 2, 3, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 49 ⟨6, 8191, 2, 3, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15749 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 4, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[50]? = some ⟨6, 8191, 2, 4, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 50 ⟨6, 8191, 2, 4, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15750 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 4, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[51]? = some ⟨6, 8191, 2, 4, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 51 ⟨6, 8191, 2, 4, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15751 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 4, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[52]? = some ⟨6, 8191, 2, 4, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 52 ⟨6, 8191, 2, 4, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15752 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 4, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[53]? = some ⟨6, 8191, 2, 4, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 53 ⟨6, 8191, 2, 4, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15753 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 4, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[54]? = some ⟨6, 8191, 2, 4, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 54 ⟨6, 8191, 2, 4, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15754 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 4, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[55]? = some ⟨6, 8191, 2, 4, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 55 ⟨6, 8191, 2, 4, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15755 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 6, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[56]? = some ⟨6, 8191, 2, 6, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 56 ⟨6, 8191, 2, 6, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15756 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 6, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[57]? = some ⟨6, 8191, 2, 6, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 57 ⟨6, 8191, 2, 6, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15757 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 6, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[58]? = some ⟨6, 8191, 2, 6, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 58 ⟨6, 8191, 2, 6, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15758 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 6, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[59]? = some ⟨6, 8191, 2, 6, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 59 ⟨6, 8191, 2, 6, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15759 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 6, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[60]? = some ⟨6, 8191, 2, 6, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 60 ⟨6, 8191, 2, 6, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15760 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 6, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[61]? = some ⟨6, 8191, 2, 6, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 61 ⟨6, 8191, 2, 6, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15761 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 7, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[62]? = some ⟨6, 8191, 2, 7, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 62 ⟨6, 8191, 2, 7, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15762 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 7, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[63]? = some ⟨6, 8191, 2, 7, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 63 ⟨6, 8191, 2, 7, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15763 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 7, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[64]? = some ⟨6, 8191, 2, 7, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 64 ⟨6, 8191, 2, 7, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15764 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 7, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[65]? = some ⟨6, 8191, 2, 7, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 65 ⟨6, 8191, 2, 7, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15765 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 7, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[66]? = some ⟨6, 8191, 2, 7, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 66 ⟨6, 8191, 2, 7, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15766 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[67]? = some ⟨6, 8191, 2, 8, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 67 ⟨6, 8191, 2, 8, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15767 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[68]? = some ⟨6, 8191, 2, 8, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 68 ⟨6, 8191, 2, 8, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15768 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[69]? = some ⟨6, 8191, 2, 8, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 69 ⟨6, 8191, 2, 8, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15769 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[70]? = some ⟨6, 8191, 2, 8, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 70 ⟨6, 8191, 2, 8, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15770 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[71]? = some ⟨6, 8191, 2, 8, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 71 ⟨6, 8191, 2, 8, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15771 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[72]? = some ⟨6, 8191, 2, 8, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 72 ⟨6, 8191, 2, 8, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15772 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 8, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[73]? = some ⟨6, 8191, 2, 8, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 73 ⟨6, 8191, 2, 8, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15773 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 12, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[74]? = some ⟨6, 8191, 2, 12, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 74 ⟨6, 8191, 2, 12, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15774 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 12, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[75]? = some ⟨6, 8191, 2, 12, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 75 ⟨6, 8191, 2, 12, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15775 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 12, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[76]? = some ⟨6, 8191, 2, 12, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 76 ⟨6, 8191, 2, 12, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15776 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 12, #[0, 0, 0, 1, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[77]? = some ⟨6, 8191, 2, 12, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 77 ⟨6, 8191, 2, 12, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15777 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 12, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[78]? = some ⟨6, 8191, 2, 12, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 78 ⟨6, 8191, 2, 12, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15778 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 2, 12, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[79]? = some ⟨6, 8191, 2, 12, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 79 ⟨6, 8191, 2, 12, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15779 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 4, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[80]? = some ⟨6, 8191, 4, 4, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 80 ⟨6, 8191, 4, 4, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15780 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 4, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[81]? = some ⟨6, 8191, 4, 4, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 81 ⟨6, 8191, 4, 4, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15781 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 4, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[82]? = some ⟨6, 8191, 4, 4, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 82 ⟨6, 8191, 4, 4, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15782 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 4, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[83]? = some ⟨6, 8191, 4, 4, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 83 ⟨6, 8191, 4, 4, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15783 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 4, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[84]? = some ⟨6, 8191, 4, 4, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 84 ⟨6, 8191, 4, 4, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15784 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 8, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[85]? = some ⟨6, 8191, 4, 8, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 85 ⟨6, 8191, 4, 8, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15785 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 8, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[86]? = some ⟨6, 8191, 4, 8, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 86 ⟨6, 8191, 4, 8, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15786 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 8, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[87]? = some ⟨6, 8191, 4, 8, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 87 ⟨6, 8191, 4, 8, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15787 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 8, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[88]? = some ⟨6, 8191, 4, 8, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 88 ⟨6, 8191, 4, 8, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15788 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 8, #[0, 1, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[89]? = some ⟨6, 8191, 4, 8, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 89 ⟨6, 8191, 4, 8, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15789 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 12, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[90]? = some ⟨6, 8191, 4, 12, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 90 ⟨6, 8191, 4, 12, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15790 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 12, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[91]? = some ⟨6, 8191, 4, 12, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 91 ⟨6, 8191, 4, 12, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15791 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 12, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[92]? = some ⟨6, 8191, 4, 12, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 92 ⟨6, 8191, 4, 12, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15792 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 12, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[93]? = some ⟨6, 8191, 4, 12, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 93 ⟨6, 8191, 4, 12, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15793 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 4, 12, #[1, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[94]? = some ⟨6, 8191, 4, 12, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 94 ⟨6, 8191, 4, 12, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15794 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 12, 12, #[0, 0, 0, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[95]? = some ⟨6, 8191, 12, 12, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 95 ⟨6, 8191, 12, 12, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15795 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 12, 12, #[0, 0, 0, 0, 0, 1]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[96]? = some ⟨6, 8191, 12, 12, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 96 ⟨6, 8191, 12, 12, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15796 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 12, 12, #[0, 0, 0, 0, 1, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[97]? = some ⟨6, 8191, 12, 12, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 97 ⟨6, 8191, 12, 12, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15797 : VerifiedReplayKey :=
-  ⟨⟨6, 8191, 12, 12, #[0, 0, 1, 0, 0, 0]⟩, group6_8191_valid _ (List.mem_of_getElem? (show group6_8191[98]? = some ⟨6, 8191, 12, 12, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_8191 group6_8191_valid 98 ⟨6, 8191, 12, 12, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def group6_15870 : List PatternKey := [⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 1]⟩, ⟨6, 15870, 1, 1, #[0, 0, 0, 1, 0, 0]⟩, ⟨6, 15870, 1, 1, #[0, 0, 1, 0, 0, 0]⟩, ⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 1]⟩, ⟨6, 15870, 1, 2, #[0, 0, 0, 1, 0, 0]⟩, ⟨6, 15870, 1, 2, #[0, 1, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 2, #[1, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 1]⟩, ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 1, 0]⟩, ⟨6, 15870, 1, 3, #[0, 1, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 3, #[1, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 1]⟩, ⟨6, 15870, 1, 6, #[0, 0, 0, 1, 0, 0]⟩, ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 0]⟩, ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 1]⟩, ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 1, 0]⟩, ⟨6, 15870, 1, 7, #[0, 1, 0, 0, 0, 0]⟩]
 theorem group6_15870_valid : ∀ k ∈ group6_15870, ∃ K, serialize K = k :=
   sharedTargetsWithActionsOK_sound (15870 : ActiveMask 4) (ReplayMin.Minimum6.minimum _ (by decide +kernel)) ReplayCompact.Counts6.actions152 ReplayCompact.Counts6.actionsOK152 _ (by decide +kernel)
 noncomputable def v15798 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[0]? = some ⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 0 ⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15799 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 1]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[1]? = some ⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 1 ⟨6, 15870, 1, 1, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15800 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 1, #[0, 0, 0, 1, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[2]? = some ⟨6, 15870, 1, 1, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 2 ⟨6, 15870, 1, 1, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15801 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 1, #[0, 0, 1, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[3]? = some ⟨6, 15870, 1, 1, #[0, 0, 1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 3 ⟨6, 15870, 1, 1, #[0, 0, 1, 0, 0, 0]⟩ rfl
 noncomputable def v15802 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[4]? = some ⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 4 ⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15803 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 1]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[5]? = some ⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 5 ⟨6, 15870, 1, 2, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15804 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 2, #[0, 0, 0, 1, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[6]? = some ⟨6, 15870, 1, 2, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 6 ⟨6, 15870, 1, 2, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15805 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 2, #[0, 1, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[7]? = some ⟨6, 15870, 1, 2, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 7 ⟨6, 15870, 1, 2, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15806 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 2, #[1, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[8]? = some ⟨6, 15870, 1, 2, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 8 ⟨6, 15870, 1, 2, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15807 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[9]? = some ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 9 ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15808 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 1]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[10]? = some ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 10 ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15809 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 3, #[0, 0, 0, 0, 1, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[11]? = some ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 11 ⟨6, 15870, 1, 3, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15810 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 3, #[0, 1, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[12]? = some ⟨6, 15870, 1, 3, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 12 ⟨6, 15870, 1, 3, #[0, 1, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15811 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 3, #[1, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[13]? = some ⟨6, 15870, 1, 3, #[1, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 13 ⟨6, 15870, 1, 3, #[1, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15812 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[14]? = some ⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 14 ⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15813 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 1]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[15]? = some ⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 15 ⟨6, 15870, 1, 6, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15814 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 6, #[0, 0, 0, 1, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[16]? = some ⟨6, 15870, 1, 6, #[0, 0, 0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 16 ⟨6, 15870, 1, 6, #[0, 0, 0, 1, 0, 0]⟩ rfl
 noncomputable def v15815 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[17]? = some ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 17 ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v15816 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 1]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[18]? = some ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 18 ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 0, 1]⟩ rfl
 noncomputable def v15817 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 7, #[0, 0, 0, 0, 1, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[19]? = some ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 19 ⟨6, 15870, 1, 7, #[0, 0, 0, 0, 1, 0]⟩ rfl
 noncomputable def v15818 : VerifiedReplayKey :=
-  ⟨⟨6, 15870, 1, 7, #[0, 1, 0, 0, 0, 0]⟩, group6_15870_valid _ (List.mem_of_getElem? (show group6_15870[20]? = some ⟨6, 15870, 1, 7, #[0, 1, 0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry group6_15870 group6_15870_valid 20 ⟨6, 15870, 1, 7, #[0, 1, 0, 0, 0, 0]⟩ rfl
 end EN.Certificate.SharedKeys

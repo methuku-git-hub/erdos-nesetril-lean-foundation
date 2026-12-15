@@ -9,1229 +9,1229 @@ namespace EN.Certificate.SharedKeys
 set_option maxRecDepth 150000
 set_option maxHeartbeats 100000000
 noncomputable def v00113 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[0]? = some ⟨4, 7, 0, 0, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 0 ⟨4, 7, 0, 0, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00114 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[1]? = some ⟨4, 7, 0, 0, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 1 ⟨4, 7, 0, 0, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00115 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[2]? = some ⟨4, 7, 0, 0, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 2 ⟨4, 7, 0, 0, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00116 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[3]? = some ⟨4, 7, 0, 0, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 3 ⟨4, 7, 0, 0, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00117 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[4]? = some ⟨4, 7, 0, 0, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 4 ⟨4, 7, 0, 0, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00118 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[5]? = some ⟨4, 7, 0, 0, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 5 ⟨4, 7, 0, 0, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00119 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[6]? = some ⟨4, 7, 0, 0, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 6 ⟨4, 7, 0, 0, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00120 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[7]? = some ⟨4, 7, 0, 0, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 7 ⟨4, 7, 0, 0, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00121 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[8]? = some ⟨4, 7, 0, 0, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 8 ⟨4, 7, 0, 0, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00122 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[9]? = some ⟨4, 7, 0, 0, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 9 ⟨4, 7, 0, 0, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00123 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[10]? = some ⟨4, 7, 0, 0, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 10 ⟨4, 7, 0, 0, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00124 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[11]? = some ⟨4, 7, 0, 0, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 11 ⟨4, 7, 0, 0, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00125 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[12]? = some ⟨4, 7, 0, 0, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 12 ⟨4, 7, 0, 0, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00126 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[13]? = some ⟨4, 7, 0, 0, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 13 ⟨4, 7, 0, 0, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00127 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[14]? = some ⟨4, 7, 0, 0, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 14 ⟨4, 7, 0, 0, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00128 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[15]? = some ⟨4, 7, 0, 0, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 15 ⟨4, 7, 0, 0, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00129 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[16]? = some ⟨4, 7, 0, 0, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 16 ⟨4, 7, 0, 0, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00130 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[17]? = some ⟨4, 7, 0, 0, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 17 ⟨4, 7, 0, 0, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00131 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[18]? = some ⟨4, 7, 0, 0, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 18 ⟨4, 7, 0, 0, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00132 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[19]? = some ⟨4, 7, 0, 0, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 19 ⟨4, 7, 0, 0, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00133 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[20]? = some ⟨4, 7, 0, 0, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 20 ⟨4, 7, 0, 0, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00134 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[21]? = some ⟨4, 7, 0, 0, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 21 ⟨4, 7, 0, 0, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00135 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[22]? = some ⟨4, 7, 0, 0, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 22 ⟨4, 7, 0, 0, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00136 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 0, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[23]? = some ⟨4, 7, 0, 0, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 23 ⟨4, 7, 0, 0, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00137 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[24]? = some ⟨4, 7, 0, 1, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 24 ⟨4, 7, 0, 1, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00138 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[25]? = some ⟨4, 7, 0, 1, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 25 ⟨4, 7, 0, 1, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00139 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[26]? = some ⟨4, 7, 0, 1, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 26 ⟨4, 7, 0, 1, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00140 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[27]? = some ⟨4, 7, 0, 1, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 27 ⟨4, 7, 0, 1, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00141 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[28]? = some ⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 28 ⟨4, 7, 0, 1, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00142 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[29]? = some ⟨4, 7, 0, 1, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 29 ⟨4, 7, 0, 1, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00143 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[30]? = some ⟨4, 7, 0, 1, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 30 ⟨4, 7, 0, 1, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00144 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[31]? = some ⟨4, 7, 0, 1, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 31 ⟨4, 7, 0, 1, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00145 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[32]? = some ⟨4, 7, 0, 1, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 32 ⟨4, 7, 0, 1, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00146 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[33]? = some ⟨4, 7, 0, 1, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 33 ⟨4, 7, 0, 1, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00147 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[34]? = some ⟨4, 7, 0, 1, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 34 ⟨4, 7, 0, 1, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00148 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[35]? = some ⟨4, 7, 0, 1, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 35 ⟨4, 7, 0, 1, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00149 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[36]? = some ⟨4, 7, 0, 1, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 36 ⟨4, 7, 0, 1, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00150 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[37]? = some ⟨4, 7, 0, 1, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 37 ⟨4, 7, 0, 1, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00151 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[38]? = some ⟨4, 7, 0, 1, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 38 ⟨4, 7, 0, 1, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00152 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[39]? = some ⟨4, 7, 0, 1, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 39 ⟨4, 7, 0, 1, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00153 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[40]? = some ⟨4, 7, 0, 1, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 40 ⟨4, 7, 0, 1, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00154 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[41]? = some ⟨4, 7, 0, 1, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 41 ⟨4, 7, 0, 1, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00155 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[42]? = some ⟨4, 7, 0, 1, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 42 ⟨4, 7, 0, 1, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00156 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[43]? = some ⟨4, 7, 0, 1, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 43 ⟨4, 7, 0, 1, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00157 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[44]? = some ⟨4, 7, 0, 1, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 44 ⟨4, 7, 0, 1, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00158 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[45]? = some ⟨4, 7, 0, 1, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 45 ⟨4, 7, 0, 1, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00159 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[46]? = some ⟨4, 7, 0, 1, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 46 ⟨4, 7, 0, 1, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00160 : VerifiedReplayKey :=
-  ⟨⟨4, 7, 0, 1, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys7[47]? = some ⟨4, 7, 0, 1, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys7 EN.Certificate.ReplayCatalogueKeys.Size4.keys7_valid 47 ⟨4, 7, 0, 1, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00161 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[0]? = some ⟨4, 13, 0, 0, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 0 ⟨4, 13, 0, 0, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00162 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[1]? = some ⟨4, 13, 0, 0, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 1 ⟨4, 13, 0, 0, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00163 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[2]? = some ⟨4, 13, 0, 0, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 2 ⟨4, 13, 0, 0, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00164 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[3]? = some ⟨4, 13, 0, 0, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 3 ⟨4, 13, 0, 0, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00165 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[4]? = some ⟨4, 13, 0, 0, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 4 ⟨4, 13, 0, 0, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00166 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[5]? = some ⟨4, 13, 0, 0, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 5 ⟨4, 13, 0, 0, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00167 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[6]? = some ⟨4, 13, 0, 0, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 6 ⟨4, 13, 0, 0, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00168 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[7]? = some ⟨4, 13, 0, 0, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 7 ⟨4, 13, 0, 0, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00169 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[8]? = some ⟨4, 13, 0, 0, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 8 ⟨4, 13, 0, 0, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00170 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[9]? = some ⟨4, 13, 0, 0, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 9 ⟨4, 13, 0, 0, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00171 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[10]? = some ⟨4, 13, 0, 0, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 10 ⟨4, 13, 0, 0, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00172 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[11]? = some ⟨4, 13, 0, 0, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 11 ⟨4, 13, 0, 0, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00173 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[12]? = some ⟨4, 13, 0, 0, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 12 ⟨4, 13, 0, 0, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00174 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[13]? = some ⟨4, 13, 0, 0, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 13 ⟨4, 13, 0, 0, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00175 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[14]? = some ⟨4, 13, 0, 0, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 14 ⟨4, 13, 0, 0, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00176 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[15]? = some ⟨4, 13, 0, 0, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 15 ⟨4, 13, 0, 0, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00177 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[16]? = some ⟨4, 13, 0, 0, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 16 ⟨4, 13, 0, 0, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00178 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[17]? = some ⟨4, 13, 0, 0, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 17 ⟨4, 13, 0, 0, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00179 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 0, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[18]? = some ⟨4, 13, 0, 0, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 18 ⟨4, 13, 0, 0, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00180 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[19]? = some ⟨4, 13, 0, 2, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 19 ⟨4, 13, 0, 2, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00181 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[20]? = some ⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 20 ⟨4, 13, 0, 2, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00182 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[21]? = some ⟨4, 13, 0, 2, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 21 ⟨4, 13, 0, 2, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00183 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[22]? = some ⟨4, 13, 0, 2, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 22 ⟨4, 13, 0, 2, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00184 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[23]? = some ⟨4, 13, 0, 2, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 23 ⟨4, 13, 0, 2, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00185 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[24]? = some ⟨4, 13, 0, 2, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 24 ⟨4, 13, 0, 2, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00186 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[25]? = some ⟨4, 13, 0, 2, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 25 ⟨4, 13, 0, 2, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00187 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[26]? = some ⟨4, 13, 0, 2, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 26 ⟨4, 13, 0, 2, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00188 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[27]? = some ⟨4, 13, 0, 2, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 27 ⟨4, 13, 0, 2, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00189 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[28]? = some ⟨4, 13, 0, 2, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 28 ⟨4, 13, 0, 2, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00190 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[29]? = some ⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 29 ⟨4, 13, 0, 2, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00191 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[30]? = some ⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 30 ⟨4, 13, 0, 2, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00192 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[31]? = some ⟨4, 13, 0, 2, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 31 ⟨4, 13, 0, 2, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00193 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[32]? = some ⟨4, 13, 0, 2, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 32 ⟨4, 13, 0, 2, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00194 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[33]? = some ⟨4, 13, 0, 2, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 33 ⟨4, 13, 0, 2, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00195 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[34]? = some ⟨4, 13, 0, 2, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 34 ⟨4, 13, 0, 2, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00196 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[35]? = some ⟨4, 13, 0, 2, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 35 ⟨4, 13, 0, 2, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00197 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[36]? = some ⟨4, 13, 0, 2, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 36 ⟨4, 13, 0, 2, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00198 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[37]? = some ⟨4, 13, 0, 2, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 37 ⟨4, 13, 0, 2, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00199 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[38]? = some ⟨4, 13, 0, 2, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 38 ⟨4, 13, 0, 2, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00200 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[39]? = some ⟨4, 13, 0, 2, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 39 ⟨4, 13, 0, 2, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00201 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[40]? = some ⟨4, 13, 0, 2, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 40 ⟨4, 13, 0, 2, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00202 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[41]? = some ⟨4, 13, 0, 2, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 41 ⟨4, 13, 0, 2, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00203 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[42]? = some ⟨4, 13, 0, 2, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 42 ⟨4, 13, 0, 2, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00204 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[43]? = some ⟨4, 13, 0, 2, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 43 ⟨4, 13, 0, 2, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00205 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[44]? = some ⟨4, 13, 0, 2, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 44 ⟨4, 13, 0, 2, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00206 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[45]? = some ⟨4, 13, 0, 2, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 45 ⟨4, 13, 0, 2, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00207 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[46]? = some ⟨4, 13, 0, 2, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 46 ⟨4, 13, 0, 2, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00208 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[47]? = some ⟨4, 13, 0, 2, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 47 ⟨4, 13, 0, 2, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00209 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[48]? = some ⟨4, 13, 0, 2, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 48 ⟨4, 13, 0, 2, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00210 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[49]? = some ⟨4, 13, 0, 2, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 49 ⟨4, 13, 0, 2, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00211 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[50]? = some ⟨4, 13, 0, 2, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 50 ⟨4, 13, 0, 2, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00212 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[51]? = some ⟨4, 13, 0, 2, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 51 ⟨4, 13, 0, 2, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00213 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[52]? = some ⟨4, 13, 0, 2, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 52 ⟨4, 13, 0, 2, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00214 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 0, 2, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[53]? = some ⟨4, 13, 0, 2, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 53 ⟨4, 13, 0, 2, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00215 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[54]? = some ⟨4, 13, 2, 2, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 54 ⟨4, 13, 2, 2, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00216 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[55]? = some ⟨4, 13, 2, 2, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 55 ⟨4, 13, 2, 2, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00217 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[56]? = some ⟨4, 13, 2, 2, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 56 ⟨4, 13, 2, 2, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00218 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[57]? = some ⟨4, 13, 2, 2, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 57 ⟨4, 13, 2, 2, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00219 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[58]? = some ⟨4, 13, 2, 2, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 58 ⟨4, 13, 2, 2, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00220 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[59]? = some ⟨4, 13, 2, 2, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 59 ⟨4, 13, 2, 2, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00221 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[60]? = some ⟨4, 13, 2, 2, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 60 ⟨4, 13, 2, 2, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00222 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[61]? = some ⟨4, 13, 2, 2, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 61 ⟨4, 13, 2, 2, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00223 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[62]? = some ⟨4, 13, 2, 2, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 62 ⟨4, 13, 2, 2, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00224 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[63]? = some ⟨4, 13, 2, 2, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 63 ⟨4, 13, 2, 2, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00225 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[64]? = some ⟨4, 13, 2, 2, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 64 ⟨4, 13, 2, 2, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00226 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[65]? = some ⟨4, 13, 2, 2, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 65 ⟨4, 13, 2, 2, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00227 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[66]? = some ⟨4, 13, 2, 2, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 66 ⟨4, 13, 2, 2, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00228 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[67]? = some ⟨4, 13, 2, 2, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 67 ⟨4, 13, 2, 2, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00229 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[68]? = some ⟨4, 13, 2, 2, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 68 ⟨4, 13, 2, 2, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00230 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[69]? = some ⟨4, 13, 2, 2, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 69 ⟨4, 13, 2, 2, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00231 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[70]? = some ⟨4, 13, 2, 2, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 70 ⟨4, 13, 2, 2, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00232 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[71]? = some ⟨4, 13, 2, 2, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 71 ⟨4, 13, 2, 2, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00233 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[72]? = some ⟨4, 13, 2, 2, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 72 ⟨4, 13, 2, 2, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00234 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[73]? = some ⟨4, 13, 2, 2, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 73 ⟨4, 13, 2, 2, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00235 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[74]? = some ⟨4, 13, 2, 2, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 74 ⟨4, 13, 2, 2, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00236 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[75]? = some ⟨4, 13, 2, 2, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 75 ⟨4, 13, 2, 2, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00237 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[76]? = some ⟨4, 13, 2, 2, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 76 ⟨4, 13, 2, 2, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00238 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[77]? = some ⟨4, 13, 2, 2, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 77 ⟨4, 13, 2, 2, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00239 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[78]? = some ⟨4, 13, 2, 2, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 78 ⟨4, 13, 2, 2, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00240 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[79]? = some ⟨4, 13, 2, 2, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 79 ⟨4, 13, 2, 2, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00241 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[80]? = some ⟨4, 13, 2, 2, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 80 ⟨4, 13, 2, 2, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00242 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[81]? = some ⟨4, 13, 2, 2, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 81 ⟨4, 13, 2, 2, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00243 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[82]? = some ⟨4, 13, 2, 2, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 82 ⟨4, 13, 2, 2, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00244 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[83]? = some ⟨4, 13, 2, 2, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 83 ⟨4, 13, 2, 2, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00245 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[84]? = some ⟨4, 13, 2, 2, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 84 ⟨4, 13, 2, 2, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00246 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[85]? = some ⟨4, 13, 2, 2, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 85 ⟨4, 13, 2, 2, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00247 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[86]? = some ⟨4, 13, 2, 2, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 86 ⟨4, 13, 2, 2, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00248 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[87]? = some ⟨4, 13, 2, 2, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 87 ⟨4, 13, 2, 2, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00249 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 2, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[88]? = some ⟨4, 13, 2, 2, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 88 ⟨4, 13, 2, 2, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00250 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[89]? = some ⟨4, 13, 2, 3, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 89 ⟨4, 13, 2, 3, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00251 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[90]? = some ⟨4, 13, 2, 3, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 90 ⟨4, 13, 2, 3, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00252 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[91]? = some ⟨4, 13, 2, 3, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 91 ⟨4, 13, 2, 3, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00253 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[92]? = some ⟨4, 13, 2, 3, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 92 ⟨4, 13, 2, 3, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00254 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[93]? = some ⟨4, 13, 2, 3, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 93 ⟨4, 13, 2, 3, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00255 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[94]? = some ⟨4, 13, 2, 3, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 94 ⟨4, 13, 2, 3, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00256 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[95]? = some ⟨4, 13, 2, 3, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 95 ⟨4, 13, 2, 3, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00257 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[96]? = some ⟨4, 13, 2, 3, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 96 ⟨4, 13, 2, 3, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00258 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[97]? = some ⟨4, 13, 2, 3, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 97 ⟨4, 13, 2, 3, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00259 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[98]? = some ⟨4, 13, 2, 3, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 98 ⟨4, 13, 2, 3, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00260 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[99]? = some ⟨4, 13, 2, 3, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 99 ⟨4, 13, 2, 3, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00261 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[100]? = some ⟨4, 13, 2, 3, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 100 ⟨4, 13, 2, 3, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00262 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[101]? = some ⟨4, 13, 2, 3, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 101 ⟨4, 13, 2, 3, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00263 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[102]? = some ⟨4, 13, 2, 3, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 102 ⟨4, 13, 2, 3, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00264 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[103]? = some ⟨4, 13, 2, 3, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 103 ⟨4, 13, 2, 3, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00265 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[104]? = some ⟨4, 13, 2, 3, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 104 ⟨4, 13, 2, 3, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00266 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[105]? = some ⟨4, 13, 2, 3, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 105 ⟨4, 13, 2, 3, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00267 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[106]? = some ⟨4, 13, 2, 3, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 106 ⟨4, 13, 2, 3, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00268 : VerifiedReplayKey :=
-  ⟨⟨4, 13, 2, 3, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys13[107]? = some ⟨4, 13, 2, 3, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys13 EN.Certificate.ReplayCatalogueKeys.Size4.keys13_valid 107 ⟨4, 13, 2, 3, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00269 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[0]? = some ⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 0 ⟨4, 15, 0, 0, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00270 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[1]? = some ⟨4, 15, 0, 0, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 1 ⟨4, 15, 0, 0, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00271 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[2]? = some ⟨4, 15, 0, 0, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 2 ⟨4, 15, 0, 0, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00272 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[3]? = some ⟨4, 15, 0, 0, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 3 ⟨4, 15, 0, 0, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00273 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[4]? = some ⟨4, 15, 0, 0, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 4 ⟨4, 15, 0, 0, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00274 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[5]? = some ⟨4, 15, 0, 0, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 5 ⟨4, 15, 0, 0, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00275 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[6]? = some ⟨4, 15, 0, 0, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 6 ⟨4, 15, 0, 0, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00276 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[7]? = some ⟨4, 15, 0, 0, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 7 ⟨4, 15, 0, 0, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00277 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[8]? = some ⟨4, 15, 0, 0, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 8 ⟨4, 15, 0, 0, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00278 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[9]? = some ⟨4, 15, 0, 0, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 9 ⟨4, 15, 0, 0, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00279 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[10]? = some ⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 10 ⟨4, 15, 0, 0, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00280 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[11]? = some ⟨4, 15, 0, 0, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 11 ⟨4, 15, 0, 0, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00281 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[12]? = some ⟨4, 15, 0, 0, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 12 ⟨4, 15, 0, 0, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00282 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[13]? = some ⟨4, 15, 0, 0, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 13 ⟨4, 15, 0, 0, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00283 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[14]? = some ⟨4, 15, 0, 0, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 14 ⟨4, 15, 0, 0, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00284 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[15]? = some ⟨4, 15, 0, 0, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 15 ⟨4, 15, 0, 0, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00285 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[16]? = some ⟨4, 15, 0, 0, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 16 ⟨4, 15, 0, 0, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00286 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[17]? = some ⟨4, 15, 0, 0, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 17 ⟨4, 15, 0, 0, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00287 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[18]? = some ⟨4, 15, 0, 0, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 18 ⟨4, 15, 0, 0, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00288 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[19]? = some ⟨4, 15, 0, 0, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 19 ⟨4, 15, 0, 0, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00289 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[20]? = some ⟨4, 15, 0, 0, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 20 ⟨4, 15, 0, 0, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00290 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[21]? = some ⟨4, 15, 0, 0, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 21 ⟨4, 15, 0, 0, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00291 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[22]? = some ⟨4, 15, 0, 0, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 22 ⟨4, 15, 0, 0, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00292 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[23]? = some ⟨4, 15, 0, 0, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 23 ⟨4, 15, 0, 0, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00293 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[24]? = some ⟨4, 15, 0, 0, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 24 ⟨4, 15, 0, 0, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00294 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[25]? = some ⟨4, 15, 0, 0, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 25 ⟨4, 15, 0, 0, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00295 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[26]? = some ⟨4, 15, 0, 0, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 26 ⟨4, 15, 0, 0, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00296 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[27]? = some ⟨4, 15, 0, 0, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 27 ⟨4, 15, 0, 0, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00297 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[28]? = some ⟨4, 15, 0, 0, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 28 ⟨4, 15, 0, 0, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00298 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[29]? = some ⟨4, 15, 0, 0, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 29 ⟨4, 15, 0, 0, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00299 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[30]? = some ⟨4, 15, 0, 0, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 30 ⟨4, 15, 0, 0, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00300 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[31]? = some ⟨4, 15, 0, 0, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 31 ⟨4, 15, 0, 0, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00301 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[32]? = some ⟨4, 15, 0, 0, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 32 ⟨4, 15, 0, 0, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00302 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[33]? = some ⟨4, 15, 0, 0, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 33 ⟨4, 15, 0, 0, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00303 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 0, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[34]? = some ⟨4, 15, 0, 0, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 34 ⟨4, 15, 0, 0, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00304 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[35]? = some ⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 35 ⟨4, 15, 0, 1, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00305 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[36]? = some ⟨4, 15, 0, 1, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 36 ⟨4, 15, 0, 1, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00306 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[37]? = some ⟨4, 15, 0, 1, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 37 ⟨4, 15, 0, 1, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00307 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[38]? = some ⟨4, 15, 0, 1, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 38 ⟨4, 15, 0, 1, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00308 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[39]? = some ⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 39 ⟨4, 15, 0, 1, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00309 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[40]? = some ⟨4, 15, 0, 1, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 40 ⟨4, 15, 0, 1, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00310 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[41]? = some ⟨4, 15, 0, 1, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 41 ⟨4, 15, 0, 1, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00311 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[42]? = some ⟨4, 15, 0, 1, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 42 ⟨4, 15, 0, 1, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00312 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[43]? = some ⟨4, 15, 0, 1, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 43 ⟨4, 15, 0, 1, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00313 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[44]? = some ⟨4, 15, 0, 1, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 44 ⟨4, 15, 0, 1, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00314 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[45]? = some ⟨4, 15, 0, 1, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 45 ⟨4, 15, 0, 1, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00315 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[46]? = some ⟨4, 15, 0, 1, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 46 ⟨4, 15, 0, 1, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00316 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[47]? = some ⟨4, 15, 0, 1, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 47 ⟨4, 15, 0, 1, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00317 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[48]? = some ⟨4, 15, 0, 1, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 48 ⟨4, 15, 0, 1, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00318 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[49]? = some ⟨4, 15, 0, 1, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 49 ⟨4, 15, 0, 1, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00319 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[50]? = some ⟨4, 15, 0, 1, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 50 ⟨4, 15, 0, 1, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00320 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[51]? = some ⟨4, 15, 0, 1, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 51 ⟨4, 15, 0, 1, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00321 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[52]? = some ⟨4, 15, 0, 1, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 52 ⟨4, 15, 0, 1, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00322 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[53]? = some ⟨4, 15, 0, 1, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 53 ⟨4, 15, 0, 1, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00323 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[54]? = some ⟨4, 15, 0, 1, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 54 ⟨4, 15, 0, 1, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00324 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[55]? = some ⟨4, 15, 0, 1, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 55 ⟨4, 15, 0, 1, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00325 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[56]? = some ⟨4, 15, 0, 1, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 56 ⟨4, 15, 0, 1, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00326 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[57]? = some ⟨4, 15, 0, 1, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 57 ⟨4, 15, 0, 1, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00327 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 1, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[58]? = some ⟨4, 15, 0, 1, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 58 ⟨4, 15, 0, 1, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00328 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[59]? = some ⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 59 ⟨4, 15, 0, 2, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00329 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[60]? = some ⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 60 ⟨4, 15, 0, 2, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00330 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[61]? = some ⟨4, 15, 0, 2, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 61 ⟨4, 15, 0, 2, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00331 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[62]? = some ⟨4, 15, 0, 2, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 62 ⟨4, 15, 0, 2, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00332 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[63]? = some ⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 63 ⟨4, 15, 0, 2, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00333 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[64]? = some ⟨4, 15, 0, 2, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 64 ⟨4, 15, 0, 2, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00334 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[65]? = some ⟨4, 15, 0, 2, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 65 ⟨4, 15, 0, 2, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00335 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[66]? = some ⟨4, 15, 0, 2, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 66 ⟨4, 15, 0, 2, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00336 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[67]? = some ⟨4, 15, 0, 2, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 67 ⟨4, 15, 0, 2, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00337 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[68]? = some ⟨4, 15, 0, 2, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 68 ⟨4, 15, 0, 2, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00338 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[69]? = some ⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 69 ⟨4, 15, 0, 2, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00339 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[70]? = some ⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 70 ⟨4, 15, 0, 2, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00340 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[71]? = some ⟨4, 15, 0, 2, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 71 ⟨4, 15, 0, 2, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00341 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[72]? = some ⟨4, 15, 0, 2, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 72 ⟨4, 15, 0, 2, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00342 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[73]? = some ⟨4, 15, 0, 2, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 73 ⟨4, 15, 0, 2, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00343 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[74]? = some ⟨4, 15, 0, 2, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 74 ⟨4, 15, 0, 2, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00344 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[75]? = some ⟨4, 15, 0, 2, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 75 ⟨4, 15, 0, 2, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00345 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[76]? = some ⟨4, 15, 0, 2, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 76 ⟨4, 15, 0, 2, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00346 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[77]? = some ⟨4, 15, 0, 2, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 77 ⟨4, 15, 0, 2, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00347 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[78]? = some ⟨4, 15, 0, 2, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 78 ⟨4, 15, 0, 2, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00348 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[79]? = some ⟨4, 15, 0, 2, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 79 ⟨4, 15, 0, 2, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00349 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[80]? = some ⟨4, 15, 0, 2, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 80 ⟨4, 15, 0, 2, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00350 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[81]? = some ⟨4, 15, 0, 2, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 81 ⟨4, 15, 0, 2, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00351 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[82]? = some ⟨4, 15, 0, 2, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 82 ⟨4, 15, 0, 2, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00352 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[83]? = some ⟨4, 15, 0, 2, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 83 ⟨4, 15, 0, 2, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00353 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[84]? = some ⟨4, 15, 0, 2, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 84 ⟨4, 15, 0, 2, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00354 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[85]? = some ⟨4, 15, 0, 2, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 85 ⟨4, 15, 0, 2, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00355 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[86]? = some ⟨4, 15, 0, 2, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 86 ⟨4, 15, 0, 2, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00356 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[87]? = some ⟨4, 15, 0, 2, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 87 ⟨4, 15, 0, 2, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00357 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[88]? = some ⟨4, 15, 0, 2, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 88 ⟨4, 15, 0, 2, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00358 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[89]? = some ⟨4, 15, 0, 2, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 89 ⟨4, 15, 0, 2, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00359 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[90]? = some ⟨4, 15, 0, 2, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 90 ⟨4, 15, 0, 2, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00360 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[91]? = some ⟨4, 15, 0, 2, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 91 ⟨4, 15, 0, 2, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00361 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[92]? = some ⟨4, 15, 0, 2, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 92 ⟨4, 15, 0, 2, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00362 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 2, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[93]? = some ⟨4, 15, 0, 2, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 93 ⟨4, 15, 0, 2, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00363 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[94]? = some ⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 94 ⟨4, 15, 0, 3, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00364 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[95]? = some ⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 95 ⟨4, 15, 0, 3, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00365 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[96]? = some ⟨4, 15, 0, 3, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 96 ⟨4, 15, 0, 3, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00366 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[97]? = some ⟨4, 15, 0, 3, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 97 ⟨4, 15, 0, 3, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00367 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[98]? = some ⟨4, 15, 0, 3, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 98 ⟨4, 15, 0, 3, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00368 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[99]? = some ⟨4, 15, 0, 3, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 99 ⟨4, 15, 0, 3, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00369 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[100]? = some ⟨4, 15, 0, 3, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 100 ⟨4, 15, 0, 3, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00370 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[101]? = some ⟨4, 15, 0, 3, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 101 ⟨4, 15, 0, 3, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00371 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[102]? = some ⟨4, 15, 0, 3, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 102 ⟨4, 15, 0, 3, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00372 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[103]? = some ⟨4, 15, 0, 3, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 103 ⟨4, 15, 0, 3, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00373 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[104]? = some ⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 104 ⟨4, 15, 0, 3, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00374 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[105]? = some ⟨4, 15, 0, 3, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 105 ⟨4, 15, 0, 3, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00375 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[106]? = some ⟨4, 15, 0, 3, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 106 ⟨4, 15, 0, 3, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00376 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[107]? = some ⟨4, 15, 0, 3, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 107 ⟨4, 15, 0, 3, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00377 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[108]? = some ⟨4, 15, 0, 3, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 108 ⟨4, 15, 0, 3, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00378 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[109]? = some ⟨4, 15, 0, 3, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 109 ⟨4, 15, 0, 3, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00379 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[110]? = some ⟨4, 15, 0, 3, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 110 ⟨4, 15, 0, 3, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00380 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[111]? = some ⟨4, 15, 0, 3, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 111 ⟨4, 15, 0, 3, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00381 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[112]? = some ⟨4, 15, 0, 3, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 112 ⟨4, 15, 0, 3, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00382 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[113]? = some ⟨4, 15, 0, 3, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 113 ⟨4, 15, 0, 3, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00383 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[114]? = some ⟨4, 15, 0, 3, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 114 ⟨4, 15, 0, 3, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00384 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[115]? = some ⟨4, 15, 0, 3, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 115 ⟨4, 15, 0, 3, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00385 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[116]? = some ⟨4, 15, 0, 3, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 116 ⟨4, 15, 0, 3, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00386 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[117]? = some ⟨4, 15, 0, 3, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 117 ⟨4, 15, 0, 3, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00387 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[118]? = some ⟨4, 15, 0, 3, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 118 ⟨4, 15, 0, 3, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00388 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[119]? = some ⟨4, 15, 0, 3, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 119 ⟨4, 15, 0, 3, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00389 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[120]? = some ⟨4, 15, 0, 3, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 120 ⟨4, 15, 0, 3, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00390 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[121]? = some ⟨4, 15, 0, 3, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 121 ⟨4, 15, 0, 3, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00391 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[122]? = some ⟨4, 15, 0, 3, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 122 ⟨4, 15, 0, 3, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00392 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[123]? = some ⟨4, 15, 0, 3, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 123 ⟨4, 15, 0, 3, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00393 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[124]? = some ⟨4, 15, 0, 3, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 124 ⟨4, 15, 0, 3, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00394 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[125]? = some ⟨4, 15, 0, 3, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 125 ⟨4, 15, 0, 3, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00395 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[126]? = some ⟨4, 15, 0, 3, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 126 ⟨4, 15, 0, 3, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00396 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[127]? = some ⟨4, 15, 0, 3, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 127 ⟨4, 15, 0, 3, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00397 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 0, 3, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[128]? = some ⟨4, 15, 0, 3, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 128 ⟨4, 15, 0, 3, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00398 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[129]? = some ⟨4, 15, 2, 2, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 129 ⟨4, 15, 2, 2, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00399 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[130]? = some ⟨4, 15, 2, 2, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 130 ⟨4, 15, 2, 2, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00400 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[131]? = some ⟨4, 15, 2, 2, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 131 ⟨4, 15, 2, 2, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00401 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[132]? = some ⟨4, 15, 2, 2, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 132 ⟨4, 15, 2, 2, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00402 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[133]? = some ⟨4, 15, 2, 2, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 133 ⟨4, 15, 2, 2, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00403 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[134]? = some ⟨4, 15, 2, 2, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 134 ⟨4, 15, 2, 2, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00404 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[135]? = some ⟨4, 15, 2, 2, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 135 ⟨4, 15, 2, 2, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00405 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[136]? = some ⟨4, 15, 2, 2, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 136 ⟨4, 15, 2, 2, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00406 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[137]? = some ⟨4, 15, 2, 2, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 137 ⟨4, 15, 2, 2, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00407 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[138]? = some ⟨4, 15, 2, 2, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 138 ⟨4, 15, 2, 2, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00408 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[139]? = some ⟨4, 15, 2, 2, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 139 ⟨4, 15, 2, 2, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00409 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[140]? = some ⟨4, 15, 2, 2, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 140 ⟨4, 15, 2, 2, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00410 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[141]? = some ⟨4, 15, 2, 2, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 141 ⟨4, 15, 2, 2, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00411 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[142]? = some ⟨4, 15, 2, 2, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 142 ⟨4, 15, 2, 2, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00412 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[143]? = some ⟨4, 15, 2, 2, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 143 ⟨4, 15, 2, 2, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00413 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[144]? = some ⟨4, 15, 2, 2, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 144 ⟨4, 15, 2, 2, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00414 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[145]? = some ⟨4, 15, 2, 2, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 145 ⟨4, 15, 2, 2, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00415 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[146]? = some ⟨4, 15, 2, 2, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 146 ⟨4, 15, 2, 2, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00416 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[147]? = some ⟨4, 15, 2, 2, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 147 ⟨4, 15, 2, 2, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00417 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[148]? = some ⟨4, 15, 2, 2, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 148 ⟨4, 15, 2, 2, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00418 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[149]? = some ⟨4, 15, 2, 2, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 149 ⟨4, 15, 2, 2, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00419 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[150]? = some ⟨4, 15, 2, 2, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 150 ⟨4, 15, 2, 2, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00420 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[151]? = some ⟨4, 15, 2, 2, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 151 ⟨4, 15, 2, 2, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00421 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 2, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[152]? = some ⟨4, 15, 2, 2, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 152 ⟨4, 15, 2, 2, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00422 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[153]? = some ⟨4, 15, 2, 3, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 153 ⟨4, 15, 2, 3, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00423 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[154]? = some ⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 154 ⟨4, 15, 2, 3, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00424 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[155]? = some ⟨4, 15, 2, 3, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 155 ⟨4, 15, 2, 3, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00425 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[156]? = some ⟨4, 15, 2, 3, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 156 ⟨4, 15, 2, 3, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00426 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[157]? = some ⟨4, 15, 2, 3, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 157 ⟨4, 15, 2, 3, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00427 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[158]? = some ⟨4, 15, 2, 3, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 158 ⟨4, 15, 2, 3, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00428 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[159]? = some ⟨4, 15, 2, 3, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 159 ⟨4, 15, 2, 3, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00429 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[160]? = some ⟨4, 15, 2, 3, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 160 ⟨4, 15, 2, 3, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00430 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[161]? = some ⟨4, 15, 2, 3, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 161 ⟨4, 15, 2, 3, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00431 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[162]? = some ⟨4, 15, 2, 3, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 162 ⟨4, 15, 2, 3, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00432 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[163]? = some ⟨4, 15, 2, 3, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 163 ⟨4, 15, 2, 3, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00433 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[164]? = some ⟨4, 15, 2, 3, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 164 ⟨4, 15, 2, 3, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00434 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[165]? = some ⟨4, 15, 2, 3, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 165 ⟨4, 15, 2, 3, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00435 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[166]? = some ⟨4, 15, 2, 3, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 166 ⟨4, 15, 2, 3, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00436 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[167]? = some ⟨4, 15, 2, 3, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 167 ⟨4, 15, 2, 3, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00437 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[168]? = some ⟨4, 15, 2, 3, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 168 ⟨4, 15, 2, 3, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00438 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[169]? = some ⟨4, 15, 2, 3, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 169 ⟨4, 15, 2, 3, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00439 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[170]? = some ⟨4, 15, 2, 3, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 170 ⟨4, 15, 2, 3, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00440 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[171]? = some ⟨4, 15, 2, 3, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 171 ⟨4, 15, 2, 3, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00441 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[172]? = some ⟨4, 15, 2, 3, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 172 ⟨4, 15, 2, 3, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00442 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[173]? = some ⟨4, 15, 2, 3, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 173 ⟨4, 15, 2, 3, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00443 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[174]? = some ⟨4, 15, 2, 3, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 174 ⟨4, 15, 2, 3, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00444 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[175]? = some ⟨4, 15, 2, 3, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 175 ⟨4, 15, 2, 3, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00445 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 2, 3, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[176]? = some ⟨4, 15, 2, 3, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 176 ⟨4, 15, 2, 3, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00446 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[177]? = some ⟨4, 15, 3, 3, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 177 ⟨4, 15, 3, 3, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00447 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[178]? = some ⟨4, 15, 3, 3, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 178 ⟨4, 15, 3, 3, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00448 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[179]? = some ⟨4, 15, 3, 3, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 179 ⟨4, 15, 3, 3, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00449 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[180]? = some ⟨4, 15, 3, 3, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 180 ⟨4, 15, 3, 3, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00450 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[181]? = some ⟨4, 15, 3, 3, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 181 ⟨4, 15, 3, 3, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00451 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[182]? = some ⟨4, 15, 3, 3, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 182 ⟨4, 15, 3, 3, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00452 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[183]? = some ⟨4, 15, 3, 3, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 183 ⟨4, 15, 3, 3, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00453 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[184]? = some ⟨4, 15, 3, 3, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 184 ⟨4, 15, 3, 3, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00454 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[185]? = some ⟨4, 15, 3, 3, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 185 ⟨4, 15, 3, 3, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00455 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[186]? = some ⟨4, 15, 3, 3, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 186 ⟨4, 15, 3, 3, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00456 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[187]? = some ⟨4, 15, 3, 3, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 187 ⟨4, 15, 3, 3, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00457 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[188]? = some ⟨4, 15, 3, 3, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 188 ⟨4, 15, 3, 3, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00458 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[189]? = some ⟨4, 15, 3, 3, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 189 ⟨4, 15, 3, 3, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00459 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[190]? = some ⟨4, 15, 3, 3, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 190 ⟨4, 15, 3, 3, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00460 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[191]? = some ⟨4, 15, 3, 3, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 191 ⟨4, 15, 3, 3, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00461 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[192]? = some ⟨4, 15, 3, 3, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 192 ⟨4, 15, 3, 3, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00462 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[193]? = some ⟨4, 15, 3, 3, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 193 ⟨4, 15, 3, 3, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00463 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[194]? = some ⟨4, 15, 3, 3, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 194 ⟨4, 15, 3, 3, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00464 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[195]? = some ⟨4, 15, 3, 3, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 195 ⟨4, 15, 3, 3, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00465 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[196]? = some ⟨4, 15, 3, 3, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 196 ⟨4, 15, 3, 3, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00466 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[197]? = some ⟨4, 15, 3, 3, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 197 ⟨4, 15, 3, 3, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00467 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[198]? = some ⟨4, 15, 3, 3, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 198 ⟨4, 15, 3, 3, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00468 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[199]? = some ⟨4, 15, 3, 3, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 199 ⟨4, 15, 3, 3, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00469 : VerifiedReplayKey :=
-  ⟨⟨4, 15, 3, 3, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys15[200]? = some ⟨4, 15, 3, 3, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys15 EN.Certificate.ReplayCatalogueKeys.Size4.keys15_valid 200 ⟨4, 15, 3, 3, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00470 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[0]? = some ⟨4, 30, 1, 1, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 0 ⟨4, 30, 1, 1, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00471 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[1]? = some ⟨4, 30, 1, 1, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 1 ⟨4, 30, 1, 1, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00472 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[2]? = some ⟨4, 30, 1, 1, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 2 ⟨4, 30, 1, 1, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00473 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[3]? = some ⟨4, 30, 1, 1, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 3 ⟨4, 30, 1, 1, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00474 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[4]? = some ⟨4, 30, 1, 1, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 4 ⟨4, 30, 1, 1, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00475 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[5]? = some ⟨4, 30, 1, 1, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 5 ⟨4, 30, 1, 1, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00476 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[6]? = some ⟨4, 30, 1, 1, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 6 ⟨4, 30, 1, 1, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00477 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[7]? = some ⟨4, 30, 1, 1, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 7 ⟨4, 30, 1, 1, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00478 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[8]? = some ⟨4, 30, 1, 1, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 8 ⟨4, 30, 1, 1, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00479 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[9]? = some ⟨4, 30, 1, 1, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 9 ⟨4, 30, 1, 1, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00480 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[10]? = some ⟨4, 30, 1, 1, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 10 ⟨4, 30, 1, 1, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00481 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[11]? = some ⟨4, 30, 1, 1, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 11 ⟨4, 30, 1, 1, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00482 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[12]? = some ⟨4, 30, 1, 1, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 12 ⟨4, 30, 1, 1, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00483 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[13]? = some ⟨4, 30, 1, 1, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 13 ⟨4, 30, 1, 1, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00484 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[14]? = some ⟨4, 30, 1, 1, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 14 ⟨4, 30, 1, 1, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00485 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[15]? = some ⟨4, 30, 1, 1, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 15 ⟨4, 30, 1, 1, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00486 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[16]? = some ⟨4, 30, 1, 1, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 16 ⟨4, 30, 1, 1, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00487 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[17]? = some ⟨4, 30, 1, 1, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 17 ⟨4, 30, 1, 1, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00488 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 1, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[18]? = some ⟨4, 30, 1, 1, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 18 ⟨4, 30, 1, 1, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00489 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[19]? = some ⟨4, 30, 1, 2, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 19 ⟨4, 30, 1, 2, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00490 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[20]? = some ⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 20 ⟨4, 30, 1, 2, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00491 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[21]? = some ⟨4, 30, 1, 2, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 21 ⟨4, 30, 1, 2, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00492 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[22]? = some ⟨4, 30, 1, 2, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 22 ⟨4, 30, 1, 2, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00493 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[23]? = some ⟨4, 30, 1, 2, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 23 ⟨4, 30, 1, 2, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00494 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[24]? = some ⟨4, 30, 1, 2, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 24 ⟨4, 30, 1, 2, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00495 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[25]? = some ⟨4, 30, 1, 2, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 25 ⟨4, 30, 1, 2, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00496 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[26]? = some ⟨4, 30, 1, 2, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 26 ⟨4, 30, 1, 2, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00497 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[27]? = some ⟨4, 30, 1, 2, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 27 ⟨4, 30, 1, 2, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00498 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[28]? = some ⟨4, 30, 1, 2, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 28 ⟨4, 30, 1, 2, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00499 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[29]? = some ⟨4, 30, 1, 2, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 29 ⟨4, 30, 1, 2, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00500 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[30]? = some ⟨4, 30, 1, 2, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 30 ⟨4, 30, 1, 2, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00501 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[31]? = some ⟨4, 30, 1, 2, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 31 ⟨4, 30, 1, 2, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00502 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[32]? = some ⟨4, 30, 1, 2, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 32 ⟨4, 30, 1, 2, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00503 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[33]? = some ⟨4, 30, 1, 2, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 33 ⟨4, 30, 1, 2, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00504 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[34]? = some ⟨4, 30, 1, 2, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 34 ⟨4, 30, 1, 2, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00505 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[35]? = some ⟨4, 30, 1, 2, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 35 ⟨4, 30, 1, 2, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00506 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[36]? = some ⟨4, 30, 1, 2, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 36 ⟨4, 30, 1, 2, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00507 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[37]? = some ⟨4, 30, 1, 2, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 37 ⟨4, 30, 1, 2, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00508 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[38]? = some ⟨4, 30, 1, 2, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 38 ⟨4, 30, 1, 2, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00509 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[39]? = some ⟨4, 30, 1, 2, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 39 ⟨4, 30, 1, 2, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00510 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[40]? = some ⟨4, 30, 1, 2, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 40 ⟨4, 30, 1, 2, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00511 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[41]? = some ⟨4, 30, 1, 2, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 41 ⟨4, 30, 1, 2, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00512 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 2, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[42]? = some ⟨4, 30, 1, 2, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 42 ⟨4, 30, 1, 2, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00513 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[43]? = some ⟨4, 30, 1, 4, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 43 ⟨4, 30, 1, 4, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00514 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[44]? = some ⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 44 ⟨4, 30, 1, 4, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00515 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[45]? = some ⟨4, 30, 1, 4, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 45 ⟨4, 30, 1, 4, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00516 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[46]? = some ⟨4, 30, 1, 4, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 46 ⟨4, 30, 1, 4, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00517 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[47]? = some ⟨4, 30, 1, 4, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 47 ⟨4, 30, 1, 4, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00518 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[48]? = some ⟨4, 30, 1, 4, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 48 ⟨4, 30, 1, 4, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00519 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[49]? = some ⟨4, 30, 1, 4, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 49 ⟨4, 30, 1, 4, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00520 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[50]? = some ⟨4, 30, 1, 4, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 50 ⟨4, 30, 1, 4, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00521 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[51]? = some ⟨4, 30, 1, 4, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 51 ⟨4, 30, 1, 4, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00522 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[52]? = some ⟨4, 30, 1, 4, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 52 ⟨4, 30, 1, 4, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00523 : VerifiedReplayKey :=
-  ⟨⟨4, 30, 1, 4, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys30[53]? = some ⟨4, 30, 1, 4, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys30 EN.Certificate.ReplayCatalogueKeys.Size4.keys30_valid 53 ⟨4, 30, 1, 4, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00524 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[0]? = some ⟨4, 31, 0, 0, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 0 ⟨4, 31, 0, 0, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00525 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[1]? = some ⟨4, 31, 0, 0, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 1 ⟨4, 31, 0, 0, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00526 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[2]? = some ⟨4, 31, 0, 0, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 2 ⟨4, 31, 0, 0, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00527 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[3]? = some ⟨4, 31, 0, 0, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 3 ⟨4, 31, 0, 0, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00528 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[4]? = some ⟨4, 31, 0, 0, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 4 ⟨4, 31, 0, 0, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00529 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[5]? = some ⟨4, 31, 0, 0, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 5 ⟨4, 31, 0, 0, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00530 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[6]? = some ⟨4, 31, 0, 0, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 6 ⟨4, 31, 0, 0, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00531 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[7]? = some ⟨4, 31, 0, 0, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 7 ⟨4, 31, 0, 0, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00532 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[8]? = some ⟨4, 31, 0, 0, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 8 ⟨4, 31, 0, 0, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00533 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[9]? = some ⟨4, 31, 0, 0, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 9 ⟨4, 31, 0, 0, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00534 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[10]? = some ⟨4, 31, 0, 0, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 10 ⟨4, 31, 0, 0, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00535 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[11]? = some ⟨4, 31, 0, 0, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 11 ⟨4, 31, 0, 0, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00536 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[12]? = some ⟨4, 31, 0, 0, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 12 ⟨4, 31, 0, 0, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00537 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[13]? = some ⟨4, 31, 0, 0, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 13 ⟨4, 31, 0, 0, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00538 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[14]? = some ⟨4, 31, 0, 0, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 14 ⟨4, 31, 0, 0, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00539 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 0, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[15]? = some ⟨4, 31, 0, 0, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 15 ⟨4, 31, 0, 0, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00540 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[16]? = some ⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 16 ⟨4, 31, 0, 1, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00541 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[17]? = some ⟨4, 31, 0, 1, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 17 ⟨4, 31, 0, 1, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00542 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[18]? = some ⟨4, 31, 0, 1, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 18 ⟨4, 31, 0, 1, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00543 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[19]? = some ⟨4, 31, 0, 1, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 19 ⟨4, 31, 0, 1, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00544 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[20]? = some ⟨4, 31, 0, 1, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 20 ⟨4, 31, 0, 1, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00545 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[21]? = some ⟨4, 31, 0, 1, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 21 ⟨4, 31, 0, 1, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00546 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[22]? = some ⟨4, 31, 0, 1, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 22 ⟨4, 31, 0, 1, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00547 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[23]? = some ⟨4, 31, 0, 1, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 23 ⟨4, 31, 0, 1, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00548 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[24]? = some ⟨4, 31, 0, 1, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 24 ⟨4, 31, 0, 1, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00549 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[25]? = some ⟨4, 31, 0, 1, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 25 ⟨4, 31, 0, 1, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00550 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[26]? = some ⟨4, 31, 0, 1, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 26 ⟨4, 31, 0, 1, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00551 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[27]? = some ⟨4, 31, 0, 1, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 27 ⟨4, 31, 0, 1, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00552 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[28]? = some ⟨4, 31, 0, 1, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 28 ⟨4, 31, 0, 1, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00553 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[29]? = some ⟨4, 31, 0, 1, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 29 ⟨4, 31, 0, 1, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00554 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[30]? = some ⟨4, 31, 0, 1, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 30 ⟨4, 31, 0, 1, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00555 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[31]? = some ⟨4, 31, 0, 1, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 31 ⟨4, 31, 0, 1, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00556 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[32]? = some ⟨4, 31, 0, 1, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 32 ⟨4, 31, 0, 1, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00557 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[33]? = some ⟨4, 31, 0, 1, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 33 ⟨4, 31, 0, 1, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00558 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[34]? = some ⟨4, 31, 0, 1, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 34 ⟨4, 31, 0, 1, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00559 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[35]? = some ⟨4, 31, 0, 1, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 35 ⟨4, 31, 0, 1, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00560 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[36]? = some ⟨4, 31, 0, 1, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 36 ⟨4, 31, 0, 1, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00561 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[37]? = some ⟨4, 31, 0, 1, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 37 ⟨4, 31, 0, 1, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00562 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[38]? = some ⟨4, 31, 0, 1, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 38 ⟨4, 31, 0, 1, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00563 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[39]? = some ⟨4, 31, 0, 1, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 39 ⟨4, 31, 0, 1, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00564 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[40]? = some ⟨4, 31, 0, 1, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 40 ⟨4, 31, 0, 1, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00565 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[41]? = some ⟨4, 31, 0, 1, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 41 ⟨4, 31, 0, 1, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00566 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[42]? = some ⟨4, 31, 0, 1, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 42 ⟨4, 31, 0, 1, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00567 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[43]? = some ⟨4, 31, 0, 1, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 43 ⟨4, 31, 0, 1, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00568 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[44]? = some ⟨4, 31, 0, 1, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 44 ⟨4, 31, 0, 1, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00569 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[45]? = some ⟨4, 31, 0, 1, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 45 ⟨4, 31, 0, 1, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00570 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[46]? = some ⟨4, 31, 0, 1, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 46 ⟨4, 31, 0, 1, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00571 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[47]? = some ⟨4, 31, 0, 1, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 47 ⟨4, 31, 0, 1, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00572 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[48]? = some ⟨4, 31, 0, 1, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 48 ⟨4, 31, 0, 1, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00573 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[49]? = some ⟨4, 31, 0, 1, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 49 ⟨4, 31, 0, 1, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00574 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 0, 1, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[50]? = some ⟨4, 31, 0, 1, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 50 ⟨4, 31, 0, 1, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00575 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[51]? = some ⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 51 ⟨4, 31, 1, 1, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00576 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[52]? = some ⟨4, 31, 1, 1, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 52 ⟨4, 31, 1, 1, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00577 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[53]? = some ⟨4, 31, 1, 1, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 53 ⟨4, 31, 1, 1, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00578 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[54]? = some ⟨4, 31, 1, 1, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 54 ⟨4, 31, 1, 1, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00579 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[55]? = some ⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 55 ⟨4, 31, 1, 1, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00580 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[56]? = some ⟨4, 31, 1, 1, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 56 ⟨4, 31, 1, 1, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00581 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[57]? = some ⟨4, 31, 1, 1, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 57 ⟨4, 31, 1, 1, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00582 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[58]? = some ⟨4, 31, 1, 1, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 58 ⟨4, 31, 1, 1, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00583 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[59]? = some ⟨4, 31, 1, 1, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 59 ⟨4, 31, 1, 1, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00584 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[60]? = some ⟨4, 31, 1, 1, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 60 ⟨4, 31, 1, 1, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00585 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[61]? = some ⟨4, 31, 1, 1, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 61 ⟨4, 31, 1, 1, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00586 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[62]? = some ⟨4, 31, 1, 1, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 62 ⟨4, 31, 1, 1, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00587 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[63]? = some ⟨4, 31, 1, 1, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 63 ⟨4, 31, 1, 1, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00588 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[64]? = some ⟨4, 31, 1, 1, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 64 ⟨4, 31, 1, 1, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00589 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[65]? = some ⟨4, 31, 1, 1, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 65 ⟨4, 31, 1, 1, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00590 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[66]? = some ⟨4, 31, 1, 1, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 66 ⟨4, 31, 1, 1, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00591 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[67]? = some ⟨4, 31, 1, 1, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 67 ⟨4, 31, 1, 1, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00592 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[68]? = some ⟨4, 31, 1, 1, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 68 ⟨4, 31, 1, 1, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00593 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[69]? = some ⟨4, 31, 1, 1, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 69 ⟨4, 31, 1, 1, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00594 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[70]? = some ⟨4, 31, 1, 1, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 70 ⟨4, 31, 1, 1, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00595 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[71]? = some ⟨4, 31, 1, 1, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 71 ⟨4, 31, 1, 1, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00596 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[72]? = some ⟨4, 31, 1, 1, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 72 ⟨4, 31, 1, 1, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00597 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[73]? = some ⟨4, 31, 1, 1, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 73 ⟨4, 31, 1, 1, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00598 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[74]? = some ⟨4, 31, 1, 1, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 74 ⟨4, 31, 1, 1, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00599 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[75]? = some ⟨4, 31, 1, 1, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 75 ⟨4, 31, 1, 1, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00600 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[76]? = some ⟨4, 31, 1, 1, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 76 ⟨4, 31, 1, 1, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00601 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[77]? = some ⟨4, 31, 1, 1, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 77 ⟨4, 31, 1, 1, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00602 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[78]? = some ⟨4, 31, 1, 1, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 78 ⟨4, 31, 1, 1, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00603 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[79]? = some ⟨4, 31, 1, 1, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 79 ⟨4, 31, 1, 1, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00604 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[80]? = some ⟨4, 31, 1, 1, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 80 ⟨4, 31, 1, 1, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00605 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[81]? = some ⟨4, 31, 1, 1, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 81 ⟨4, 31, 1, 1, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00606 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[82]? = some ⟨4, 31, 1, 1, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 82 ⟨4, 31, 1, 1, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00607 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[83]? = some ⟨4, 31, 1, 1, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 83 ⟨4, 31, 1, 1, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00608 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[84]? = some ⟨4, 31, 1, 1, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 84 ⟨4, 31, 1, 1, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00609 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 1, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[85]? = some ⟨4, 31, 1, 1, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 85 ⟨4, 31, 1, 1, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00610 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[86]? = some ⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 86 ⟨4, 31, 1, 2, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00611 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[87]? = some ⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 87 ⟨4, 31, 1, 2, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00612 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[88]? = some ⟨4, 31, 1, 2, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 88 ⟨4, 31, 1, 2, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00613 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[89]? = some ⟨4, 31, 1, 2, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 89 ⟨4, 31, 1, 2, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00614 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[90]? = some ⟨4, 31, 1, 2, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 90 ⟨4, 31, 1, 2, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00615 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[91]? = some ⟨4, 31, 1, 2, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 91 ⟨4, 31, 1, 2, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00616 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[92]? = some ⟨4, 31, 1, 2, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 92 ⟨4, 31, 1, 2, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00617 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[93]? = some ⟨4, 31, 1, 2, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 93 ⟨4, 31, 1, 2, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00618 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[94]? = some ⟨4, 31, 1, 2, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 94 ⟨4, 31, 1, 2, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00619 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[95]? = some ⟨4, 31, 1, 2, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 95 ⟨4, 31, 1, 2, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00620 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[96]? = some ⟨4, 31, 1, 2, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 96 ⟨4, 31, 1, 2, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00621 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[97]? = some ⟨4, 31, 1, 2, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 97 ⟨4, 31, 1, 2, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00622 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[98]? = some ⟨4, 31, 1, 2, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 98 ⟨4, 31, 1, 2, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00623 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[99]? = some ⟨4, 31, 1, 2, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 99 ⟨4, 31, 1, 2, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00624 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[100]? = some ⟨4, 31, 1, 2, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 100 ⟨4, 31, 1, 2, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00625 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[101]? = some ⟨4, 31, 1, 2, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 101 ⟨4, 31, 1, 2, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00626 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[102]? = some ⟨4, 31, 1, 2, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 102 ⟨4, 31, 1, 2, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00627 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[103]? = some ⟨4, 31, 1, 2, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 103 ⟨4, 31, 1, 2, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00628 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[104]? = some ⟨4, 31, 1, 2, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 104 ⟨4, 31, 1, 2, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00629 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[105]? = some ⟨4, 31, 1, 2, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 105 ⟨4, 31, 1, 2, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00630 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[106]? = some ⟨4, 31, 1, 2, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 106 ⟨4, 31, 1, 2, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00631 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[107]? = some ⟨4, 31, 1, 2, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 107 ⟨4, 31, 1, 2, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00632 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[2, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[108]? = some ⟨4, 31, 1, 2, #[2, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 108 ⟨4, 31, 1, 2, #[2, 1, 0, 0]⟩ rfl
 noncomputable def v00633 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 2, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[109]? = some ⟨4, 31, 1, 2, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 109 ⟨4, 31, 1, 2, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00634 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[110]? = some ⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 110 ⟨4, 31, 1, 3, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00635 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[111]? = some ⟨4, 31, 1, 3, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 111 ⟨4, 31, 1, 3, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00636 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[112]? = some ⟨4, 31, 1, 3, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 112 ⟨4, 31, 1, 3, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00637 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[113]? = some ⟨4, 31, 1, 3, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 113 ⟨4, 31, 1, 3, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00638 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[114]? = some ⟨4, 31, 1, 3, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 114 ⟨4, 31, 1, 3, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00639 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[115]? = some ⟨4, 31, 1, 3, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 115 ⟨4, 31, 1, 3, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00640 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[116]? = some ⟨4, 31, 1, 3, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 116 ⟨4, 31, 1, 3, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00641 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[117]? = some ⟨4, 31, 1, 3, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 117 ⟨4, 31, 1, 3, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00642 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[118]? = some ⟨4, 31, 1, 3, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 118 ⟨4, 31, 1, 3, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00643 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[119]? = some ⟨4, 31, 1, 3, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 119 ⟨4, 31, 1, 3, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00644 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[120]? = some ⟨4, 31, 1, 3, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 120 ⟨4, 31, 1, 3, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00645 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[121]? = some ⟨4, 31, 1, 3, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 121 ⟨4, 31, 1, 3, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00646 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[122]? = some ⟨4, 31, 1, 3, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 122 ⟨4, 31, 1, 3, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00647 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[123]? = some ⟨4, 31, 1, 3, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 123 ⟨4, 31, 1, 3, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00648 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[124]? = some ⟨4, 31, 1, 3, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 124 ⟨4, 31, 1, 3, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00649 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[125]? = some ⟨4, 31, 1, 3, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 125 ⟨4, 31, 1, 3, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00650 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[126]? = some ⟨4, 31, 1, 3, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 126 ⟨4, 31, 1, 3, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00651 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[127]? = some ⟨4, 31, 1, 3, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 127 ⟨4, 31, 1, 3, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00652 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[128]? = some ⟨4, 31, 1, 3, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 128 ⟨4, 31, 1, 3, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00653 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[129]? = some ⟨4, 31, 1, 3, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 129 ⟨4, 31, 1, 3, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00654 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[130]? = some ⟨4, 31, 1, 3, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 130 ⟨4, 31, 1, 3, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00655 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[131]? = some ⟨4, 31, 1, 3, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 131 ⟨4, 31, 1, 3, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00656 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[132]? = some ⟨4, 31, 1, 3, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 132 ⟨4, 31, 1, 3, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00657 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 3, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[133]? = some ⟨4, 31, 1, 3, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 133 ⟨4, 31, 1, 3, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00658 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[134]? = some ⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 134 ⟨4, 31, 1, 4, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00659 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[135]? = some ⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 135 ⟨4, 31, 1, 4, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00660 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[136]? = some ⟨4, 31, 1, 4, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 136 ⟨4, 31, 1, 4, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00661 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[137]? = some ⟨4, 31, 1, 4, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 137 ⟨4, 31, 1, 4, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00662 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[138]? = some ⟨4, 31, 1, 4, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 138 ⟨4, 31, 1, 4, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00663 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[139]? = some ⟨4, 31, 1, 4, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 139 ⟨4, 31, 1, 4, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00664 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[140]? = some ⟨4, 31, 1, 4, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 140 ⟨4, 31, 1, 4, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00665 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[141]? = some ⟨4, 31, 1, 4, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 141 ⟨4, 31, 1, 4, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00666 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[142]? = some ⟨4, 31, 1, 4, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 142 ⟨4, 31, 1, 4, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00667 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[143]? = some ⟨4, 31, 1, 4, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 143 ⟨4, 31, 1, 4, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00668 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[144]? = some ⟨4, 31, 1, 4, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 144 ⟨4, 31, 1, 4, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00669 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[145]? = some ⟨4, 31, 1, 4, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 145 ⟨4, 31, 1, 4, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00670 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[146]? = some ⟨4, 31, 1, 4, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 146 ⟨4, 31, 1, 4, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00671 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[147]? = some ⟨4, 31, 1, 4, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 147 ⟨4, 31, 1, 4, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00672 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 2, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[148]? = some ⟨4, 31, 1, 4, #[0, 2, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 148 ⟨4, 31, 1, 4, #[0, 2, 1, 0]⟩ rfl
 noncomputable def v00673 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[149]? = some ⟨4, 31, 1, 4, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 149 ⟨4, 31, 1, 4, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00674 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[150]? = some ⟨4, 31, 1, 4, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 150 ⟨4, 31, 1, 4, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00675 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[151]? = some ⟨4, 31, 1, 4, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 151 ⟨4, 31, 1, 4, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00676 : VerifiedReplayKey :=
-  ⟨⟨4, 31, 1, 4, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys31[152]? = some ⟨4, 31, 1, 4, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys31 EN.Certificate.ReplayCatalogueKeys.Size4.keys31_valid 152 ⟨4, 31, 1, 4, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00677 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[0]? = some ⟨4, 63, 0, 0, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 0 ⟨4, 63, 0, 0, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00678 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[1]? = some ⟨4, 63, 0, 0, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 1 ⟨4, 63, 0, 0, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00679 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[2]? = some ⟨4, 63, 0, 0, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 2 ⟨4, 63, 0, 0, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00680 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[3]? = some ⟨4, 63, 0, 0, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 3 ⟨4, 63, 0, 0, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00681 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[4]? = some ⟨4, 63, 0, 0, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 4 ⟨4, 63, 0, 0, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00682 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[5]? = some ⟨4, 63, 0, 0, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 5 ⟨4, 63, 0, 0, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00683 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[6]? = some ⟨4, 63, 0, 0, #[0, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 6 ⟨4, 63, 0, 0, #[0, 1, 0, 0]⟩ rfl
 noncomputable def v00684 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[7]? = some ⟨4, 63, 0, 0, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 7 ⟨4, 63, 0, 0, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00685 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[8]? = some ⟨4, 63, 0, 0, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 8 ⟨4, 63, 0, 0, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00686 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[9]? = some ⟨4, 63, 0, 0, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 9 ⟨4, 63, 0, 0, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00687 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[10]? = some ⟨4, 63, 0, 0, #[0, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 10 ⟨4, 63, 0, 0, #[0, 2, 0, 0]⟩ rfl
 noncomputable def v00688 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 2, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[11]? = some ⟨4, 63, 0, 0, #[0, 2, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 11 ⟨4, 63, 0, 0, #[0, 2, 0, 1]⟩ rfl
 noncomputable def v00689 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[0, 3, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[12]? = some ⟨4, 63, 0, 0, #[0, 3, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 12 ⟨4, 63, 0, 0, #[0, 3, 0, 0]⟩ rfl
 noncomputable def v00690 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[1, 1, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[13]? = some ⟨4, 63, 0, 0, #[1, 1, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 13 ⟨4, 63, 0, 0, #[1, 1, 0, 0]⟩ rfl
 noncomputable def v00691 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[1, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[14]? = some ⟨4, 63, 0, 0, #[1, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 14 ⟨4, 63, 0, 0, #[1, 1, 0, 1]⟩ rfl
 noncomputable def v00692 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 0, #[1, 2, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[15]? = some ⟨4, 63, 0, 0, #[1, 2, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 15 ⟨4, 63, 0, 0, #[1, 2, 0, 0]⟩ rfl
 noncomputable def v00693 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[16]? = some ⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 16 ⟨4, 63, 0, 1, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00694 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[17]? = some ⟨4, 63, 0, 1, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 17 ⟨4, 63, 0, 1, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00695 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[18]? = some ⟨4, 63, 0, 1, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 18 ⟨4, 63, 0, 1, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00696 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[19]? = some ⟨4, 63, 0, 1, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 19 ⟨4, 63, 0, 1, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00697 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[20]? = some ⟨4, 63, 0, 1, #[0, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 20 ⟨4, 63, 0, 1, #[0, 0, 1, 0]⟩ rfl
 noncomputable def v00698 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[21]? = some ⟨4, 63, 0, 1, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 21 ⟨4, 63, 0, 1, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00699 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[22]? = some ⟨4, 63, 0, 1, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 22 ⟨4, 63, 0, 1, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00700 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[23]? = some ⟨4, 63, 0, 1, #[0, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 23 ⟨4, 63, 0, 1, #[0, 0, 2, 0]⟩ rfl
 noncomputable def v00701 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 2, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[24]? = some ⟨4, 63, 0, 1, #[0, 0, 2, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 24 ⟨4, 63, 0, 1, #[0, 0, 2, 1]⟩ rfl
 noncomputable def v00702 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 0, 3, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[25]? = some ⟨4, 63, 0, 1, #[0, 0, 3, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 25 ⟨4, 63, 0, 1, #[0, 0, 3, 0]⟩ rfl
 noncomputable def v00703 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[26]? = some ⟨4, 63, 0, 1, #[0, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 26 ⟨4, 63, 0, 1, #[0, 1, 1, 0]⟩ rfl
 noncomputable def v00704 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[27]? = some ⟨4, 63, 0, 1, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 27 ⟨4, 63, 0, 1, #[0, 1, 1, 1]⟩ rfl
 noncomputable def v00705 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[0, 1, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[28]? = some ⟨4, 63, 0, 1, #[0, 1, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 28 ⟨4, 63, 0, 1, #[0, 1, 2, 0]⟩ rfl
 noncomputable def v00706 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[29]? = some ⟨4, 63, 0, 1, #[1, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 29 ⟨4, 63, 0, 1, #[1, 0, 0, 0]⟩ rfl
 noncomputable def v00707 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[30]? = some ⟨4, 63, 0, 1, #[1, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 30 ⟨4, 63, 0, 1, #[1, 0, 0, 1]⟩ rfl
 noncomputable def v00708 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[31]? = some ⟨4, 63, 0, 1, #[1, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 31 ⟨4, 63, 0, 1, #[1, 0, 0, 2]⟩ rfl
 noncomputable def v00709 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[32]? = some ⟨4, 63, 0, 1, #[1, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 32 ⟨4, 63, 0, 1, #[1, 0, 1, 0]⟩ rfl
 noncomputable def v00710 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[33]? = some ⟨4, 63, 0, 1, #[1, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 33 ⟨4, 63, 0, 1, #[1, 0, 1, 1]⟩ rfl
 noncomputable def v00711 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 0, 2, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[34]? = some ⟨4, 63, 0, 1, #[1, 0, 2, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 34 ⟨4, 63, 0, 1, #[1, 0, 2, 0]⟩ rfl
 noncomputable def v00712 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[1, 1, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[35]? = some ⟨4, 63, 0, 1, #[1, 1, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 35 ⟨4, 63, 0, 1, #[1, 1, 1, 0]⟩ rfl
 noncomputable def v00713 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[2, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[36]? = some ⟨4, 63, 0, 1, #[2, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 36 ⟨4, 63, 0, 1, #[2, 0, 0, 0]⟩ rfl
 noncomputable def v00714 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[2, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[37]? = some ⟨4, 63, 0, 1, #[2, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 37 ⟨4, 63, 0, 1, #[2, 0, 0, 1]⟩ rfl
 noncomputable def v00715 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[2, 0, 1, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[38]? = some ⟨4, 63, 0, 1, #[2, 0, 1, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 38 ⟨4, 63, 0, 1, #[2, 0, 1, 0]⟩ rfl
 noncomputable def v00716 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 1, #[3, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[39]? = some ⟨4, 63, 0, 1, #[3, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 39 ⟨4, 63, 0, 1, #[3, 0, 0, 0]⟩ rfl
 noncomputable def v00717 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 0, 0, 0]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[40]? = some ⟨4, 63, 0, 5, #[0, 0, 0, 0]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 40 ⟨4, 63, 0, 5, #[0, 0, 0, 0]⟩ rfl
 noncomputable def v00718 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 0, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[41]? = some ⟨4, 63, 0, 5, #[0, 0, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 41 ⟨4, 63, 0, 5, #[0, 0, 0, 1]⟩ rfl
 noncomputable def v00719 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 0, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[42]? = some ⟨4, 63, 0, 5, #[0, 0, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 42 ⟨4, 63, 0, 5, #[0, 0, 0, 2]⟩ rfl
 noncomputable def v00720 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 0, 0, 3]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[43]? = some ⟨4, 63, 0, 5, #[0, 0, 0, 3]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 43 ⟨4, 63, 0, 5, #[0, 0, 0, 3]⟩ rfl
 noncomputable def v00721 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 0, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[44]? = some ⟨4, 63, 0, 5, #[0, 0, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 44 ⟨4, 63, 0, 5, #[0, 0, 1, 1]⟩ rfl
 noncomputable def v00722 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 0, 1, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[45]? = some ⟨4, 63, 0, 5, #[0, 0, 1, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 45 ⟨4, 63, 0, 5, #[0, 0, 1, 2]⟩ rfl
 noncomputable def v00723 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 1, 0, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[46]? = some ⟨4, 63, 0, 5, #[0, 1, 0, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 46 ⟨4, 63, 0, 5, #[0, 1, 0, 1]⟩ rfl
 noncomputable def v00724 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 1, 0, 2]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[47]? = some ⟨4, 63, 0, 5, #[0, 1, 0, 2]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 47 ⟨4, 63, 0, 5, #[0, 1, 0, 2]⟩ rfl
 noncomputable def v00725 : VerifiedReplayKey :=
-  ⟨⟨4, 63, 0, 5, #[0, 1, 1, 1]⟩, EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid _ (List.mem_of_getElem? (show EN.Certificate.ReplayCatalogueKeys.Size4.keys63[48]? = some ⟨4, 63, 0, 5, #[0, 1, 1, 1]⟩ from rfl))⟩
+  VerifiedReplayKey.entry EN.Certificate.ReplayCatalogueKeys.Size4.keys63 EN.Certificate.ReplayCatalogueKeys.Size4.keys63_valid 48 ⟨4, 63, 0, 5, #[0, 1, 1, 1]⟩ rfl
 end EN.Certificate.SharedKeys

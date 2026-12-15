@@ -23,8 +23,30 @@ def replayRootPerm (n : ℕ) (p : ReplayPermutation)
 private theorem markRel_iff {A B : Type*} (s : A ≃ B) (p : A × A) (q : B × B) :
     MarkRel s p q ↔ (s p.1, s p.2) = q ∨ (s p.2, s p.1) = q := Iff.rfl
 
-/-- Check an action against two decoded flags, including their prescribed
-active statuses and the image of the distinguished edge. -/
+/-- Root incidences are already checked by the action on the type. It
+suffices to examine edges with at least one endpoint outside the root. -/
+private theorem recoverRootEdges {r x : ℕ} {σ : SimpleGraph (Fin r)} {status : Fin r → Bool}
+    (s : Equiv.Perm (Fin r)) (F G : RootedFlag σ status (Fin x))
+    (hs : ∀ i j, σ.Adj i j ↔ σ.Adj (s i) (s j))
+    (h : ∀ (i : Fin x) j, F.graph.Adj (.inr i) j ↔
+      G.graph.Adj (.inr i) (Equiv.sumCongr s (Equiv.refl _) j)) :
+    ∀ i j, F.graph.Adj i j ↔
+      G.graph.Adj (Equiv.sumCongr s (Equiv.refl _) i) (Equiv.sumCongr s (Equiv.refl _) j) := by
+  have root (A : RootedFlag σ status (Fin x)) (i j) :
+      A.graph.Adj (.inl i) (.inl j) ↔ σ.Adj i j := by
+    change (A.graph.comap (rootIn (Fin x))).Adj i j ↔ _
+    rw [A.rootMatches]
+  intro i j
+  cases i with
+  | inr i => exact h i j
+  | inl i =>
+    cases j with
+    | inl j => exact (root F i j).trans ((hs i j).trans (root G (s i) (s j)).symm)
+    | inr j =>
+      exact ⟨fun he => ((h j (.inl i)).mp he.symm).symm, fun he => ((h j (.inl i)).mpr he.symm).symm⟩
+
+/-- Check the action outside the root, together with the active statuses
+and the distinguished edge. VerifiedFlagAction.adj supplies the root check. -/
 def flagRootMoveOK (root : TypeKey) (s : Equiv.Perm (Fin root.size)) (f g : FlagKey)
     (hf : (decodeFlag root f).isSome) (hg : (decodeFlag root g).isSome) : Bool :=
   if h : g.extensionSize = f.extensionSize then
@@ -32,7 +54,7 @@ def flagRootMoveOK (root : TypeKey) (s : Equiv.Perm (Fin root.size)) (f g : Flag
     let G := h ▸ preparedFlag root g hg
     let u := Equiv.sumCongr s (Equiv.refl (Fin f.extensionSize))
     decide (∀ i, F.active i = G.active i) &&
-    decide (∀ i j, F.graph.Adj i j ↔ G.graph.Adj (u i) (u j)) &&
+    decide (∀ (i : Fin f.extensionSize) j, F.graph.Adj (.inr i) j ↔ G.graph.Adj (.inr i) (u j)) &&
     decide ((u (F.position F.mark.1), u (F.position F.mark.2)) =
         (G.position G.mark.1, G.position G.mark.2) ∨
       (u (F.position F.mark.2), u (F.position F.mark.1)) =
@@ -41,6 +63,7 @@ def flagRootMoveOK (root : TypeKey) (s : Equiv.Perm (Fin root.size)) (f g : Flag
 
 private theorem flagRootMoveOK_sound (root : TypeKey) (s : Equiv.Perm (Fin root.size))
     (f g : FlagKey) (hf : (decodeFlag root f).isSome) (hg : (decodeFlag root g).isSome)
+    (hs : ∀ i j, root.graph.Adj i j ↔ root.graph.Adj (s i) (s j))
     (h : flagRootMoveOK root s f g hf hg = true) :
     ∃ he : g.extensionSize = f.extensionSize,
       RootedFlag.RootMove s (preparedFlag root f hf) (he ▸ preparedFlag root g hg) := by
@@ -48,7 +71,7 @@ private theorem flagRootMoveOK_sound (root : TypeKey) (s : Equiv.Perm (Fin root.
   split at h
   next he =>
     simp only [Bool.and_eq_true, decide_eq_true_eq] at h
-    exact ⟨he, ⟨funext h.1.1, h.1.2, h.2⟩⟩
+    exact ⟨he, ⟨funext h.1.1, recoverRootEdges s _ _ hs h.1.2, h.2⟩⟩
   next => contradiction
 
 /-- A certificate for simultaneous movement under one root automorphism. -/
@@ -88,8 +111,8 @@ theorem gluing_move (a : VerifiedFlagAction block root present)
     gluing (present := present) p = gluing (present := present) (a.move p) := by
   let i' := replayFinImage a.images p.1
   let j' := replayFinImage a.images p.2
-  obtain ⟨hi, hF⟩ := flagRootMoveOK_sound root a.perm _ _ _ _ (a.valid p.1)
-  obtain ⟨hj, hG⟩ := flagRootMoveOK_sound root a.perm _ _ _ _ (a.valid p.2)
+  obtain ⟨hi, hF⟩ := flagRootMoveOK_sound root a.perm _ _ _ _ a.adj (a.valid p.1)
+  obtain ⟨hj, hG⟩ := flagRootMoveOK_sound root a.perm _ _ _ _ a.adj (a.valid p.2)
   exact (RootedFlag.replayGluing_eq_of_rootMove a.perm a.status a.adj _ _ _ _ hF hG).trans
     (cast_replayGluing hi hj _ _)
 

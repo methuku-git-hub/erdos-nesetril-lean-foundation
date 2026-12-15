@@ -91,7 +91,7 @@ instance decidablePeripheralAdj {V : Type*} (G : SimpleGraph V) [DecidableRel G.
 
 instance decidableFiniteConnected {V : Type*} [Fintype V] [DecidableEq V]
     (G : SimpleGraph V) [DecidableRel G.Adj] : Decidable G.Connected :=
-  decidable_of_iff _ (connected_iff_reached G).symm
+  decidable_of_iff _ (connected_iff_until G).symm
 
 instance decidableStatusForestTree {V : Type*} [Fintype V] [DecidableEq V]
     (G : SimpleGraph V) [DecidableRel G.Adj] (status : V → Bool) :
