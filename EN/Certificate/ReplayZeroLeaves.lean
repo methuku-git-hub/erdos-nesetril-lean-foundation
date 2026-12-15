@@ -130,3 +130,122 @@ theorem compactKeysOfMask_seven_eq {m : ActiveMask 5} (actions : List CompactAct
   · simp at hk
 
 end EN.Certificate
+
+namespace EN.Certificate
+
+/-- The first two varying coordinates of a key determine the comparison
+unless the two marked pairs tie. Only in that case are the leaves relevant. -/
+theorem markPrefix_le (v a b c d : ℕ) (u w : List ℕ) :
+    (v :: a :: b :: u ≤ v :: c :: d :: w) ↔
+      (a < c ∨ a = c ∧ b ≤ d) ∧ (a = c ∧ b = d → u ≤ w) := by
+  rw [le_iff_lt_or_eq, le_iff_lt_or_eq (a := u)]
+  change (List.Lex (· < ·) (v :: a :: b :: u) (v :: c :: d :: w) ∨
+    v :: a :: b :: u = v :: c :: d :: w) ↔
+    (a < c ∨ a = c ∧ b ≤ d) ∧ (a = c ∧ b = d → List.Lex (· < ·) u w ∨ u = w)
+  simp only [List.cons_lex_cons_iff, List.cons.injEq, lt_irrefl, false_or, true_and]
+  by_cases hac : a = c
+  · subst c
+    by_cases hbd : b = d
+    · subst d
+      simp
+    · simp [hbd, Nat.le_iff_lt_or_eq]
+  · simp [hac]
+
+def markPrefixOK {n : Fin 6} {m : ActiveMask n} (p q : Mark m) (a b : ℕ)
+    (s : CompactAction) : Bool :=
+  let (c, d) := zeroMarkPair p q s
+  decide (a < c ∨ a = c ∧ b ≤ d)
+
+def markPrefixTie {n : Fin 6} {m : ActiveMask n} (p q : Mark m) (a b : ℕ)
+    (s : CompactAction) : Bool :=
+  let (c, d) := zeroMarkPair p q s
+  decide (a = c ∧ b = d)
+
+def leafSuffixOK {n : Fin 6} (l : Leaves n) (s : CompactAction) : Bool :=
+  decide (List.ofFn (fun i => (l.val i).val) ≤
+    List.ofFn (fun i : Fin (n.val + 2) => (l.val (Fin.ofNat _ s.inverse[i.val]!)).val))
+
+/-- Discard losing pairs once for the whole leaf list. For a winning pair,
+only actions fixing the sorted pair must act on the leaf list. -/
+def groupedMaskKeys {n : Fin 6} (m : ActiveMask n) (actions : List CompactAction) :
+    List PatternKey :=
+  if (graphFromMask (n.val + 2) m.val).Connected then
+    (markList m).flatMap fun p => (markList m).flatMap fun q =>
+      let a := LabelledPattern.pairIndex p.val.1 p.val.2
+      let b := LabelledPattern.pairIndex q.val.1 q.val.2
+      if a ≤ b ∧ actions.all (markPrefixOK p q a b) then
+        let ties := actions.filter (markPrefixTie p q a b)
+        (leafList n).filterMap fun l =>
+          if ties.all (leafSuffixOK l) then
+            some ⟨n.val + 2, m.val, a, b, Array.ofFn (fun i => (l.val i).val)⟩
+          else none
+      else []
+  else []
+
+theorem compactKeysOfMask_grouped {n : Fin 6} (m : ActiveMask n) (actions : List CompactAction) :
+    compactKeysOfMask m actions = groupedMaskKeys m actions := by
+  unfold compactKeysOfMask groupedMaskKeys
+  split
+  · apply List.flatMap_congr
+    intro p _
+    apply List.flatMap_congr
+    intro q _
+    let a := LabelledPattern.pairIndex p.val.1 p.val.2
+    let b := LabelledPattern.pairIndex q.val.1 q.val.2
+    let T (l : Leaves n) : LabelledPattern (n.val + 2) := ⟨m, p.val, q.val, l.val⟩
+    let ties := actions.filter (markPrefixTie p q a b)
+    have h (l : Leaves n) :
+        (a ≤ b ∧ (actions.all fun s => decide
+          (keyWithMask (T l) m (Equiv.refl _) ≤ compactKey (T l) s)) = true) ↔
+        (a ≤ b ∧ actions.all (markPrefixOK p q a b) = true) ∧ ties.all (leafSuffixOK l) = true := by
+      by_cases hab : a ≤ b
+      · have hkey (s : CompactAction) :
+            keyWithMask (T l) m (Equiv.refl _) ≤ compactKey (T l) s ↔
+            markPrefixOK p q a b s = true ∧ (markPrefixTie p q a b s = true → leafSuffixOK l s = true) := by
+          let c := (zeroMarkPair p q s).1
+          let d := (zeroMarkPair p q s).2
+          let u := List.ofFn (fun i => (l.val i).val)
+          let v := List.ofFn (fun i : Fin (n.val + 2) => (l.val (Fin.ofNat _ s.inverse[i.val]!)).val)
+          change m.val :: min a b :: max a b :: u ≤ m.val :: c :: d :: v ↔ _
+          rw [min_eq_left hab, max_eq_right hab, markPrefix_le]
+          simp only [markPrefixOK, markPrefixTie, leafSuffixOK, decide_eq_true_eq]
+          rfl
+        simp only [hab, true_and, List.all_eq_true, decide_eq_true_eq, hkey, ties, List.mem_filter]
+        exact ⟨fun h => ⟨fun s hs => (h s hs).1, fun s hs => (h s hs.1).2 hs.2⟩,
+          fun h s hs => ⟨h.1 s hs, fun ht => h.2 s ⟨hs, ht⟩⟩⟩
+      · simp [hab]
+    let value (l : Leaves n) : PatternKey := ⟨n.val + 2, m.val, a, b, Array.ofFn (fun i => (l.val i).val)⟩
+    change (leafList n).filterMap (fun l => if a ≤ b ∧ (actions.all fun s => decide
+        (keyWithMask (T l) m (Equiv.refl _) ≤ compactKey (T l) s)) = true then some (value l) else none) =
+      if a ≤ b ∧ actions.all (markPrefixOK p q a b) = true then
+        (leafList n).filterMap (fun l => if ties.all (leafSuffixOK l) then some (value l) else none)
+      else []
+    split
+    · rename_i he
+      apply List.filterMap_congr
+      intro l _
+      simp only [h]
+      simp only [and_iff_right he]
+    · rename_i he
+      simp only [h, he, false_and, ite_false]
+      simp
+  · rfl
+
+/-- For a complete graph, every permutation fixes the mask. -/
+theorem compactStabilizer_complete {n : Fin 6} (m : ActiveMask n)
+    (hc : ∀ i j, maskAdj m i j = decide (i ≠ j)) :
+    compactStabilizer m = (permList n).map compactAction := by
+  have hm (s : Equiv.Perm (Fin (n.val + 2))) : permuteMask m s = m := by
+    apply mask_eq_of_adj_eq (S := dummy (permuteMask m s)) (T := dummy m)
+    funext i j
+    change maskAdj (permuteMask m s) i j = maskAdj m i j
+    rw [permuteMask_adj, hc, hc]
+    simp
+  unfold compactStabilizer
+  rw [fastStabilizer_eq]
+  apply congrArg (List.map compactAction)
+  apply List.filter_eq_self.mpr
+  intro s _
+  exact beq_iff_eq.mpr ((permuteMaskFast_eq m s).trans (hm s))
+
+end EN.Certificate

@@ -1,4 +1,5 @@
 module
+public import EN.Certificate.ReplayZeroLeaves
 public import EN.Certificate.ReplayCompactKeys
 
 @[expose] public section
@@ -21,7 +22,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount312 : (compactKeysOfMask (7931 : ActiveMask 5)
     (compactStabilizer (7931 : ActiveMask 5))).length = 27 := by
-  rw [actionsOK312]
+  rw [actionsOK312, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -38,7 +39,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount313 : (compactKeysOfMask (7932 : ActiveMask 5)
     (compactStabilizer (7932 : ActiveMask 5))).length = 39 := by
-  rw [actionsOK313]
+  rw [actionsOK313, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -55,7 +56,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount314 : (compactKeysOfMask (7933 : ActiveMask 5)
     (compactStabilizer (7933 : ActiveMask 5))).length = 48 := by
-  rw [actionsOK314]
+  rw [actionsOK314, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -72,7 +73,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount315 : (compactKeysOfMask (7934 : ActiveMask 5)
     (compactStabilizer (7934 : ActiveMask 5))).length = 48 := by
-  rw [actionsOK315]
+  rw [actionsOK315, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -89,7 +90,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount316 : (compactKeysOfMask (7935 : ActiveMask 5)
     (compactStabilizer (7935 : ActiveMask 5))).length = 58 := by
-  rw [actionsOK316]
+  rw [actionsOK316, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -107,7 +108,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount317 : (compactKeysOfMask (8124 : ActiveMask 5)
     (compactStabilizer (8124 : ActiveMask 5))).length = 15 := by
-  rw [actionsOK317]
+  rw [actionsOK317, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -125,7 +126,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount318 : (compactKeysOfMask (8125 : ActiveMask 5)
     (compactStabilizer (8125 : ActiveMask 5))).length = 19 := by
-  rw [actionsOK318]
+  rw [actionsOK318, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -142,7 +143,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount319 : (compactKeysOfMask (8126 : ActiveMask 5)
     (compactStabilizer (8126 : ActiveMask 5))).length = 30 := by
-  rw [actionsOK319]
+  rw [actionsOK319, compactKeysOfMask_seven_eq]
   decide +kernel
 
 def maskPart39 : List (ActiveMask 5) := [7931, 7932, 7933, 7934, 7935, 8124, 8125, 8126]
@@ -173,7 +174,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount320 : (compactKeysOfMask (8127 : ActiveMask 5)
     (compactStabilizer (8127 : ActiveMask 5))).length = 37 := by
-  rw [actionsOK320]
+  rw [actionsOK320, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -191,7 +192,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount321 : (compactKeysOfMask (8190 : ActiveMask 5)
     (compactStabilizer (8190 : ActiveMask 5))).length = 22 := by
-  rw [actionsOK321]
+  rw [actionsOK321, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -209,7 +210,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount322 : (compactKeysOfMask (8191 : ActiveMask 5)
     (compactStabilizer (8191 : ActiveMask 5))).length = 27 := by
-  rw [actionsOK322]
+  rw [actionsOK322, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -244,7 +245,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount326 : (compactKeysOfMask (15276 : ActiveMask 5)
     (compactStabilizer (15276 : ActiveMask 5))).length = 17 := by
-  rw [actionsOK326]
+  rw [actionsOK326, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -261,7 +262,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount327 : (compactKeysOfMask (15277 : ActiveMask 5)
     (compactStabilizer (15277 : ActiveMask 5))).length = 34 := by
-  rw [actionsOK327]
+  rw [actionsOK327, compactKeysOfMask_seven_eq]
   decide +kernel
 
 def maskPart40 : List (ActiveMask 5) := [8127, 8190, 8191, 15260, 15261, 15263, 15276, 15277]
@@ -292,7 +293,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount328 : (compactKeysOfMask (15279 : ActiveMask 5)
     (compactStabilizer (15279 : ActiveMask 5))).length = 25 := by
-  rw [actionsOK328]
+  rw [actionsOK328, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -311,7 +312,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount329 : (compactKeysOfMask (15292 : ActiveMask 5)
     (compactStabilizer (15292 : ActiveMask 5))).length = 11 := by
-  rw [actionsOK329]
+  rw [actionsOK329, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -329,7 +330,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount330 : (compactKeysOfMask (15293 : ActiveMask 5)
     (compactStabilizer (15293 : ActiveMask 5))).length = 21 := by
-  rw [actionsOK330]
+  rw [actionsOK330, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -348,7 +349,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount331 : (compactKeysOfMask (15295 : ActiveMask 5)
     (compactStabilizer (15295 : ActiveMask 5))).length = 17 := by
-  rw [actionsOK331]
+  rw [actionsOK331, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -371,7 +372,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount333 : (compactKeysOfMask (15340 : ActiveMask 5)
     (compactStabilizer (15340 : ActiveMask 5))).length = 22 := by
-  rw [actionsOK333]
+  rw [actionsOK333, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -388,7 +389,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount334 : (compactKeysOfMask (15341 : ActiveMask 5)
     (compactStabilizer (15341 : ActiveMask 5))).length = 42 := by
-  rw [actionsOK334]
+  rw [actionsOK334, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -405,7 +406,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount335 : (compactKeysOfMask (15343 : ActiveMask 5)
     (compactStabilizer (15343 : ActiveMask 5))).length = 31 := by
-  rw [actionsOK335]
+  rw [actionsOK335, compactKeysOfMask_seven_eq]
   decide +kernel
 
 def maskPart41 : List (ActiveMask 5) := [15279, 15292, 15293, 15295, 15327, 15340, 15341, 15343]
@@ -438,7 +439,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount336 : (compactKeysOfMask (15356 : ActiveMask 5)
     (compactStabilizer (15356 : ActiveMask 5))).length = 15 := by
-  rw [actionsOK336]
+  rw [actionsOK336, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -456,7 +457,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount337 : (compactKeysOfMask (15357 : ActiveMask 5)
     (compactStabilizer (15357 : ActiveMask 5))).length = 27 := by
-  rw [actionsOK337]
+  rw [actionsOK337, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -475,7 +476,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount338 : (compactKeysOfMask (15359 : ActiveMask 5)
     (compactStabilizer (15359 : ActiveMask 5))).length = 22 := by
-  rw [actionsOK338]
+  rw [actionsOK338, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -493,7 +494,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount339 : (compactKeysOfMask (15796 : ActiveMask 5)
     (compactStabilizer (15796 : ActiveMask 5))).length = 10 := by
-  rw [actionsOK339]
+  rw [actionsOK339, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -510,7 +511,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount340 : (compactKeysOfMask (15797 : ActiveMask 5)
     (compactStabilizer (15797 : ActiveMask 5))).length = 31 := by
-  rw [actionsOK340]
+  rw [actionsOK340, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -527,7 +528,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount341 : (compactKeysOfMask (15799 : ActiveMask 5)
     (compactStabilizer (15799 : ActiveMask 5))).length = 36 := by
-  rw [actionsOK341]
+  rw [actionsOK341, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -544,7 +545,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount342 : (compactKeysOfMask (15804 : ActiveMask 5)
     (compactStabilizer (15804 : ActiveMask 5))).length = 20 := by
-  rw [actionsOK342]
+  rw [actionsOK342, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -561,7 +562,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount343 : (compactKeysOfMask (15805 : ActiveMask 5)
     (compactStabilizer (15805 : ActiveMask 5))).length = 42 := by
-  rw [actionsOK343]
+  rw [actionsOK343, compactKeysOfMask_seven_eq]
   decide +kernel
 
 def maskPart42 : List (ActiveMask 5) := [15356, 15357, 15359, 15796, 15797, 15799, 15804, 15805]
@@ -592,7 +593,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount344 : (compactKeysOfMask (15807 : ActiveMask 5)
     (compactStabilizer (15807 : ActiveMask 5))).length = 29 := by
-  rw [actionsOK344]
+  rw [actionsOK344, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -610,7 +611,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount345 : (compactKeysOfMask (15863 : ActiveMask 5)
     (compactStabilizer (15863 : ActiveMask 5))).length = 17 := by
-  rw [actionsOK345]
+  rw [actionsOK345, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -627,7 +628,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount346 : (compactKeysOfMask (15868 : ActiveMask 5)
     (compactStabilizer (15868 : ActiveMask 5))).length = 25 := by
-  rw [actionsOK346]
+  rw [actionsOK346, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -644,7 +645,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount347 : (compactKeysOfMask (15869 : ActiveMask 5)
     (compactStabilizer (15869 : ActiveMask 5))).length = 51 := by
-  rw [actionsOK347]
+  rw [actionsOK347, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -661,7 +662,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount348 : (compactKeysOfMask (15871 : ActiveMask 5)
     (compactStabilizer (15871 : ActiveMask 5))).length = 35 := by
-  rw [actionsOK348]
+  rw [actionsOK348, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -680,7 +681,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount349 : (compactKeysOfMask (16316 : ActiveMask 5)
     (compactStabilizer (16316 : ActiveMask 5))).length = 13 := by
-  rw [actionsOK349]
+  rw [actionsOK349, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -699,7 +700,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount350 : (compactKeysOfMask (16317 : ActiveMask 5)
     (compactStabilizer (16317 : ActiveMask 5))).length = 17 := by
-  rw [actionsOK350]
+  rw [actionsOK350, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -717,7 +718,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount351 : (compactKeysOfMask (16318 : ActiveMask 5)
     (compactStabilizer (16318 : ActiveMask 5))).length = 27 := by
-  rw [actionsOK351]
+  rw [actionsOK351, compactKeysOfMask_seven_eq]
   decide +kernel
 
 def maskPart43 : List (ActiveMask 5) := [15807, 15863, 15868, 15869, 15871, 16316, 16317, 16318]
@@ -749,7 +750,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount352 : (compactKeysOfMask (16319 : ActiveMask 5)
     (compactStabilizer (16319 : ActiveMask 5))).length = 34 := by
-  rw [actionsOK352]
+  rw [actionsOK352, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -768,7 +769,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount353 : (compactKeysOfMask (16382 : ActiveMask 5)
     (compactStabilizer (16382 : ActiveMask 5))).length = 20 := by
-  rw [actionsOK353]
+  rw [actionsOK353, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -787,7 +788,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount354 : (compactKeysOfMask (16383 : ActiveMask 5)
     (compactStabilizer (16383 : ActiveMask 5))).length = 25 := by
-  rw [actionsOK354]
+  rw [actionsOK354, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -839,7 +840,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount355 : (compactKeysOfMask (32700 : ActiveMask 5)
     (compactStabilizer (32700 : ActiveMask 5))).length = 4 := by
-  rw [actionsOK355]
+  rw [actionsOK355, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -867,7 +868,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount356 : (compactKeysOfMask (32701 : ActiveMask 5)
     (compactStabilizer (32701 : ActiveMask 5))).length = 11 := by
-  rw [actionsOK356]
+  rw [actionsOK356, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -895,7 +896,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount357 : (compactKeysOfMask (32703 : ActiveMask 5)
     (compactStabilizer (32703 : ActiveMask 5))).length = 13 := by
-  rw [actionsOK357]
+  rw [actionsOK357, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -947,7 +948,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount358 : (compactKeysOfMask (32767 : ActiveMask 5)
     (compactStabilizer (32767 : ActiveMask 5))).length = 8 := by
-  rw [actionsOK358]
+  rw [actionsOK358, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -1022,7 +1023,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount366 : (compactKeysOfMask (39409 : ActiveMask 5)
     (compactStabilizer (39409 : ActiveMask 5))).length = 14 := by
-  rw [actionsOK366]
+  rw [actionsOK366, compactKeysOfMask_seven_eq]
   decide +kernel
 
 set_option maxRecDepth 50000 in
@@ -1040,7 +1041,7 @@ set_option maxRecDepth 50000 in
 set_option maxHeartbeats 15000000 in
 theorem maskCount367 : (compactKeysOfMask (39411 : ActiveMask 5)
     (compactStabilizer (39411 : ActiveMask 5))).length = 21 := by
-  rw [actionsOK367]
+  rw [actionsOK367, compactKeysOfMask_seven_eq]
   decide +kernel
 
 def maskPart45 : List (ActiveMask 5) := [39376, 39377, 39379, 39383, 39391, 39408, 39409, 39411]
