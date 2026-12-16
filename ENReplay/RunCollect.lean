@@ -7,33 +7,48 @@ public import EN.Certificate.ReplayStagedMerge
 @[expose] public section
 namespace EN.Certificate.RunCollect
 
+/-- A single merge with a structurally decreasing bound. -/
+noncomputable def merge {A : Type*} (le : A → A → Bool) : ℕ → List A → List A → List A :=
+  Nat.rec (motive := fun _ => List A → List A → List A)
+    (fun u v => u ++ v)
+    (fun _ next u v => match u, v with
+      | [], _ => v
+      | _, [] => u
+      | a :: xs, b :: ys =>
+        if le a b then a :: next xs v else b :: next u ys)
+
 private theorem replayMerge_perm {A : Type*} (le : A → A → Bool) (n : ℕ) (u v : List A) :
-    (replayMerge le n u v).Perm (u ++ v) := by
+    (merge le n u v).Perm (u ++ v) := by
   induction n generalizing u v with
   | zero => exact List.Perm.refl _
   | succ n ih =>
     cases u with
-    | nil => simp [replayMerge]
+    | nil => exact List.Perm.refl _
     | cons a u =>
       cases v with
-      | nil => simp [replayMerge]
+      | nil =>
+        rw [List.append_nil]
+        exact List.Perm.refl _
       | cons b v =>
-        unfold replayMerge
+        change (if le a b then a :: merge le n u (b :: v)
+            else b :: merge le n (a :: u) v).Perm _
         split
         · exact (ih u (b :: v)).cons a
         · exact ((ih (a :: u) v).cons b).trans List.perm_middle.symm
 
-/-- Consume up to 2^depth elements and return the sorted prefix and unused suffix.
-    The two recursive calls pass the suffix on directly. -/
-def replayTakeRuns {A : Type*} (le : A → A → Bool) :
-    ℕ → List A → List A × List A
-  | 0, [] => ([], [])
-  | 0, a :: t => ([a], t)
-  | _ + 1, [] => ([], [])
-  | n + 1, a :: t =>
-    let l := replayTakeRuns le n (a :: t)
-    let r := replayTakeRuns le n l.2
-    (replayMerge le (2 ^ (n+1)) l.1 r.1, r.2)
+/-- Take a prefix of up to 2^depth entries, leaving the suffix in place. -/
+noncomputable def replayTakeRuns {A : Type*} (le : A → A → Bool) :
+    ℕ → List A → List A × List A :=
+  Nat.rec (motive := fun _ => List A → List A × List A)
+    (fun xs => match xs with
+      | [] => ([], [])
+      | a :: t => ([a], t))
+    (fun n next xs => match xs with
+      | [] => ([], [])
+      | _ :: _ =>
+        let l := next xs
+        let r := next l.2
+        (merge le (2 ^ (n+1)) l.1 r.1, r.2))
 
 theorem replayTakeRuns_perm {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) :
     ((replayTakeRuns le n xs).1 ++ (replayTakeRuns le n xs).2).Perm xs := by
@@ -45,13 +60,13 @@ theorem replayTakeRuns_perm {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : 
     | cons a t =>
       let l := replayTakeRuns le n (a :: t)
       let r := replayTakeRuns le n l.2
-      change (replayMerge le (2 ^ (n+1)) l.1 r.1 ++ r.2).Perm (a :: t)
+      change (merge le (2 ^ (n+1)) l.1 r.1 ++ r.2).Perm (a :: t)
       refine ((replayMerge_perm le _ _ _).append_right _).trans ?_
       rw [List.append_assoc]
       exact ((ih l.2).append_left l.1).trans (ih (a :: t))
 
 /-- Keep any unused tail, even for insufficient depth. -/
-def replayRunSort {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) : List A :=
+noncomputable def replayRunSort {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) : List A :=
   let runs := replayTakeRuns le n xs
   runs.1 ++ runs.2
 
@@ -86,7 +101,7 @@ private theorem coefficient_fold_combineHead (p : K) (out terms : List (K × R))
 /-- Combine adjacent entries with the same key after sorting. The order is
 used to bring equal keys together. The coefficient identity holds for any
 comparison supplied to the sort. -/
-def replayCollect (le : K → K → Bool) (terms : List (K × R)) : List (K × R) :=
+noncomputable def replayCollect (le : K → K → Bool) (terms : List (K × R)) : List (K × R) :=
   (replayRunSort (fun a b => le a.1 b.1) (Nat.log2 terms.length + 1) terms).foldl combineHead []
 
 theorem coefficient_replayCollect (le : K → K → Bool) (terms : List (K × R)) (p : K) :
