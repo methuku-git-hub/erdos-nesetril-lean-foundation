@@ -286,6 +286,7 @@ EN.Stability.ExtendPattern
 EN.Stability.LossCount
 EN.Stability.PathMoments
 EN.Stability.PatternBits
+ENReplay.DirectMarks
 ENReplay.Gluing
 ENReplay.KernelRfl
 ENReplay.Keys.P000
