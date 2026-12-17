@@ -61,4 +61,139 @@ theorem packedOK_sound (cs : List (ActiveMask 5)) (ws : List MaskWitness)
     (h : packedOK cs ws = true) : maskCatalogueOK masks cs ws = true := by
   simpa only [packedOK, packedCheck, lookupMask_eq, maskCatalogueOK, checkMaskWitness] using h
 
+/-- The fifteen pairs in the old graph. The six pairs containing the new
+vertex will be checked separately against the neighbourhood signature. -/
+def oldPairs : List (Fin 6 × Fin 6) :=
+  [(0,1),(0,2),(0,3),(0,4),(0,5),(1,2),(1,3),(1,4),(1,5),
+   (2,3),(2,4),(2,5),(3,4),(3,5),(4,5)]
+
+theorem mem_oldPairs : ∀ i j : Fin 6, i < j → (i,j) ∈ oldPairs := by decide +kernel
+
+/-- A five-bit field for each ordered pair. The diagonal points at the
+first bit beyond the mask, which is always zero. -/
+def slot (i j : Fin 7) : ℕ :=
+  (0x15a4e2e51695941a924e557b1038c1f559c4e6b1753054941cd50148310415 >>> (5 * (i.val * 7 + j.val))) % 32
+
+theorem slot_spec : ∀ i j : Fin 7,
+    slot i j = if i = j then 21 else LabelledPattern.pairIndex i j := by
+  decide +kernel
+
+def bit (r : ActiveMask 5) (i j : Fin 7) : Bool :=
+  r.val.testBit (slot i j)
+
+theorem bit_spec (r : ActiveMask 5) (i j : Fin 7) :
+    bit r i j = maskAdj r i j := by
+  rw [bit, slot_spec]
+  by_cases he : i = j
+  · subst j
+    have h : r.val < 2 ^ 21 := r.isLt
+    simp [maskAdj, LabelledPattern.adjacent, Nat.testBit_lt_two_pow h]
+  · simp [maskAdj, LabelledPattern.adjacent, he]
+
+def agrees (m : ActiveMask 4) (s : Fin 6 → Bool) (r : ActiveMask 5)
+    (p : Equiv.Perm (Fin 7)) : Bool :=
+  (oldPairs.all fun (i,j) =>
+    bit r (p.symm i.castSucc) (p.symm j.castSucc) == maskAdj m i j) &&
+  ((List.finRange 6).all fun i => bit r (p.symm i.castSucc) (p.symm (Fin.last 6)) == s i)
+
+private theorem extension_bit (m : ActiveMask 4) (s : Fin 6 → Bool)
+    (i j : Fin 6 ⊕ Fin 1) :
+    maskAdj (extensionMask (n := 4) (by decide) m s)
+      (finSumFinEquiv (m := 6) (n := 1) i) (finSumFinEquiv (m := 6) (n := 1) j) =
+        extensionAdj m s i j := by
+  rw [extensionMask, encodeMaskFast_eq]
+  let e := finSumFinEquiv (m := 6) (n := 1)
+  have hc : ∀ i j, extensionAdj m s i j = extensionAdj m s j i := by
+    intro i j
+    cases i <;> cases j <;> first | rfl | exact maskAdj_comm _ _ _
+  have hd : ∀ i, extensionAdj m s i i = false := by
+    intro i
+    cases i <;> simp [extensionAdj, maskAdj, LabelledPattern.adjacent]
+  have he := Stability.encodeMask_correct (n := Next 4 (by decide))
+    (fun i j => extensionAdj m s (e.symm i) (e.symm j))
+    (fun _ _ => hc _ _) (fun _ => hd _) (e i) (e j)
+  simpa only [Equiv.symm_apply_apply, e, maskAdj, LabelledPattern.adjacent] using he
+
+theorem agrees_sound (m : ActiveMask 4) (s : Fin 6 → Bool) (r : ActiveMask 5)
+    (p : Equiv.Perm (Fin 7)) (h : agrees m s r p = true) :
+    permuteMaskFast r p = extensionMask (n := 4) (by decide) m s := by
+  rw [permuteMaskFast_eq]
+  simp only [agrees, Bool.and_eq_true, bit_spec] at h
+  have old (i j : Fin 6) (lt : i < j) :
+      maskAdj r (p.symm i.castSucc) (p.symm j.castSucc) = maskAdj m i j :=
+    beq_iff_eq.mp (List.all_eq_true.mp h.1 (i,j) (mem_oldPairs i j lt))
+  have newEdge (i : Fin 6) :
+      maskAdj r (p.symm i.castSucc) (p.symm (Fin.last 6)) = s i :=
+    beq_iff_eq.mp (List.all_eq_true.mp h.2 i (List.mem_finRange i))
+  apply mask_eq_of_adj_eq (S := dummy (permuteMask r p))
+    (T := dummy (extensionMask (n := 4) (by decide) m s))
+  funext i j
+  obtain ⟨i, rfl⟩ := (finSumFinEquiv (m := 6) (n := 1)).surjective i
+  obtain ⟨j, rfl⟩ := (finSumFinEquiv (m := 6) (n := 1)).surjective j
+  change maskAdj (permuteMask r p) _ _ = maskAdj (extensionMask (n := 4) (by decide) m s) _ _
+  rw [permuteMask_adj, extension_bit]
+  cases i with
+  | inl i =>
+    cases j with
+    | inl j =>
+      rcases lt_trichotomy i j with lt | rfl | gt
+      · exact old i j lt
+      · simp [extensionAdj, maskAdj, LabelledPattern.adjacent]
+      · rw [maskAdj_comm]
+        exact (old j i gt).trans (maskAdj_comm m j i)
+    | inr j =>
+      obtain rfl : j = 0 := Subsingleton.elim _ _
+      exact newEdge i
+  | inr i =>
+    obtain rfl : i = 0 := Subsingleton.elim _ _
+    cases j with
+    | inl j => rw [maskAdj_comm]; exact newEdge j
+    | inr j =>
+      obtain rfl : j = 0 := Subsingleton.elim _ _
+      simp [extensionAdj, maskAdj, LabelledPattern.adjacent]
+
+def agreesAt (m : ActiveMask 4) (s : Fin 6 → Bool) (w : MaskWitness) : Bool :=
+  (lookupMask w.representative).any fun r =>
+    (w.relabelling.decode 5).any fun p => agrees m s r p
+
+theorem agreesAt_sound (m : ActiveMask 4) (s : Fin 6 → Bool) (w : MaskWitness)
+    (h : agreesAt m s w = true) :
+    packedCheck (extensionMask (n := 4) (by decide) m s) w = true := by
+  unfold agreesAt at h
+  unfold packedCheck maskWitnessOK
+  cases hr : lookupMask w.representative with
+  | none => simp [hr] at h
+  | some r =>
+    cases hp : w.relabelling.decode 5 with
+    | none => simp [hr, hp] at h
+    | some p =>
+      simp [hr, hp] at h
+      simp [agrees_sound m s r p h]
+
+def direct (m : ActiveMask 4) : List (Fin 6 → Bool) → List MaskWitness → Bool
+  | [], [] => true
+  | s::ss, w::ws => agreesAt m s w && direct m ss ws
+  | _, _ => false
+
+theorem direct_sound (m : ActiveMask 4) (ss : List (Fin 6 → Bool)) (ws : List MaskWitness)
+    (h : direct m ss ws = true) :
+    packedOK (ss.map (extensionMask (n := 4) (by decide) m)) ws = true := by
+  induction ss generalizing ws with
+  | nil => cases ws <;> simp [direct, packedOK] at *
+  | cons s ss ih =>
+    cases ws with
+    | nil => simp [direct] at h
+    | cons w ws =>
+      rw [direct, Bool.and_eq_true] at h
+      have ih' := ih ws h.2
+      simp [packedOK, agreesAt_sound m s w h.1] at ih' ⊢
+      exact ih'
+
+theorem direct_check (m : ActiveMask 4) (ws : List MaskWitness)
+    (h : direct m (signatureList 6) ws = true) :
+    maskCatalogueOK masks (extensionMasks (n := 4) (by decide) [m]) ws = true := by
+  apply packedOK_sound
+  simp only [extensionMasks, List.flatMap_cons, List.flatMap_nil, List.append_nil]
+  exact direct_sound m (signatureList 6) ws h
+
 end EN.Certificate.ReplayGraph.Masks7

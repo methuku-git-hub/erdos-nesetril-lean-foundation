@@ -43,6 +43,6 @@ theorem check : sharedTargetsWithActionsOK (7930 : ActiveMask 5) ReplayCompact.C
 
 theorem keys7930_valid (key : PatternKey) (h : key ∈ keys7930) : ∃ K, serialize K = key :=
   sharedTargetsWithActionsOK_sound (7930 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) ReplayCompact.Counts7.actions311 ReplayCompact.Counts7.actionsOK311 keys7930 check key h
+    (ReplayMin.Minimum7.minimumAt _ 311 (by decide +kernel)) ReplayCompact.Counts7.actions311 ReplayCompact.Counts7.actionsOK311 keys7930 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0007930

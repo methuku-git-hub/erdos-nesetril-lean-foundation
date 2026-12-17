@@ -88,7 +88,7 @@ theorem check : sevenTargetsWithFastImagesOK (114040 : ActiveMask 5) EN.Certific
 
 theorem keys114040_valid (key : PatternKey) (h : key ∈ keys114040) : ∃ K, serialize K = key :=
   sevenTargetsWithFastImagesOK_sound (114040 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0114040.images EN.Certificate.ReplayFastImages.Mask0114040.images_eq keys114040 check key h
+    (ReplayMin.Minimum7.minimumAt _ 848 (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0114040.images EN.Certificate.ReplayFastImages.Mask0114040.images_eq keys114040 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0114040
 end
@@ -187,7 +187,7 @@ theorem check : sevenTargetsWithFastImagesOK (114041 : ActiveMask 5) EN.Certific
 
 theorem keys114041_valid (key : PatternKey) (h : key ∈ keys114041) : ∃ K, serialize K = key :=
   sevenTargetsWithFastImagesOK_sound (114041 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0114041.images EN.Certificate.ReplayFastImages.Mask0114041.images_eq keys114041 check key h
+    (ReplayMin.Minimum7.minimumAt _ 849 (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0114041.images EN.Certificate.ReplayFastImages.Mask0114041.images_eq keys114041 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0114041
 end

@@ -10,7 +10,7 @@ set_option maxRecDepth 150000
 set_option maxHeartbeats 100000000
 noncomputable def group7_3065 : List PatternKey := [⟨7, 3065, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 0, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3065, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3065_valid : ∀ k ∈ group7_3065, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3065 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3065 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 170 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17296 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3065 group7_3065_valid 0 ⟨7, 3065, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17297 : VerifiedReplayKey :=
@@ -63,7 +63,7 @@ noncomputable def v17320 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3065 group7_3065_valid 24 ⟨7, 3065, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3066 : List PatternKey := [⟨7, 3066, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3066, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3066_valid : ∀ k ∈ group7_3066, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3066 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3066 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 171 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17321 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3066 group7_3066_valid 0 ⟨7, 3066, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17322 : VerifiedReplayKey :=
@@ -128,7 +128,7 @@ noncomputable def v17351 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3066 group7_3066_valid 30 ⟨7, 3066, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3067 : List PatternKey := [⟨7, 3067, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3067, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3067_valid : ∀ k ∈ group7_3067, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3067 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3067 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 172 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17352 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3067 group7_3067_valid 0 ⟨7, 3067, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17353 : VerifiedReplayKey :=
@@ -209,7 +209,7 @@ noncomputable def v17390 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3067 group7_3067_valid 38 ⟨7, 3067, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3070 : List PatternKey := [⟨7, 3070, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3070, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3070_valid : ∀ k ∈ group7_3070, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3070 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3070 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 173 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17391 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3070 group7_3070_valid 0 ⟨7, 3070, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17392 : VerifiedReplayKey :=
@@ -266,7 +266,7 @@ noncomputable def v17417 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3070 group7_3070_valid 26 ⟨7, 3070, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3071 : List PatternKey := [⟨7, 3071, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 0, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 5, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 5, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3071, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3071_valid : ∀ k ∈ group7_3071, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3071 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3071 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 174 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17418 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3071 group7_3071_valid 0 ⟨7, 3071, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17419 : VerifiedReplayKey :=
@@ -337,7 +337,7 @@ noncomputable def v17451 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3071 group7_3071_valid 33 ⟨7, 3071, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3898 : List PatternKey := [⟨7, 3898, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3898, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3898_valid : ∀ k ∈ group7_3898, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3898 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3898 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 177 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17452 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3898 group7_3898_valid 0 ⟨7, 3898, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17453 : VerifiedReplayKey :=
@@ -366,7 +366,7 @@ noncomputable def v17464 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3898 group7_3898_valid 12 ⟨7, 3898, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3899 : List PatternKey := [⟨7, 3899, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3899, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3899_valid : ∀ k ∈ group7_3899, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3899 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3899 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 178 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17465 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3899 group7_3899_valid 0 ⟨7, 3899, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17466 : VerifiedReplayKey :=
@@ -405,7 +405,7 @@ noncomputable def v17482 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3899 group7_3899_valid 17 ⟨7, 3899, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3902 : List PatternKey := [⟨7, 3902, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3902, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3902_valid : ∀ k ∈ group7_3902, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3902 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3902 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 179 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17483 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3902 group7_3902_valid 0 ⟨7, 3902, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17484 : VerifiedReplayKey :=
@@ -436,7 +436,7 @@ noncomputable def v17496 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3902 group7_3902_valid 13 ⟨7, 3902, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3903 : List PatternKey := [⟨7, 3903, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3903, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3903_valid : ∀ k ∈ group7_3903, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3903 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3903 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 180 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17497 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3903 group7_3903_valid 0 ⟨7, 3903, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17498 : VerifiedReplayKey :=
@@ -477,7 +477,7 @@ noncomputable def v17515 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3903 group7_3903_valid 18 ⟨7, 3903, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3962 : List PatternKey := [⟨7, 3962, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3962, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3962_valid : ∀ k ∈ group7_3962, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3962 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3962 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 181 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17516 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3962 group7_3962_valid 0 ⟨7, 3962, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17517 : VerifiedReplayKey :=
@@ -502,7 +502,7 @@ noncomputable def v17526 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3962 group7_3962_valid 10 ⟨7, 3962, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3963 : List PatternKey := [⟨7, 3963, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3963, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3963_valid : ∀ k ∈ group7_3963, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3963 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3963 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 182 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17527 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3963 group7_3963_valid 0 ⟨7, 3963, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17528 : VerifiedReplayKey :=
@@ -535,7 +535,7 @@ noncomputable def v17541 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3963 group7_3963_valid 14 ⟨7, 3963, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3964 : List PatternKey := [⟨7, 3964, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3964, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3964_valid : ∀ k ∈ group7_3964, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3964 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3964 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 183 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17542 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3964 group7_3964_valid 0 ⟨7, 3964, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17543 : VerifiedReplayKey :=
@@ -560,7 +560,7 @@ noncomputable def v17552 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3964 group7_3964_valid 10 ⟨7, 3964, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3965 : List PatternKey := [⟨7, 3965, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3965, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3965_valid : ∀ k ∈ group7_3965, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3965 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3965 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 184 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17553 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3965 group7_3965_valid 0 ⟨7, 3965, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17554 : VerifiedReplayKey :=
@@ -593,7 +593,7 @@ noncomputable def v17567 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3965 group7_3965_valid 14 ⟨7, 3965, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3966 : List PatternKey := [⟨7, 3966, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3966, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3966_valid : ∀ k ∈ group7_3966, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3966 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3966 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 185 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17568 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3966 group7_3966_valid 0 ⟨7, 3966, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17569 : VerifiedReplayKey :=
@@ -644,7 +644,7 @@ noncomputable def v17591 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3966 group7_3966_valid 23 ⟨7, 3966, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_3967 : List PatternKey := [⟨7, 3967, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 3, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 8, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 3967, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_3967_valid : ∀ k ∈ group7_3967, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (3967 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (3967 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 186 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17592 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3967 group7_3967_valid 0 ⟨7, 3967, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17593 : VerifiedReplayKey :=
@@ -709,7 +709,7 @@ noncomputable def v17622 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_3967 group7_3967_valid 30 ⟨7, 3967, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_4094 : List PatternKey := [⟨7, 4094, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4094, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_4094_valid : ∀ k ∈ group7_4094, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (4094 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (4094 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 187 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17623 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_4094 group7_4094_valid 0 ⟨7, 4094, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17624 : VerifiedReplayKey :=
@@ -738,7 +738,7 @@ noncomputable def v17635 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_4094 group7_4094_valid 12 ⟨7, 4094, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_4095 : List PatternKey := [⟨7, 4095, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 0, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 1, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 3, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 3, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 4095, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_4095_valid : ∀ k ∈ group7_4095, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (4095 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (4095 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 188 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17636 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_4095 group7_4095_valid 0 ⟨7, 4095, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17637 : VerifiedReplayKey :=
@@ -775,7 +775,7 @@ noncomputable def v17652 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_4095 group7_4095_valid 16 ⟨7, 4095, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6577 : List PatternKey := [⟨7, 6577, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6577, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6577_valid : ∀ k ∈ group7_6577, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6577 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6577 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 194 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17653 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6577 group7_6577_valid 0 ⟨7, 6577, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17654 : VerifiedReplayKey :=
@@ -806,7 +806,7 @@ noncomputable def v17666 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6577 group7_6577_valid 13 ⟨7, 6577, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6579 : List PatternKey := [⟨7, 6579, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6579, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6579_valid : ∀ k ∈ group7_6579, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6579 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6579 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 195 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17667 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6579 group7_6579_valid 0 ⟨7, 6579, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17668 : VerifiedReplayKey :=
@@ -833,7 +833,7 @@ noncomputable def v17678 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6579 group7_6579_valid 11 ⟨7, 6579, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6581 : List PatternKey := [⟨7, 6581, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6581, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6581_valid : ∀ k ∈ group7_6581, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6581 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6581 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 196 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17679 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6581 group7_6581_valid 0 ⟨7, 6581, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17680 : VerifiedReplayKey :=
@@ -874,7 +874,7 @@ noncomputable def v17697 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6581 group7_6581_valid 18 ⟨7, 6581, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6583 : List PatternKey := [⟨7, 6583, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6583, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6583_valid : ∀ k ∈ group7_6583, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6583 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6583 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 197 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17698 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6583 group7_6583_valid 0 ⟨7, 6583, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17699 : VerifiedReplayKey :=
@@ -921,7 +921,7 @@ noncomputable def v17719 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6583 group7_6583_valid 21 ⟨7, 6583, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6591 : List PatternKey := [⟨7, 6591, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6591, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6591_valid : ∀ k ∈ group7_6591, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6591 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6591 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 198 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17720 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6591 group7_6591_valid 0 ⟨7, 6591, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17721 : VerifiedReplayKey :=
@@ -948,7 +948,7 @@ noncomputable def v17731 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6591 group7_6591_valid 11 ⟨7, 6591, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6641 : List PatternKey := [⟨7, 6641, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6641, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6641_valid : ∀ k ∈ group7_6641, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6641 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6641 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 207 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17732 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6641 group7_6641_valid 0 ⟨7, 6641, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17733 : VerifiedReplayKey :=
@@ -989,7 +989,7 @@ noncomputable def v17750 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6641 group7_6641_valid 18 ⟨7, 6641, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6643 : List PatternKey := [⟨7, 6643, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6643, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6643_valid : ∀ k ∈ group7_6643, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6643 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6643 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 208 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17751 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6643 group7_6643_valid 0 ⟨7, 6643, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17752 : VerifiedReplayKey :=
@@ -1024,7 +1024,7 @@ noncomputable def v17766 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6643 group7_6643_valid 15 ⟨7, 6643, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6644 : List PatternKey := [⟨7, 6644, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6644, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6644_valid : ∀ k ∈ group7_6644, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6644 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6644 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 209 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17767 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6644 group7_6644_valid 0 ⟨7, 6644, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17768 : VerifiedReplayKey :=
@@ -1065,7 +1065,7 @@ noncomputable def v17785 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6644 group7_6644_valid 18 ⟨7, 6644, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6645 : List PatternKey := [⟨7, 6645, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 4, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 6, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 8, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6645, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6645_valid : ∀ k ∈ group7_6645, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6645 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6645 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 210 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17786 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6645 group7_6645_valid 0 ⟨7, 6645, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17787 : VerifiedReplayKey :=
@@ -1142,7 +1142,7 @@ noncomputable def v17822 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6645 group7_6645_valid 36 ⟨7, 6645, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6647 : List PatternKey := [⟨7, 6647, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 4, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 6, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 8, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6647, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6647_valid : ∀ k ∈ group7_6647, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6647 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6647 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 211 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17823 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6647 group7_6647_valid 0 ⟨7, 6647, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17824 : VerifiedReplayKey :=
@@ -1201,7 +1201,7 @@ noncomputable def v17850 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6647 group7_6647_valid 27 ⟨7, 6647, 8, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6652 : List PatternKey := [⟨7, 6652, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6652, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6652_valid : ∀ k ∈ group7_6652, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6652 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6652 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 212 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17851 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6652 group7_6652_valid 0 ⟨7, 6652, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17852 : VerifiedReplayKey :=
@@ -1236,7 +1236,7 @@ noncomputable def v17866 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6652 group7_6652_valid 15 ⟨7, 6652, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6653 : List PatternKey := [⟨7, 6653, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 4, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 6, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6653, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6653_valid : ∀ k ∈ group7_6653, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6653 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6653 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 213 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17867 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6653 group7_6653_valid 0 ⟨7, 6653, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17868 : VerifiedReplayKey :=
@@ -1295,7 +1295,7 @@ noncomputable def v17894 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6653 group7_6653_valid 27 ⟨7, 6653, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6655 : List PatternKey := [⟨7, 6655, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 0, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 0, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 2, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 2, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 2, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 2, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 4, 4, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 4, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 4, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 4, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 6, 6, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 6, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 7, 8, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6655, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6655_valid : ∀ k ∈ group7_6655, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6655 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6655 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 214 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17895 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6655 group7_6655_valid 0 ⟨7, 6655, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17896 : VerifiedReplayKey :=
@@ -1344,7 +1344,7 @@ noncomputable def v17917 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6655 group7_6655_valid 22 ⟨7, 6655, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6820 : List PatternKey := [⟨7, 6820, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6820, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6820, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6820, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6820, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6820, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6820_valid : ∀ k ∈ group7_6820, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6820 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6820 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 221 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17918 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6820 group7_6820_valid 0 ⟨7, 6820, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17919 : VerifiedReplayKey :=
@@ -1359,7 +1359,7 @@ noncomputable def v17923 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6820 group7_6820_valid 5 ⟨7, 6820, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6821 : List PatternKey := [⟨7, 6821, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 0, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 2, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 2, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6821, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6821_valid : ∀ k ∈ group7_6821, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6821 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6821 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 222 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17924 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6821 group7_6821_valid 0 ⟨7, 6821, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17925 : VerifiedReplayKey :=
@@ -1398,7 +1398,7 @@ noncomputable def v17941 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6821 group7_6821_valid 17 ⟨7, 6821, 12, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6823 : List PatternKey := [⟨7, 6823, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 1, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 0, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 2, 2, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 2, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 2, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 2, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 5, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 7, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 7, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 7, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 7, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 9, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6823, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6823_valid : ∀ k ∈ group7_6823, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6823 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6823 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 223 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17942 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6823 group7_6823_valid 0 ⟨7, 6823, 0, 0, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17943 : VerifiedReplayKey :=
@@ -1443,7 +1443,7 @@ noncomputable def v17962 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6823 group7_6823_valid 20 ⟨7, 6823, 9, 12, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def group7_6824 : List PatternKey := [⟨7, 6824, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 3, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 3, 7, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 3, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 3, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 3, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 5, 5, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 5, 9, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 5, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 5, 12, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 11, 11, #[0, 0, 0, 0, 0, 0, 0]⟩, ⟨7, 6824, 11, 12, #[0, 0, 0, 0, 0, 0, 0]⟩]
 theorem group7_6824_valid : ∀ k ∈ group7_6824, ∃ K, serialize K = k :=
-  sharedTargetsOK_seven_sound (6824 : ActiveMask 5) (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ (by decide +kernel)
+  sharedTargetsOK_seven_sound (6824 : ActiveMask 5) (ReplayMin.Minimum7.minimumAt _ 224 (by decide +kernel)) _ (by decide +kernel)
 noncomputable def v17963 : VerifiedReplayKey :=
   VerifiedReplayKey.entry group7_6824 group7_6824_valid 0 ⟨7, 6824, 3, 3, #[0, 0, 0, 0, 0, 0, 0]⟩ rfl
 noncomputable def v17964 : VerifiedReplayKey :=

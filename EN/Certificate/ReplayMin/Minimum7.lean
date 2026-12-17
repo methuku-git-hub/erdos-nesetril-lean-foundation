@@ -239,4 +239,15 @@ theorem minimum : ∀ m ∈ ReplayGraph.Masks7.masks.toList, ∀ p, m ≤ permut
     (fingerprintDistinct_sound _ _ catalogueFingerprint allDistinct) ReplayGraph.Masks7.checks allHeadBounds
   rw [← extensionMasks_flatten, ReplayGraph.Masks7.oldParts_eq]
 
+
+/-- A catalogue position gives a constant-time membership check against the
+packed mask table. The relation with the original list is proved in Masks7. -/
+theorem minimumAt (m : ActiveMask 5) (i : ℕ)
+    (h : ReplayGraph.Masks7.lookupMask i = some m) :
+    ∀ p, m ≤ permuteMask m p := by
+  apply minimum
+  apply List.mem_of_getElem? (i := i)
+  rw [Array.getElem?_toList, ← ReplayGraph.Masks7.lookupMask_eq]
+  exact h
+
 end EN.Certificate.ReplayMin.Minimum7

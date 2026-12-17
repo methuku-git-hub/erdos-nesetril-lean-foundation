@@ -99,6 +99,6 @@ theorem check : sevenTargetsWithFastImagesOK (120570 : ActiveMask 5) EN.Certific
 
 theorem keys120570_valid (key : PatternKey) (h : key ∈ keys120570) : ∃ K, serialize K = key :=
   sevenTargetsWithFastImagesOK_sound (120570 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120570.images EN.Certificate.ReplayFastImages.Mask0120570.images_eq keys120570 check key h
+    (ReplayMin.Minimum7.minimumAt _ 885 (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0120570.images EN.Certificate.ReplayFastImages.Mask0120570.images_eq keys120570 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0120570

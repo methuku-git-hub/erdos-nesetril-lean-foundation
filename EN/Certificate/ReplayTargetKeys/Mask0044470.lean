@@ -77,7 +77,7 @@ theorem check : sharedTargetsWithActionsOK (44470 : ActiveMask 5) ReplayCompact.
 
 theorem keys44470_valid (key : PatternKey) (h : key ∈ keys44470) : ∃ K, serialize K = key :=
   sharedTargetsWithActionsOK_sound (44470 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) ReplayCompact.Counts7.actions601 ReplayCompact.Counts7.actionsOK601 keys44470 check key h
+    (ReplayMin.Minimum7.minimumAt _ 601 (by decide +kernel)) ReplayCompact.Counts7.actions601 ReplayCompact.Counts7.actionsOK601 keys44470 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0044470
 end
@@ -164,7 +164,7 @@ theorem check : sharedTargetsWithActionsOK (44471 : ActiveMask 5) ReplayCompact.
 
 theorem keys44471_valid (key : PatternKey) (h : key ∈ keys44471) : ∃ K, serialize K = key :=
   sharedTargetsWithActionsOK_sound (44471 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) ReplayCompact.Counts7.actions602 ReplayCompact.Counts7.actionsOK602 keys44471 check key h
+    (ReplayMin.Minimum7.minimumAt _ 602 (by decide +kernel)) ReplayCompact.Counts7.actions602 ReplayCompact.Counts7.actionsOK602 keys44471 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0044471
 end
@@ -240,7 +240,7 @@ theorem check : sharedTargetsWithActionsOK (44474 : ActiveMask 5) ReplayCompact.
 
 theorem keys44474_valid (key : PatternKey) (h : key ∈ keys44474) : ∃ K, serialize K = key :=
   sharedTargetsWithActionsOK_sound (44474 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) ReplayCompact.Counts7.actions605 ReplayCompact.Counts7.actionsOK605 keys44474 check key h
+    (ReplayMin.Minimum7.minimumAt _ 605 (by decide +kernel)) ReplayCompact.Counts7.actions605 ReplayCompact.Counts7.actionsOK605 keys44474 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0044474
 end

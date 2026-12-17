@@ -77,7 +77,7 @@ theorem check : sevenTargetsWithFastImagesOK (44536 : ActiveMask 5) EN.Certifica
 
 theorem keys44536_valid (key : PatternKey) (h : key ∈ keys44536) : ∃ K, serialize K = key :=
   sevenTargetsWithFastImagesOK_sound (44536 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0044536.images EN.Certificate.ReplayFastImages.Mask0044536.images_eq keys44536 check key h
+    (ReplayMin.Minimum7.minimumAt _ 615 (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0044536.images EN.Certificate.ReplayFastImages.Mask0044536.images_eq keys44536 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0044536
 end
@@ -164,7 +164,7 @@ theorem check : sevenTargetsWithFastImagesOK (44537 : ActiveMask 5) EN.Certifica
 
 theorem keys44537_valid (key : PatternKey) (h : key ∈ keys44537) : ∃ K, serialize K = key :=
   sevenTargetsWithFastImagesOK_sound (44537 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0044537.images EN.Certificate.ReplayFastImages.Mask0044537.images_eq keys44537 check key h
+    (ReplayMin.Minimum7.minimumAt _ 616 (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0044537.images EN.Certificate.ReplayFastImages.Mask0044537.images_eq keys44537 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0044537
 end
@@ -251,7 +251,7 @@ theorem check : sevenTargetsWithFastImagesOK (44538 : ActiveMask 5) EN.Certifica
 
 theorem keys44538_valid (key : PatternKey) (h : key ∈ keys44538) : ∃ K, serialize K = key :=
   sevenTargetsWithFastImagesOK_sound (44538 : ActiveMask 5)
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0044538.images EN.Certificate.ReplayFastImages.Mask0044538.images_eq keys44538 check key h
+    (ReplayMin.Minimum7.minimumAt _ 617 (by decide +kernel)) EN.Certificate.ReplayFastImages.Mask0044538.images EN.Certificate.ReplayFastImages.Mask0044538.images_eq keys44538 check key h
 
 end EN.Certificate.ReplayTargetKeys.Mask0044538
 end

@@ -20,7 +20,7 @@ theorem keys0_eq : compactKeysOfMask (0 : ActiveMask 5)
 
 theorem keys0_valid (k : PatternKey) (hk : k ∈ keys0) : ∃ K, serialize K = k := by
   rw [← keys0_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 0 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -33,7 +33,7 @@ theorem keys1_eq : compactKeysOfMask (1 : ActiveMask 5)
 
 theorem keys1_valid (k : PatternKey) (hk : k ∈ keys1) : ∃ K, serialize K = k := by
   rw [← keys1_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 1 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -46,7 +46,7 @@ theorem keys3_eq : compactKeysOfMask (3 : ActiveMask 5)
 
 theorem keys3_valid (k : PatternKey) (hk : k ∈ keys3) : ∃ K, serialize K = k := by
   rw [← keys3_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 2 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -59,7 +59,7 @@ theorem keys7_eq : compactKeysOfMask (7 : ActiveMask 5)
 
 theorem keys7_valid (k : PatternKey) (hk : k ∈ keys7) : ∃ K, serialize K = k := by
   rw [← keys7_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 3 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -72,7 +72,7 @@ theorem keys15_eq : compactKeysOfMask (15 : ActiveMask 5)
 
 theorem keys15_valid (k : PatternKey) (hk : k ∈ keys15) : ∃ K, serialize K = k := by
   rw [← keys15_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 4 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -85,7 +85,7 @@ theorem keys31_eq : compactKeysOfMask (31 : ActiveMask 5)
 
 theorem keys31_valid (k : PatternKey) (hk : k ∈ keys31) : ∃ K, serialize K = k := by
   rw [← keys31_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 5 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -101,7 +101,7 @@ theorem keys63_eq : compactKeysOfMask (63 : ActiveMask 5)
 
 theorem keys63_valid (k : PatternKey) (hk : k ∈ keys63) : ∃ K, serialize K = k := by
   rw [← keys63_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 6 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 
@@ -114,7 +114,7 @@ theorem keys67_eq : compactKeysOfMask (67 : ActiveMask 5)
 
 theorem keys67_valid (k : PatternKey) (hk : k ∈ keys67) : ∃ K, serialize K = k := by
   rw [← keys67_eq, compactKeysOfMask_eq _
-    (ReplayMin.Minimum7.minimum _ (by decide +kernel)) _ rfl] at hk
+    (ReplayMin.Minimum7.minimumAt _ 7 (by decide +kernel)) _ rfl] at hk
   obtain ⟨K, _, he⟩ := List.mem_map.mp hk
   exact ⟨K, he⟩
 

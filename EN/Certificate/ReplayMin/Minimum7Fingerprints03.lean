@@ -1,5 +1,6 @@
 module
 public import EN.Certificate.ReplayHeadExtension
+public import EN.Certificate.ReplayMin.Minimum7Fingerprints00
 
 @[expose] public section
 
@@ -13,6 +14,7 @@ def fingerprintPiece12 : List Nat := [49315877689849808462, 61249787621198007757
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches12 : maskPiece12.map maskFingerprint = fingerprintPiece12 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece13 : List (ActiveMask 5) := [2927, 2936, 2937, 2938, 2939, 2940, 2941, 2942, 2943, 3038, 3039, 3054]
@@ -21,6 +23,7 @@ def fingerprintPiece13 : List Nat := [52103423408108814372, 52879814827327389081
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches13 : maskPiece13.map maskFingerprint = fingerprintPiece13 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece14 : List (ActiveMask 5) := [3055, 3064, 3065, 3066, 3067, 3070, 3071, 3896, 3897, 3898, 3899, 3902]
@@ -29,6 +32,7 @@ def fingerprintPiece14 : List Nat := [50132979387163444607, 52401945103861125983
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches14 : maskPiece14.map maskFingerprint = fingerprintPiece14 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece15 : List (ActiveMask 5) := [3903, 3962, 3963, 3964, 3965, 3966, 3967, 4094, 4095, 6543, 6549, 6551]
@@ -37,6 +41,7 @@ def fingerprintPiece15 : List Nat := [50539146831701560712, 52252465733756246785
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches15 : maskPiece15.map maskFingerprint = fingerprintPiece15 := by
+  rw [← signature7_eq]
   decide +kernel
 
 end EN.Certificate.ReplayMin.Minimum7
@@ -52,6 +57,7 @@ def fingerprintPiece16 : List Nat := [48807574320991594054, 68672981808390371453
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches16 : maskPiece16.map maskFingerprint = fingerprintPiece16 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece17 : List (ActiveMask 5) := [6621, 6623, 6640, 6641, 6643, 6644, 6645, 6647, 6652, 6653, 6655, 6808]
@@ -60,6 +66,7 @@ def fingerprintPiece17 : List Nat := [58220702306914291239, 49897009681312548090
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches17 : maskPiece17.map maskFingerprint = fingerprintPiece17 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece18 : List (ActiveMask 5) := [6809, 6811, 6812, 6813, 6815, 6820, 6821, 6823, 6824, 6825, 6826, 6827]
@@ -68,6 +75,7 @@ def fingerprintPiece18 : List Nat := [57700777594398312785, 53177585390318942111
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches18 : maskPiece18.map maskFingerprint = fingerprintPiece18 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece19 : List (ActiveMask 5) := [6828, 6829, 6830, 6831, 6840, 6841, 6843, 6844, 6845, 6847, 6875, 6876]
@@ -76,6 +84,7 @@ def fingerprintPiece19 : List Nat := [61060275669396905413, 59235828987873314688
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches19 : maskPiece19.map maskFingerprint = fingerprintPiece19 := by
+  rw [← signature7_eq]
   decide +kernel
 
 end EN.Certificate.ReplayMin.Minimum7
@@ -91,6 +100,7 @@ def fingerprintPiece20 : List Nat := [57228952160161876918, 53996443644748417335
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches20 : maskPiece20.map maskFingerprint = fingerprintPiece20 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece21 : List (ActiveMask 5) := [6908, 6909, 6911, 7068, 7069, 7070, 7071, 7084, 7085, 7086, 7087, 7088]
@@ -99,6 +109,7 @@ def fingerprintPiece21 : List Nat := [49928686855572384969, 52678070832093807495
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches21 : maskPiece21.map maskFingerprint = fingerprintPiece21 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece22 : List (ActiveMask 5) := [7089, 7090, 7091, 7092, 7093, 7094, 7095, 7100, 7101, 7102, 7103, 7134]
@@ -107,6 +118,7 @@ def fingerprintPiece22 : List Nat := [56661023607189683131, 50544847489891965113
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches22 : maskPiece22.map maskFingerprint = fingerprintPiece22 := by
+  rw [← signature7_eq]
   decide +kernel
 
 def maskPiece23 : List (ActiveMask 5) := [7135, 7150, 7151, 7152, 7153, 7154, 7155, 7156, 7157, 7158, 7159, 7164]
@@ -115,6 +127,7 @@ def fingerprintPiece23 : List Nat := [52850058803769040727, 65590392863476397181
 set_option maxRecDepth 15000 in
 set_option maxHeartbeats 8000000 in
 theorem fpMatches23 : maskPiece23.map maskFingerprint = fingerprintPiece23 := by
+  rw [← signature7_eq]
   decide +kernel
 
 end EN.Certificate.ReplayMin.Minimum7
