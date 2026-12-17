@@ -65,13 +65,127 @@ theorem replayTakeRuns_perm {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : 
       rw [List.append_assoc]
       exact ((ih l.2).append_left l.1).trans (ih (a :: t))
 
+/-- After selecting the right head we already know the left list
+    is nonempty. Structural recursion on the two lists lets us share
+    this information and dispenses with a separate fuel counter. -/
+noncomputable def mergeLists {A : Type*} (le : A → A → Bool) : List A → List A → List A :=
+  List.rec (motive := fun _ => List A → List A)
+    (fun v => v)
+    (fun a xs more => List.rec (motive := fun _ => List A)
+      (a :: xs) (fun b ys next =>
+        Bool.rec (motive := fun _ => List A)
+          (b :: next) (a :: more (b :: ys)) (le a b)))
+
+private theorem mergeLists_cons {A : Type*} (le : A → A → Bool) (a b : A) (u v : List A) :
+    mergeLists le (a :: u) (b :: v) =
+      if le a b then a :: mergeLists le u (b :: v) else b :: mergeLists le (a :: u) v := by
+  cases h : le a b <;> simp [mergeLists, h]
+
+/-- With enough steps, the two-list recursion makes exactly the same
+    choices as the bounded merge, including when the comparison ties. -/
+theorem merge_eq_mergeLists {A : Type*} (le : A → A → Bool) (n : ℕ) (u v : List A)
+    (h : u.length + v.length ≤ n) : merge le n u v = mergeLists le u v := by
+  induction n generalizing u v with
+  | zero =>
+    have hu : u = [] := List.length_eq_zero_iff.mp (by omega)
+    subst u
+    rfl
+  | succ n ih =>
+    cases u with
+    | nil => rfl
+    | cons a u =>
+      cases v with
+      | nil => rfl
+      | cons b v =>
+        rw [mergeLists_cons]
+        change (if le a b then a :: merge le n u (b :: v) else b :: merge le n (a :: u) v) = _
+        simp only [List.length_cons] at h
+        rw [ih u (b :: v) (by simp only [List.length_cons]; omega),
+            ih (a :: u) v (by simp only [List.length_cons]; omega)]
+
+private theorem run_length {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) :
+    (replayTakeRuns le n xs).1.length ≤ 2 ^ n := by
+  induction n generalizing xs with
+  | zero => cases xs <;> simp [replayTakeRuns]
+  | succ n ih =>
+    cases xs with
+    | nil => exact Nat.zero_le _
+    | cons a t =>
+      let l := replayTakeRuns le n (a :: t)
+      let r := replayTakeRuns le n l.2
+      change (merge le (2 ^ (n+1)) l.1 r.1).length ≤ _
+      rw [(replayMerge_perm ..).length_eq, List.length_append, pow_succ]
+      have hu : l.1.length ≤ 2 ^ n := ih _
+      have hv : r.1.length ≤ 2 ^ n := ih _
+      omega
+
+/-- The first level consumes at most two entries without another merge. -/
+noncomputable def pairs {A : Type*} (le : A → A → Bool) :
+    ℕ → List A → List A × List A :=
+  Nat.rec (motive := fun _ => List A → List A × List A)
+    (fun xs => List.casesOn (motive := fun _ => List A × List A) xs ([], []) fun a t =>
+      List.casesOn (motive := fun _ => List A × List A) t (xs, []) fun b r =>
+        (Bool.rec (motive := fun _ => List A) [b,a] [a,b] (le a b), r))
+    (fun _ next xs =>
+      List.casesOn (motive := fun _ => List A × List A) xs ([], []) fun _ _ =>
+        let l := next xs
+        let r := next l.2
+        (mergeLists le l.1 r.1, r.2))
+
+/-- This is an equality of the complete ordered list and the untouched
+    tail. It requires no assumptions about the comparison or the keys. -/
+theorem pairs_eq {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) :
+    pairs le n xs = replayTakeRuns le (n + 1) xs := by
+  induction n generalizing xs with
+  | zero =>
+    cases xs with
+    | nil => rfl
+    | cons a xs =>
+      cases xs with
+      | nil => rfl
+      | cons b xs =>
+        change (Bool.rec (motive := fun _ => List A) [b,a] [a,b] (le a b), xs) =
+          (merge le 2 [a] [b], xs)
+        rw [merge_eq_mergeLists le 2 [a] [b] (by simp), mergeLists_cons]
+        cases le a b <;> rfl
+  | succ n ih =>
+    cases xs with
+    | nil => rfl
+    | cons a t =>
+      let l := replayTakeRuns le (n+1) (a :: t)
+      let r := replayTakeRuns le (n+1) l.2
+      change (mergeLists le (pairs le n (a :: t)).1 (pairs le n (pairs le n (a :: t)).2).1,
+          (pairs le n (pairs le n (a :: t)).2).2) =
+        (merge le (2 ^ (n+1+1)) l.1 r.1, r.2)
+      have h : l.1.length + r.1.length ≤ 2 ^ (n+1+1) := by
+        have hu : l.1.length ≤ 2 ^ (n+1) := run_length le _ _
+        have hv : r.1.length ≤ 2 ^ (n+1) := run_length le _ _
+        rw [pow_succ]
+        omega
+      rw [merge_eq_mergeLists _ _ _ _ h, ih (a :: t), ih]
+
+/-- Depth zero still consumes one element. All higher levels start
+    with adjacent pairs and use the structurally recursive merge. -/
+noncomputable def orderedRuns {A : Type*} (le : A → A → Bool) : ℕ → List A → List A × List A :=
+  Nat.rec (motive := fun _ => List A → List A × List A)
+    (replayTakeRuns le 0) (fun n _ => pairs le n)
+
+theorem orderedRuns_eq {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) :
+    orderedRuns le n xs = replayTakeRuns le n xs := by
+  cases n with
+  | zero => rfl
+  | succ n => exact pairs_eq le n xs
+
 /-- Keep any unused tail, even for insufficient depth. -/
 noncomputable def replayRunSort {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) : List A :=
-  let runs := replayTakeRuns le n xs
+  let runs := orderedRuns le n xs
   runs.1 ++ runs.2
 
 theorem replayRunSort_perm {A : Type*} (le : A → A → Bool) (n : ℕ) (xs : List A) :
-    (replayRunSort le n xs).Perm xs := replayTakeRuns_perm le n xs
+    (replayRunSort le n xs).Perm xs := by
+  unfold replayRunSort
+  rw [orderedRuns_eq]
+  exact replayTakeRuns_perm le n xs
 
 section
 variable {K R : Type*} [DecidableEq K] [AddCommMonoid R]
