@@ -384,6 +384,7 @@ ENReplay.Keys.P077Part4
 ENReplay.Keys.P077Part5
 ENReplay.MatrixLiteral
 ENReplay.PackedOrbits
+ENReplay.Points
 ENReplay.Program
 ENReplay.ProgramCodes
 ENReplay.ProgramHint
