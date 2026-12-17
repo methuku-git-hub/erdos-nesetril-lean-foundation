@@ -1,4 +1,6 @@
 module
+meta import ENReplay.KernelRfl
+public import ENReplay.EdgeImages
 public import EN.Certificate.ReplayDegreeMasks
 
 @[expose] public section
@@ -9,1253 +11,317 @@ namespace EN.Certificate.ReplayDegreeMaskMoves.Rows13248
 
 set_option maxRecDepth 30000
 
-def maskMove0 : CheckedMaskMove where
-  level := 4
-  source := 2014
-  destination := 2014
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove1 : CheckedMaskMove where
-  level := 5
-  source := 8094
-  destination := 7164
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove2 : CheckedMaskMove where
-  level := 5
-  source := 8126
-  destination := 8126
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove3 : CheckedMaskMove where
-  level := 5
-  source := 24478
-  destination := 15868
-  witness := ⟨#[2, 0, 1, 3, 4, 5, 6], #[1, 2, 0, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove4 : CheckedMaskMove where
-  level := 5
-  source := 24510
-  destination := 16318
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove5 : CheckedMaskMove where
-  level := 5
-  source := 139166
-  destination := 44538
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove6 : CheckedMaskMove where
-  level := 5
-  source := 139198
-  destination := 44926
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove7 : CheckedMaskMove where
-  level := 5
-  source := 155550
-  destination := 48892
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove8 : CheckedMaskMove where
-  level := 5
-  source := 155582
-  destination := 49086
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove9 : CheckedMaskMove where
-  level := 5
-  source := 532382
-  destination := 44538
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove10 : CheckedMaskMove where
-  level := 5
-  source := 532414
-  destination := 44926
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove11 : CheckedMaskMove where
-  level := 5
-  source := 548766
-  destination := 48892
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove12 : CheckedMaskMove where
-  level := 5
-  source := 548798
-  destination := 49086
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove13 : CheckedMaskMove where
-  level := 5
-  source := 663454
-  destination := 112118
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove14 : CheckedMaskMove where
-  level := 5
-  source := 663486
-  destination := 112126
-  witness := ⟨#[0, 1, 5, 2, 3, 6, 4], #[0, 1, 3, 4, 6, 2, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove15 : CheckedMaskMove where
-  level := 5
-  source := 679838
-  destination := 114556
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove16 : CheckedMaskMove where
-  level := 5
-  source := 679870
-  destination := 114558
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove17 : CheckedMaskMove where
-  level := 5
-  source := 1056670
-  destination := 59132
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove18 : CheckedMaskMove where
-  level := 5
-  source := 1056702
-  destination := 59326
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove19 : CheckedMaskMove where
-  level := 5
-  source := 1073054
-  destination := 61308
-  witness := ⟨#[2, 0, 1, 5, 6, 3, 4], #[1, 2, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove20 : CheckedMaskMove where
-  level := 5
-  source := 1073086
-  destination := 61374
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove21 : CheckedMaskMove where
-  level := 5
-  source := 1187742
-  destination := 120700
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove22 : CheckedMaskMove where
-  level := 5
-  source := 1187774
-  destination := 120702
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove23 : CheckedMaskMove where
-  level := 5
-  source := 1204126
-  destination := 122748
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove24 : CheckedMaskMove where
-  level := 5
-  source := 1204158
-  destination := 122750
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove25 : CheckedMaskMove where
-  level := 5
-  source := 1580958
-  destination := 120700
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove26 : CheckedMaskMove where
-  level := 5
-  source := 1580990
-  destination := 120702
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove27 : CheckedMaskMove where
-  level := 5
-  source := 1597342
-  destination := 122748
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove28 : CheckedMaskMove where
-  level := 5
-  source := 1597374
-  destination := 122750
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove29 : CheckedMaskMove where
-  level := 5
-  source := 1712030
-  destination := 128892
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove30 : CheckedMaskMove where
-  level := 5
-  source := 1712062
-  destination := 128893
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove31 : CheckedMaskMove where
-  level := 5
-  source := 1728414
-  destination := 128958
-  witness := ⟨#[1, 2, 3, 4, 5, 6, 0], #[6, 0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove32 : CheckedMaskMove where
-  level := 5
-  source := 1728446
-  destination := 128959
-  witness := ⟨#[1, 2, 3, 4, 5, 6, 0], #[6, 0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove33 : CheckedMaskMove where
-  level := 5
-  source := 23454
-  destination := 15277
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove34 : CheckedMaskMove where
-  level := 5
-  source := 23486
-  destination := 15805
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove35 : CheckedMaskMove where
-  level := 5
-  source := 154526
-  destination := 48822
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove36 : CheckedMaskMove where
-  level := 5
-  source := 154558
-  destination := 48830
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove37 : CheckedMaskMove where
-  level := 5
-  source := 547742
-  destination := 48822
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove38 : CheckedMaskMove where
-  level := 5
-  source := 547774
-  destination := 48830
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove39 : CheckedMaskMove where
-  level := 5
-  source := 678814
-  destination := 114490
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove40 : CheckedMaskMove where
-  level := 5
-  source := 678846
-  destination := 114494
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove41 : CheckedMaskMove where
-  level := 5
-  source := 1072030
-  destination := 61113
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove42 : CheckedMaskMove where
-  level := 5
-  source := 1072062
-  destination := 61245
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove43 : CheckedMaskMove where
-  level := 5
-  source := 1203102
-  destination := 122682
-  witness := ⟨#[4, 5, 2, 0, 3, 1, 6], #[3, 5, 2, 4, 0, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove44 : CheckedMaskMove where
-  level := 5
-  source := 1203134
-  destination := 122686
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove45 : CheckedMaskMove where
-  level := 5
-  source := 1596318
-  destination := 122682
-  witness := ⟨#[4, 5, 2, 3, 0, 1, 6], #[4, 5, 2, 3, 0, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove46 : CheckedMaskMove where
-  level := 5
-  source := 1596350
-  destination := 122686
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove47 : CheckedMaskMove where
-  level := 5
-  source := 1727390
-  destination := 128956
-  witness := ⟨#[4, 6, 3, 0, 1, 2, 5], #[3, 4, 5, 2, 0, 6, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove48 : CheckedMaskMove where
-  level := 5
-  source := 1727422
-  destination := 128957
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove49 : CheckedMaskMove where
-  level := 5
-  source := 138142
-  destination := 43893
-  witness := ⟨#[1, 3, 5, 0, 2, 4, 6], #[3, 0, 4, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove50 : CheckedMaskMove where
-  level := 5
-  source := 138174
-  destination := 44413
-  witness := ⟨#[0, 2, 4, 1, 3, 5, 6], #[0, 3, 1, 4, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove51 : CheckedMaskMove where
-  level := 5
-  source := 662430
-  destination := 44922
-  witness := ⟨#[2, 4, 5, 0, 1, 3, 6], #[3, 4, 0, 5, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove52 : CheckedMaskMove where
-  level := 5
-  source := 662462
-  destination := 61115
-  witness := ⟨#[0, 3, 5, 1, 2, 4, 6], #[0, 3, 4, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove53 : CheckedMaskMove where
-  level := 5
-  source := 1186718
-  destination := 48828
-  witness := ⟨#[3, 5, 4, 0, 2, 1, 6], #[3, 5, 4, 0, 2, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove54 : CheckedMaskMove where
-  level := 5
-  source := 1186750
-  destination := 120569
-  witness := ⟨#[1, 4, 5, 0, 3, 2, 6], #[3, 0, 5, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove55 : CheckedMaskMove where
-  level := 5
-  source := 1711006
-  destination := 61372
-  witness := ⟨#[3, 5, 4, 0, 1, 2, 6], #[3, 4, 5, 0, 2, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove56 : CheckedMaskMove where
-  level := 5
-  source := 1711038
-  destination := 122746
-  witness := ⟨#[2, 5, 6, 0, 1, 3, 4], #[3, 4, 0, 5, 6, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove57 : CheckedMaskMove where
-  level := 5
-  source := 531358
-  destination := 43893
-  witness := ⟨#[1, 3, 5, 2, 0, 4, 6], #[4, 0, 3, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove58 : CheckedMaskMove where
-  level := 5
-  source := 531390
-  destination := 44413
-  witness := ⟨#[0, 2, 4, 3, 1, 5, 6], #[0, 4, 1, 3, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove59 : CheckedMaskMove where
-  level := 5
-  source := 1579934
-  destination := 48828
-  witness := ⟨#[3, 5, 4, 2, 0, 1, 6], #[4, 5, 3, 0, 2, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove60 : CheckedMaskMove where
-  level := 5
-  source := 1579966
-  destination := 120569
-  witness := ⟨#[1, 4, 6, 2, 0, 3, 5], #[4, 0, 3, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove61 : CheckedMaskMove where
-  level := 5
-  source := 1055646
-  destination := 48052
-  witness := ⟨#[3, 5, 4, 1, 2, 0, 6], #[5, 3, 4, 0, 2, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove62 : CheckedMaskMove where
-  level := 5
-  source := 1055678
-  destination := 59070
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove63 : CheckedMaskMove where
-  level := 5
-  source := 7102
-  destination := 7102
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove64 : CheckedMaskMove where
-  level := 5
-  source := 1579966
-  destination := 120569
-  witness := ⟨#[1, 4, 5, 3, 0, 2, 6], #[4, 0, 5, 3, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove65 : CheckedMaskMove where
-  level := 4
-  source := 2014
-  destination := 2014
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove66 : CheckedMaskMove where
-  level := 4
-  source := 2015
-  destination := 2015
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove67 : CheckedMaskMove where
-  level := 5
-  source := 7103
-  destination := 7103
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove68 : CheckedMaskMove where
-  level := 5
-  source := 8127
-  destination := 8127
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove69 : CheckedMaskMove where
-  level := 5
-  source := 23487
-  destination := 15807
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove70 : CheckedMaskMove where
-  level := 5
-  source := 24511
-  destination := 16319
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove71 : CheckedMaskMove where
-  level := 5
-  source := 138175
-  destination := 44415
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove72 : CheckedMaskMove where
-  level := 5
-  source := 139199
-  destination := 44927
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove73 : CheckedMaskMove where
-  level := 5
-  source := 154559
-  destination := 48831
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove74 : CheckedMaskMove where
-  level := 5
-  source := 155583
-  destination := 49087
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove75 : CheckedMaskMove where
-  level := 5
-  source := 531391
-  destination := 44415
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove76 : CheckedMaskMove where
-  level := 5
-  source := 532415
-  destination := 44927
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove77 : CheckedMaskMove where
-  level := 5
-  source := 547775
-  destination := 48831
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove78 : CheckedMaskMove where
-  level := 5
-  source := 548799
-  destination := 49087
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove79 : CheckedMaskMove where
-  level := 5
-  source := 662463
-  destination := 61119
-  witness := ⟨#[0, 3, 5, 1, 2, 4, 6], #[0, 3, 4, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove80 : CheckedMaskMove where
-  level := 5
-  source := 663487
-  destination := 112127
-  witness := ⟨#[0, 1, 5, 2, 3, 6, 4], #[0, 1, 3, 4, 6, 2, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove81 : CheckedMaskMove where
-  level := 5
-  source := 678847
-  destination := 114495
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove82 : CheckedMaskMove where
-  level := 5
-  source := 679871
-  destination := 114559
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove83 : CheckedMaskMove where
-  level := 5
-  source := 1055679
-  destination := 59071
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove84 : CheckedMaskMove where
-  level := 5
-  source := 1056703
-  destination := 59327
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove85 : CheckedMaskMove where
-  level := 5
-  source := 1072063
-  destination := 61247
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove86 : CheckedMaskMove where
-  level := 5
-  source := 1073087
-  destination := 61375
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove87 : CheckedMaskMove where
-  level := 5
-  source := 1186751
-  destination := 120639
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove88 : CheckedMaskMove where
-  level := 5
-  source := 1187775
-  destination := 120703
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove89 : CheckedMaskMove where
-  level := 5
-  source := 1203135
-  destination := 122687
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove90 : CheckedMaskMove where
-  level := 5
-  source := 1204159
-  destination := 122751
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove91 : CheckedMaskMove where
-  level := 5
-  source := 1579967
-  destination := 120639
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove92 : CheckedMaskMove where
-  level := 5
-  source := 1580991
-  destination := 120703
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove93 : CheckedMaskMove where
-  level := 5
-  source := 1596351
-  destination := 122687
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove94 : CheckedMaskMove where
-  level := 5
-  source := 1597375
-  destination := 122751
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove95 : CheckedMaskMove where
-  level := 5
-  source := 1711039
-  destination := 128831
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove96 : CheckedMaskMove where
-  level := 5
-  source := 1712063
-  destination := 128895
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove97 : CheckedMaskMove where
-  level := 5
-  source := 1727423
-  destination := 128959
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove98 : CheckedMaskMove where
-  level := 5
-  source := 1728447
-  destination := 129023
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove99 : CheckedMaskMove where
-  level := 5
-  source := 8095
-  destination := 7165
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove100 : CheckedMaskMove where
-  level := 5
-  source := 24479
-  destination := 15869
-  witness := ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove101 : CheckedMaskMove where
-  level := 5
-  source := 139167
-  destination := 44539
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove102 : CheckedMaskMove where
-  level := 5
-  source := 155551
-  destination := 48893
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove103 : CheckedMaskMove where
-  level := 5
-  source := 532383
-  destination := 44539
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove104 : CheckedMaskMove where
-  level := 5
-  source := 548767
-  destination := 48893
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove105 : CheckedMaskMove where
-  level := 5
-  source := 663455
-  destination := 112119
-  witness := ⟨#[0, 1, 5, 2, 3, 6, 4], #[0, 1, 3, 4, 6, 2, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove106 : CheckedMaskMove where
-  level := 5
-  source := 679839
-  destination := 114557
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove107 : CheckedMaskMove where
-  level := 5
-  source := 1056671
-  destination := 59133
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove108 : CheckedMaskMove where
-  level := 5
-  source := 1073055
-  destination := 61309
-  witness := ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove109 : CheckedMaskMove where
-  level := 5
-  source := 1187743
-  destination := 120701
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove110 : CheckedMaskMove where
-  level := 5
-  source := 1204127
-  destination := 122749
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove111 : CheckedMaskMove where
-  level := 5
-  source := 1580959
-  destination := 120701
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove112 : CheckedMaskMove where
-  level := 5
-  source := 1597343
-  destination := 122749
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove113 : CheckedMaskMove where
-  level := 5
-  source := 1712031
-  destination := 128893
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove114 : CheckedMaskMove where
-  level := 5
-  source := 1728415
-  destination := 129022
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove115 : CheckedMaskMove where
-  level := 5
-  source := 23455
-  destination := 15341
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove116 : CheckedMaskMove where
-  level := 5
-  source := 154527
-  destination := 48823
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove117 : CheckedMaskMove where
-  level := 5
-  source := 547743
-  destination := 48823
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove118 : CheckedMaskMove where
-  level := 5
-  source := 678815
-  destination := 114491
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove119 : CheckedMaskMove where
-  level := 5
-  source := 1072031
-  destination := 61177
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove120 : CheckedMaskMove where
-  level := 5
-  source := 1203103
-  destination := 122683
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove121 : CheckedMaskMove where
-  level := 5
-  source := 1596319
-  destination := 122683
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove122 : CheckedMaskMove where
-  level := 5
-  source := 1727391
-  destination := 128958
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove123 : CheckedMaskMove where
-  level := 4
-  source := 2015
-  destination := 2015
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove124 : CheckedMaskMove where
-  level := 5
-  source := 138143
-  destination := 44011
-  witness := ⟨#[1, 2, 4, 0, 3, 5, 6], #[3, 0, 1, 4, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove125 : CheckedMaskMove where
-  level := 5
-  source := 662431
-  destination := 48886
-  witness := ⟨#[2, 3, 5, 0, 1, 4, 6], #[3, 4, 0, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove126 : CheckedMaskMove where
-  level := 5
-  source := 1186719
-  destination := 114042
-  witness := ⟨#[2, 4, 5, 0, 3, 1, 6], #[3, 5, 0, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove127 : CheckedMaskMove where
-  level := 5
-  source := 1711007
-  destination := 122746
-  witness := ⟨#[2, 4, 6, 0, 1, 3, 5], #[3, 4, 0, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove128 : CheckedMaskMove where
-  level := 5
-  source := 1055647
-  destination := 59063
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove129 : CheckedMaskMove where
-  level := 5
-  source := 1579935
-  destination := 114042
-  witness := ⟨#[2, 4, 5, 3, 0, 1, 6], #[4, 5, 0, 3, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove130 : CheckedMaskMove where
-  level := 5
-  source := 1186751
-  destination := 120639
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove131 : CheckedMaskMove where
-  level := 5
-  source := 1579967
-  destination := 120639
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove132 : CheckedMaskMove where
-  level := 5
-  source := 1596351
-  destination := 122687
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove133 : CheckedMaskMove where
-  level := 5
-  source := 1711039
-  destination := 128831
-  witness := ⟨#[0, 4, 6, 1, 2, 3, 5], #[0, 3, 4, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove134 : CheckedMaskMove where
-  level := 5
-  source := 531359
-  destination := 44011
-  witness := ⟨#[1, 2, 4, 3, 0, 5, 6], #[4, 0, 1, 3, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove135 : CheckedMaskMove where
-  level := 5
-  source := 663455
-  destination := 112119
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove136 : CheckedMaskMove where
-  level := 5
-  source := 679839
-  destination := 114557
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove137 : CheckedMaskMove where
-  level := 5
-  source := 1187743
-  destination := 120701
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove138 : CheckedMaskMove where
-  level := 5
-  source := 1204127
-  destination := 122749
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove139 : CheckedMaskMove where
-  level := 5
-  source := 1580959
-  destination := 120701
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove140 : CheckedMaskMove where
-  level := 5
-  source := 1597343
-  destination := 122749
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove141 : CheckedMaskMove where
-  level := 5
-  source := 23487
-  destination := 15807
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove142 : CheckedMaskMove where
-  level := 5
-  source := 1072063
-  destination := 61247
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove143 : CheckedMaskMove where
-  level := 5
-  source := 138175
-  destination := 44415
-  witness := ⟨#[0, 2, 4, 1, 3, 5, 6], #[0, 3, 1, 4, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove144 : CheckedMaskMove where
-  level := 5
-  source := 1186751
-  destination := 120639
-  witness := ⟨#[0, 4, 5, 1, 3, 2, 6], #[0, 3, 5, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove145 : CheckedMaskMove where
-  level := 5
-  source := 531391
-  destination := 44415
-  witness := ⟨#[0, 2, 4, 3, 1, 5, 6], #[0, 4, 1, 3, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove146 : CheckedMaskMove where
-  level := 5
-  source := 1186751
-  destination := 120639
-  witness := ⟨#[0, 4, 6, 1, 2, 3, 5], #[0, 3, 4, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove147 : CheckedMaskMove where
-  level := 5
-  source := 1579967
-  destination := 120639
-  witness := ⟨#[0, 4, 6, 2, 1, 3, 5], #[0, 4, 3, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove148 : CheckedMaskMove where
-  level := 5
-  source := 1203135
-  destination := 122687
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove149 : CheckedMaskMove where
-  level := 5
-  source := 8095
-  destination := 7165
-  witness := ⟨#[1, 0, 2, 4, 3, 5, 6], #[1, 0, 2, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove150 : CheckedMaskMove where
-  level := 5
-  source := 24479
-  destination := 15869
-  witness := ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove151 : CheckedMaskMove where
-  level := 5
-  source := 1056671
-  destination := 59133
-  witness := ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove152 : CheckedMaskMove where
-  level := 5
-  source := 1073055
-  destination := 61309
-  witness := ⟨#[1, 0, 2, 6, 5, 4, 3], #[1, 0, 2, 6, 5, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove153 : CheckedMaskMove where
-  level := 5
-  source := 23455
-  destination := 15341
-  witness := ⟨#[1, 2, 0, 4, 3, 5, 6], #[2, 0, 1, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove154 : CheckedMaskMove where
-  level := 5
-  source := 1072031
-  destination := 61177
-  witness := ⟨#[1, 2, 0, 6, 5, 3, 4], #[2, 0, 1, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove155 : CheckedMaskMove where
-  level := 5
-  source := 1579967
-  destination := 120639
-  witness := ⟨#[0, 4, 5, 3, 1, 2, 6], #[0, 4, 5, 3, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
+def maskMove0 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 2014 2014 (by checked_rfl)
+
+def maskMove1 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 8094 7164 (by checked_rfl)
+
+def maskMove2 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 8126 8126 (by checked_rfl)
+
+def maskMove3 : CheckedMaskMove := EdgeTable.move EdgeTable.action534 24478 15868 (by checked_rfl)
+
+def maskMove4 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 24510 16318 (by checked_rfl)
+
+def maskMove5 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 139166 44538 (by checked_rfl)
+
+def maskMove6 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 139198 44926 (by checked_rfl)
+
+def maskMove7 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 155550 48892 (by checked_rfl)
+
+def maskMove8 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 155582 49086 (by checked_rfl)
+
+def maskMove9 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532382 44538 (by checked_rfl)
+
+def maskMove10 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 532414 44926 (by checked_rfl)
+
+def maskMove11 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548766 48892 (by checked_rfl)
+
+def maskMove12 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 548798 49086 (by checked_rfl)
+
+def maskMove13 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 663454 112118 (by checked_rfl)
+
+def maskMove14 : CheckedMaskMove := EdgeTable.move EdgeTable.action364 663486 112126 (by checked_rfl)
+
+def maskMove15 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 679838 114556 (by checked_rfl)
+
+def maskMove16 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 679870 114558 (by checked_rfl)
+
+def maskMove17 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056670 59132 (by checked_rfl)
+
+def maskMove18 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1056702 59326 (by checked_rfl)
+
+def maskMove19 : CheckedMaskMove := EdgeTable.move EdgeTable.action271 1073054 61308 (by checked_rfl)
+
+def maskMove20 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1073086 61374 (by checked_rfl)
+
+def maskMove21 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1187742 120700 (by checked_rfl)
+
+def maskMove22 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1187774 120702 (by checked_rfl)
+
+def maskMove23 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1204126 122748 (by checked_rfl)
+
+def maskMove24 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1204158 122750 (by checked_rfl)
+
+def maskMove25 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1580958 120700 (by checked_rfl)
+
+def maskMove26 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1580990 120702 (by checked_rfl)
+
+def maskMove27 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1597342 122748 (by checked_rfl)
+
+def maskMove28 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597374 122750 (by checked_rfl)
+
+def maskMove29 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712030 128892 (by checked_rfl)
+
+def maskMove30 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1712062 128893 (by checked_rfl)
+
+def maskMove31 : CheckedMaskMove := EdgeTable.move EdgeTable.action10 1728414 128958 (by checked_rfl)
+
+def maskMove32 : CheckedMaskMove := EdgeTable.move EdgeTable.action10 1728446 128959 (by checked_rfl)
+
+def maskMove33 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 23454 15277 (by checked_rfl)
+
+def maskMove34 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 23486 15805 (by checked_rfl)
+
+def maskMove35 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154526 48822 (by checked_rfl)
+
+def maskMove36 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154558 48830 (by checked_rfl)
+
+def maskMove37 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547742 48822 (by checked_rfl)
+
+def maskMove38 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547774 48830 (by checked_rfl)
+
+def maskMove39 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678814 114490 (by checked_rfl)
+
+def maskMove40 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678846 114494 (by checked_rfl)
+
+def maskMove41 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1072030 61113 (by checked_rfl)
+
+def maskMove42 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1072062 61245 (by checked_rfl)
+
+def maskMove43 : CheckedMaskMove := EdgeTable.move EdgeTable.action558 1203102 122682 (by checked_rfl)
+
+def maskMove44 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203134 122686 (by checked_rfl)
+
+def maskMove45 : CheckedMaskMove := EdgeTable.move EdgeTable.action241 1596318 122682 (by checked_rfl)
+
+def maskMove46 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596350 122686 (by checked_rfl)
+
+def maskMove47 : CheckedMaskMove := EdgeTable.move EdgeTable.action598 1727390 128956 (by checked_rfl)
+
+def maskMove48 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1727422 128957 (by checked_rfl)
+
+def maskMove49 : CheckedMaskMove := EdgeTable.move EdgeTable.action592 138142 43893 (by checked_rfl)
+
+def maskMove50 : CheckedMaskMove := EdgeTable.move EdgeTable.action572 138174 44413 (by checked_rfl)
+
+def maskMove51 : CheckedMaskMove := EdgeTable.move EdgeTable.action593 662430 44922 (by checked_rfl)
+
+def maskMove52 : CheckedMaskMove := EdgeTable.move EdgeTable.action504 662462 61115 (by checked_rfl)
+
+def maskMove53 : CheckedMaskMove := EdgeTable.move EdgeTable.action525 1186718 48828 (by checked_rfl)
+
+def maskMove54 : CheckedMaskMove := EdgeTable.move EdgeTable.action590 1186750 120569 (by checked_rfl)
+
+def maskMove55 : CheckedMaskMove := EdgeTable.move EdgeTable.action594 1711006 61372 (by checked_rfl)
+
+def maskMove56 : CheckedMaskMove := EdgeTable.move EdgeTable.action293 1711038 122746 (by checked_rfl)
+
+def maskMove57 : CheckedMaskMove := EdgeTable.move EdgeTable.action597 531358 43893 (by checked_rfl)
+
+def maskMove58 : CheckedMaskMove := EdgeTable.move EdgeTable.action433 531390 44413 (by checked_rfl)
+
+def maskMove59 : CheckedMaskMove := EdgeTable.move EdgeTable.action595 1579934 48828 (by checked_rfl)
+
+def maskMove60 : CheckedMaskMove := EdgeTable.move EdgeTable.action596 1579966 120569 (by checked_rfl)
+
+def maskMove61 : CheckedMaskMove := EdgeTable.move EdgeTable.action177 1055646 48052 (by checked_rfl)
+
+def maskMove62 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055678 59070 (by checked_rfl)
+
+def maskMove63 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 7102 7102 (by checked_rfl)
+
+def maskMove64 : CheckedMaskMove := EdgeTable.move EdgeTable.action591 1579966 120569 (by checked_rfl)
+
+def maskMove65 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 2014 2014 (by checked_rfl)
+
+def maskMove66 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 2015 2015 (by checked_rfl)
+
+def maskMove67 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 7103 7103 (by checked_rfl)
+
+def maskMove68 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 8127 8127 (by checked_rfl)
+
+def maskMove69 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 23487 15807 (by checked_rfl)
+
+def maskMove70 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 24511 16319 (by checked_rfl)
+
+def maskMove71 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138175 44415 (by checked_rfl)
+
+def maskMove72 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 139199 44927 (by checked_rfl)
+
+def maskMove73 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154559 48831 (by checked_rfl)
+
+def maskMove74 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 155583 49087 (by checked_rfl)
+
+def maskMove75 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531391 44415 (by checked_rfl)
+
+def maskMove76 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 532415 44927 (by checked_rfl)
+
+def maskMove77 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547775 48831 (by checked_rfl)
+
+def maskMove78 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 548799 49087 (by checked_rfl)
+
+def maskMove79 : CheckedMaskMove := EdgeTable.move EdgeTable.action504 662463 61119 (by checked_rfl)
+
+def maskMove80 : CheckedMaskMove := EdgeTable.move EdgeTable.action364 663487 112127 (by checked_rfl)
+
+def maskMove81 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678847 114495 (by checked_rfl)
+
+def maskMove82 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 679871 114559 (by checked_rfl)
+
+def maskMove83 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055679 59071 (by checked_rfl)
+
+def maskMove84 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1056703 59327 (by checked_rfl)
+
+def maskMove85 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1072063 61247 (by checked_rfl)
+
+def maskMove86 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1073087 61375 (by checked_rfl)
+
+def maskMove87 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1186751 120639 (by checked_rfl)
+
+def maskMove88 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1187775 120703 (by checked_rfl)
+
+def maskMove89 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203135 122687 (by checked_rfl)
+
+def maskMove90 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1204159 122751 (by checked_rfl)
+
+def maskMove91 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1579967 120639 (by checked_rfl)
+
+def maskMove92 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1580991 120703 (by checked_rfl)
+
+def maskMove93 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596351 122687 (by checked_rfl)
+
+def maskMove94 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597375 122751 (by checked_rfl)
+
+def maskMove95 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711039 128831 (by checked_rfl)
+
+def maskMove96 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712063 128895 (by checked_rfl)
+
+def maskMove97 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1727423 128959 (by checked_rfl)
+
+def maskMove98 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1728447 129023 (by checked_rfl)
+
+def maskMove99 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 8095 7165 (by checked_rfl)
+
+def maskMove100 : CheckedMaskMove := EdgeTable.move EdgeTable.action531 24479 15869 (by checked_rfl)
+
+def maskMove101 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 139167 44539 (by checked_rfl)
+
+def maskMove102 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 155551 48893 (by checked_rfl)
+
+def maskMove103 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532383 44539 (by checked_rfl)
+
+def maskMove104 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548767 48893 (by checked_rfl)
+
+def maskMove105 : CheckedMaskMove := EdgeTable.move EdgeTable.action364 663455 112119 (by checked_rfl)
+
+def maskMove106 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 679839 114557 (by checked_rfl)
+
+def maskMove107 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056671 59133 (by checked_rfl)
+
+def maskMove108 : CheckedMaskMove := EdgeTable.move EdgeTable.action7 1073055 61309 (by checked_rfl)
+
+def maskMove109 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1187743 120701 (by checked_rfl)
+
+def maskMove110 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1204127 122749 (by checked_rfl)
+
+def maskMove111 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1580959 120701 (by checked_rfl)
+
+def maskMove112 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597343 122749 (by checked_rfl)
+
+def maskMove113 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712031 128893 (by checked_rfl)
+
+def maskMove114 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1728415 129022 (by checked_rfl)
+
+def maskMove115 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 23455 15341 (by checked_rfl)
+
+def maskMove116 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154527 48823 (by checked_rfl)
+
+def maskMove117 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547743 48823 (by checked_rfl)
+
+def maskMove118 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678815 114491 (by checked_rfl)
+
+def maskMove119 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1072031 61177 (by checked_rfl)
+
+def maskMove120 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203103 122683 (by checked_rfl)
+
+def maskMove121 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596319 122683 (by checked_rfl)
+
+def maskMove122 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1727391 128958 (by checked_rfl)
+
+def maskMove123 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 2015 2015 (by checked_rfl)
+
+def maskMove124 : CheckedMaskMove := EdgeTable.move EdgeTable.action412 138143 44011 (by checked_rfl)
+
+def maskMove125 : CheckedMaskMove := EdgeTable.move EdgeTable.action291 662431 48886 (by checked_rfl)
+
+def maskMove126 : CheckedMaskMove := EdgeTable.move EdgeTable.action603 1186719 114042 (by checked_rfl)
+
+def maskMove127 : CheckedMaskMove := EdgeTable.move EdgeTable.action573 1711007 122746 (by checked_rfl)
+
+def maskMove128 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055647 59063 (by checked_rfl)
+
+def maskMove129 : CheckedMaskMove := EdgeTable.move EdgeTable.action544 1579935 114042 (by checked_rfl)
+
+def maskMove130 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186751 120639 (by checked_rfl)
+
+def maskMove131 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1579967 120639 (by checked_rfl)
+
+def maskMove132 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1596351 122687 (by checked_rfl)
+
+def maskMove133 : CheckedMaskMove := EdgeTable.move EdgeTable.action604 1711039 128831 (by checked_rfl)
+
+def maskMove134 : CheckedMaskMove := EdgeTable.move EdgeTable.action395 531359 44011 (by checked_rfl)
+
+def maskMove135 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 663455 112119 (by checked_rfl)
+
+def maskMove136 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 679839 114557 (by checked_rfl)
+
+def maskMove137 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1187743 120701 (by checked_rfl)
+
+def maskMove138 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1204127 122749 (by checked_rfl)
+
+def maskMove139 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1580959 120701 (by checked_rfl)
+
+def maskMove140 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1597343 122749 (by checked_rfl)
+
+def maskMove141 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 23487 15807 (by checked_rfl)
+
+def maskMove142 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1072063 61247 (by checked_rfl)
+
+def maskMove143 : CheckedMaskMove := EdgeTable.move EdgeTable.action572 138175 44415 (by checked_rfl)
+
+def maskMove144 : CheckedMaskMove := EdgeTable.move EdgeTable.action605 1186751 120639 (by checked_rfl)
+
+def maskMove145 : CheckedMaskMove := EdgeTable.move EdgeTable.action433 531391 44415 (by checked_rfl)
+
+def maskMove146 : CheckedMaskMove := EdgeTable.move EdgeTable.action604 1186751 120639 (by checked_rfl)
+
+def maskMove147 : CheckedMaskMove := EdgeTable.move EdgeTable.action551 1579967 120639 (by checked_rfl)
+
+def maskMove148 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1203135 122687 (by checked_rfl)
+
+def maskMove149 : CheckedMaskMove := EdgeTable.move EdgeTable.action404 8095 7165 (by checked_rfl)
+
+def maskMove150 : CheckedMaskMove := EdgeTable.move EdgeTable.action582 24479 15869 (by checked_rfl)
+
+def maskMove151 : CheckedMaskMove := EdgeTable.move EdgeTable.action406 1056671 59133 (by checked_rfl)
+
+def maskMove152 : CheckedMaskMove := EdgeTable.move EdgeTable.action583 1073055 61309 (by checked_rfl)
+
+def maskMove153 : CheckedMaskMove := EdgeTable.move EdgeTable.action49 23455 15341 (by checked_rfl)
+
+def maskMove154 : CheckedMaskMove := EdgeTable.move EdgeTable.action184 1072031 61177 (by checked_rfl)
+
+def maskMove155 : CheckedMaskMove := EdgeTable.move EdgeTable.action547 1579967 120639 (by checked_rfl)
 
 end EN.Certificate.ReplayDegreeMaskMoves.Rows13248
 end
@@ -1266,1965 +332,495 @@ namespace EN.Certificate.ReplayDegreeMaskMoves.Rows13440
 
 set_option maxRecDepth 30000
 
-def maskMove0 : CheckedMaskMove where
-  level := 4
-  source := 2015
-  destination := 2015
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove1 : CheckedMaskMove where
-  level := 5
-  source := 8095
-  destination := 7165
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove2 : CheckedMaskMove where
-  level := 5
-  source := 8127
-  destination := 8127
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove3 : CheckedMaskMove where
-  level := 5
-  source := 24479
-  destination := 15869
-  witness := ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove4 : CheckedMaskMove where
-  level := 5
-  source := 24511
-  destination := 16319
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove5 : CheckedMaskMove where
-  level := 5
-  source := 139167
-  destination := 44539
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove6 : CheckedMaskMove where
-  level := 5
-  source := 139199
-  destination := 44927
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove7 : CheckedMaskMove where
-  level := 5
-  source := 155551
-  destination := 48893
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove8 : CheckedMaskMove where
-  level := 5
-  source := 155583
-  destination := 49087
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove9 : CheckedMaskMove where
-  level := 5
-  source := 532383
-  destination := 44539
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove10 : CheckedMaskMove where
-  level := 5
-  source := 532415
-  destination := 44927
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove11 : CheckedMaskMove where
-  level := 5
-  source := 548767
-  destination := 48893
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove12 : CheckedMaskMove where
-  level := 5
-  source := 548799
-  destination := 49087
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove13 : CheckedMaskMove where
-  level := 5
-  source := 663455
-  destination := 112119
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove14 : CheckedMaskMove where
-  level := 5
-  source := 663487
-  destination := 112127
-  witness := ⟨#[0, 1, 5, 2, 3, 6, 4], #[0, 1, 3, 4, 6, 2, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove15 : CheckedMaskMove where
-  level := 5
-  source := 679839
-  destination := 114557
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove16 : CheckedMaskMove where
-  level := 5
-  source := 679871
-  destination := 114559
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove17 : CheckedMaskMove where
-  level := 5
-  source := 1056671
-  destination := 59133
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove18 : CheckedMaskMove where
-  level := 5
-  source := 1056703
-  destination := 59327
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove19 : CheckedMaskMove where
-  level := 5
-  source := 1073055
-  destination := 61309
-  witness := ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove20 : CheckedMaskMove where
-  level := 5
-  source := 1073087
-  destination := 61375
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove21 : CheckedMaskMove where
-  level := 5
-  source := 1187743
-  destination := 120701
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove22 : CheckedMaskMove where
-  level := 5
-  source := 1187775
-  destination := 120703
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove23 : CheckedMaskMove where
-  level := 5
-  source := 1204127
-  destination := 122749
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove24 : CheckedMaskMove where
-  level := 5
-  source := 1204159
-  destination := 122751
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove25 : CheckedMaskMove where
-  level := 5
-  source := 1580959
-  destination := 120701
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove26 : CheckedMaskMove where
-  level := 5
-  source := 1580991
-  destination := 120703
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove27 : CheckedMaskMove where
-  level := 5
-  source := 1597343
-  destination := 122749
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove28 : CheckedMaskMove where
-  level := 5
-  source := 1597375
-  destination := 122751
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove29 : CheckedMaskMove where
-  level := 5
-  source := 1712031
-  destination := 128893
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove30 : CheckedMaskMove where
-  level := 5
-  source := 1712063
-  destination := 128895
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove31 : CheckedMaskMove where
-  level := 5
-  source := 1728415
-  destination := 129022
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove32 : CheckedMaskMove where
-  level := 5
-  source := 1728447
-  destination := 129023
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove33 : CheckedMaskMove where
-  level := 5
-  source := 23455
-  destination := 15341
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove34 : CheckedMaskMove where
-  level := 5
-  source := 23487
-  destination := 15807
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove35 : CheckedMaskMove where
-  level := 5
-  source := 154527
-  destination := 48823
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove36 : CheckedMaskMove where
-  level := 5
-  source := 154559
-  destination := 48831
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove37 : CheckedMaskMove where
-  level := 5
-  source := 547743
-  destination := 48823
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove38 : CheckedMaskMove where
-  level := 5
-  source := 547775
-  destination := 48831
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove39 : CheckedMaskMove where
-  level := 5
-  source := 678815
-  destination := 114491
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove40 : CheckedMaskMove where
-  level := 5
-  source := 678847
-  destination := 114495
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove41 : CheckedMaskMove where
-  level := 5
-  source := 1072031
-  destination := 61177
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove42 : CheckedMaskMove where
-  level := 5
-  source := 1072063
-  destination := 61247
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove43 : CheckedMaskMove where
-  level := 5
-  source := 1203103
-  destination := 122683
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove44 : CheckedMaskMove where
-  level := 5
-  source := 1203135
-  destination := 122687
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove45 : CheckedMaskMove where
-  level := 5
-  source := 1596319
-  destination := 122683
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove46 : CheckedMaskMove where
-  level := 5
-  source := 1596351
-  destination := 122687
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove47 : CheckedMaskMove where
-  level := 5
-  source := 1727391
-  destination := 128958
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove48 : CheckedMaskMove where
-  level := 5
-  source := 1727423
-  destination := 128959
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove49 : CheckedMaskMove where
-  level := 4
-  source := 2015
-  destination := 2015
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove50 : CheckedMaskMove where
-  level := 5
-  source := 138143
-  destination := 44011
-  witness := ⟨#[1, 2, 4, 0, 3, 5, 6], #[3, 0, 1, 4, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove51 : CheckedMaskMove where
-  level := 5
-  source := 138175
-  destination := 44415
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove52 : CheckedMaskMove where
-  level := 5
-  source := 662431
-  destination := 48886
-  witness := ⟨#[2, 3, 5, 0, 1, 4, 6], #[3, 4, 0, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove53 : CheckedMaskMove where
-  level := 5
-  source := 662463
-  destination := 61119
-  witness := ⟨#[0, 3, 5, 1, 2, 4, 6], #[0, 3, 4, 1, 5, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove54 : CheckedMaskMove where
-  level := 5
-  source := 1186719
-  destination := 114042
-  witness := ⟨#[2, 4, 5, 0, 3, 1, 6], #[3, 5, 0, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove55 : CheckedMaskMove where
-  level := 5
-  source := 1186751
-  destination := 120639
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove56 : CheckedMaskMove where
-  level := 5
-  source := 1711007
-  destination := 122746
-  witness := ⟨#[2, 4, 6, 0, 1, 3, 5], #[3, 4, 0, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove57 : CheckedMaskMove where
-  level := 5
-  source := 1711039
-  destination := 128831
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove58 : CheckedMaskMove where
-  level := 5
-  source := 1055647
-  destination := 59063
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove59 : CheckedMaskMove where
-  level := 5
-  source := 1055679
-  destination := 59071
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove60 : CheckedMaskMove where
-  level := 5
-  source := 1579935
-  destination := 114042
-  witness := ⟨#[2, 4, 5, 3, 0, 1, 6], #[4, 5, 0, 3, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove61 : CheckedMaskMove where
-  level := 5
-  source := 1579967
-  destination := 120639
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove62 : CheckedMaskMove where
-  level := 5
-  source := 7103
-  destination := 7103
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove63 : CheckedMaskMove where
-  level := 5
-  source := 23487
-  destination := 15807
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove64 : CheckedMaskMove where
-  level := 5
-  source := 138175
-  destination := 44415
-  witness := ⟨#[0, 2, 4, 1, 3, 5, 6], #[0, 3, 1, 4, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove65 : CheckedMaskMove where
-  level := 5
-  source := 531391
-  destination := 44415
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove66 : CheckedMaskMove where
-  level := 5
-  source := 1711039
-  destination := 128831
-  witness := ⟨#[0, 4, 6, 1, 2, 3, 5], #[0, 3, 4, 5, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove67 : CheckedMaskMove where
-  level := 5
-  source := 531359
-  destination := 44011
-  witness := ⟨#[1, 2, 4, 3, 0, 5, 6], #[4, 0, 1, 3, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove68 : CheckedMaskMove where
-  level := 5
-  source := 1072063
-  destination := 61247
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove69 : CheckedMaskMove where
-  level := 5
-  source := 1186751
-  destination := 120639
-  witness := ⟨#[0, 4, 5, 1, 3, 2, 6], #[0, 3, 5, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove70 : CheckedMaskMove where
-  level := 5
-  source := 531391
-  destination := 44415
-  witness := ⟨#[0, 2, 4, 3, 1, 5, 6], #[0, 4, 1, 3, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove71 : CheckedMaskMove where
-  level := 5
-  source := 1579967
-  destination := 120639
-  witness := ⟨#[0, 4, 5, 3, 1, 2, 6], #[0, 4, 5, 3, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove72 : CheckedMaskMove where
-  level := 4
-  source := 2046
-  destination := 2046
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove73 : CheckedMaskMove where
-  level := 5
-  source := 7166
-  destination := 7166
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove74 : CheckedMaskMove where
-  level := 5
-  source := 8190
-  destination := 8190
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove75 : CheckedMaskMove where
-  level := 5
-  source := 23550
-  destination := 15869
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove76 : CheckedMaskMove where
-  level := 5
-  source := 24574
-  destination := 16382
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove77 : CheckedMaskMove where
-  level := 5
-  source := 138238
-  destination := 44542
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove78 : CheckedMaskMove where
-  level := 5
-  source := 139262
-  destination := 45054
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove79 : CheckedMaskMove where
-  level := 5
-  source := 154622
-  destination := 48894
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove80 : CheckedMaskMove where
-  level := 5
-  source := 155646
-  destination := 49150
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove81 : CheckedMaskMove where
-  level := 5
-  source := 531454
-  destination := 44542
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove82 : CheckedMaskMove where
-  level := 5
-  source := 532478
-  destination := 45054
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove83 : CheckedMaskMove where
-  level := 5
-  source := 547838
-  destination := 48894
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove84 : CheckedMaskMove where
-  level := 5
-  source := 548862
-  destination := 49150
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove85 : CheckedMaskMove where
-  level := 5
-  source := 662526
-  destination := 112126
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove86 : CheckedMaskMove where
-  level := 5
-  source := 663550
-  destination := 112638
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove87 : CheckedMaskMove where
-  level := 5
-  source := 678910
-  destination := 114558
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove88 : CheckedMaskMove where
-  level := 5
-  source := 679934
-  destination := 114686
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove89 : CheckedMaskMove where
-  level := 5
-  source := 1055742
-  destination := 59134
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove90 : CheckedMaskMove where
-  level := 5
-  source := 1056766
-  destination := 59390
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove91 : CheckedMaskMove where
-  level := 5
-  source := 1072126
-  destination := 61309
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove92 : CheckedMaskMove where
-  level := 5
-  source := 1073150
-  destination := 61438
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove93 : CheckedMaskMove where
-  level := 5
-  source := 1186814
-  destination := 120702
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove94 : CheckedMaskMove where
-  level := 5
-  source := 1187838
-  destination := 120830
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove95 : CheckedMaskMove where
-  level := 5
-  source := 1203198
-  destination := 122750
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove96 : CheckedMaskMove where
-  level := 5
-  source := 1204222
-  destination := 122878
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove97 : CheckedMaskMove where
-  level := 5
-  source := 1580030
-  destination := 120702
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove98 : CheckedMaskMove where
-  level := 5
-  source := 1581054
-  destination := 120830
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove99 : CheckedMaskMove where
-  level := 5
-  source := 1596414
-  destination := 122750
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove100 : CheckedMaskMove where
-  level := 5
-  source := 1597438
-  destination := 122878
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove101 : CheckedMaskMove where
-  level := 5
-  source := 1711102
-  destination := 128958
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove102 : CheckedMaskMove where
-  level := 5
-  source := 1712126
-  destination := 129022
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove103 : CheckedMaskMove where
-  level := 5
-  source := 1727486
-  destination := 131005
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove104 : CheckedMaskMove where
-  level := 5
-  source := 1728510
-  destination := 131007
-  witness := ⟨#[1, 2, 3, 4, 5, 6, 0], #[6, 0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove105 : CheckedMaskMove where
-  level := 5
-  source := 8158
-  destination := 7166
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove106 : CheckedMaskMove where
-  level := 5
-  source := 24542
-  destination := 15869
-  witness := ⟨#[2, 0, 1, 3, 4, 5, 6], #[1, 2, 0, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove107 : CheckedMaskMove where
-  level := 5
-  source := 139230
-  destination := 44542
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove108 : CheckedMaskMove where
-  level := 5
-  source := 155614
-  destination := 48894
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove109 : CheckedMaskMove where
-  level := 5
-  source := 532446
-  destination := 44542
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove110 : CheckedMaskMove where
-  level := 5
-  source := 548830
-  destination := 48894
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove111 : CheckedMaskMove where
-  level := 5
-  source := 663518
-  destination := 112126
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove112 : CheckedMaskMove where
-  level := 5
-  source := 679902
-  destination := 114558
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove113 : CheckedMaskMove where
-  level := 5
-  source := 1056734
-  destination := 59134
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove114 : CheckedMaskMove where
-  level := 5
-  source := 1073118
-  destination := 61309
-  witness := ⟨#[2, 0, 1, 5, 6, 3, 4], #[1, 2, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove115 : CheckedMaskMove where
-  level := 5
-  source := 1187806
-  destination := 120702
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove116 : CheckedMaskMove where
-  level := 5
-  source := 1204190
-  destination := 122750
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove117 : CheckedMaskMove where
-  level := 5
-  source := 1581022
-  destination := 120702
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove118 : CheckedMaskMove where
-  level := 5
-  source := 1597406
-  destination := 122750
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove119 : CheckedMaskMove where
-  level := 5
-  source := 1712094
-  destination := 128958
-  witness := ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove120 : CheckedMaskMove where
-  level := 5
-  source := 1728478
-  destination := 131005
-  witness := ⟨#[2, 0, 3, 4, 5, 6, 1], #[1, 6, 0, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove121 : CheckedMaskMove where
-  level := 5
-  source := 23518
-  destination := 15279
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove122 : CheckedMaskMove where
-  level := 5
-  source := 154590
-  destination := 48886
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove123 : CheckedMaskMove where
-  level := 5
-  source := 547806
-  destination := 48886
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove124 : CheckedMaskMove where
-  level := 5
-  source := 678878
-  destination := 114554
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove125 : CheckedMaskMove where
-  level := 5
-  source := 1072094
-  destination := 61115
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove126 : CheckedMaskMove where
-  level := 5
-  source := 1203166
-  destination := 122746
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove127 : CheckedMaskMove where
-  level := 5
-  source := 1596382
-  destination := 122746
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove128 : CheckedMaskMove where
-  level := 5
-  source := 1727454
-  destination := 131004
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove129 : CheckedMaskMove where
-  level := 4
-  source := 2046
-  destination := 2046
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove130 : CheckedMaskMove where
-  level := 5
-  source := 138206
-  destination := 44526
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove131 : CheckedMaskMove where
-  level := 5
-  source := 662494
-  destination := 112110
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove132 : CheckedMaskMove where
-  level := 5
-  source := 1186782
-  destination := 114490
-  witness := ⟨#[4, 5, 2, 0, 3, 1, 6], #[3, 5, 2, 4, 0, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove133 : CheckedMaskMove where
-  level := 5
-  source := 1711070
-  destination := 128956
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove134 : CheckedMaskMove where
-  level := 5
-  source := 1055710
-  destination := 59126
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove135 : CheckedMaskMove where
-  level := 5
-  source := 1579998
-  destination := 114490
-  witness := ⟨#[4, 5, 2, 3, 0, 1, 6], #[4, 5, 2, 3, 0, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove136 : CheckedMaskMove where
-  level := 5
-  source := 663550
-  destination := 112638
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove137 : CheckedMaskMove where
-  level := 5
-  source := 531422
-  destination := 44526
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove138 : CheckedMaskMove where
-  level := 4
-  source := 2046
-  destination := 2046
-  witness := ⟨#[1, 0, 2, 3, 4, 5], #[1, 0, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove139 : CheckedMaskMove where
-  level := 5
-  source := 138206
-  destination := 44526
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove140 : CheckedMaskMove where
-  level := 5
-  source := 662494
-  destination := 112110
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove141 : CheckedMaskMove where
-  level := 5
-  source := 1186782
-  destination := 114490
-  witness := ⟨#[5, 4, 2, 0, 3, 1, 6], #[3, 5, 2, 4, 1, 0, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove142 : CheckedMaskMove where
-  level := 5
-  source := 1579998
-  destination := 114490
-  witness := ⟨#[5, 4, 2, 3, 0, 1, 6], #[4, 5, 2, 3, 1, 0, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove143 : CheckedMaskMove where
-  level := 5
-  source := 139262
-  destination := 45054
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove144 : CheckedMaskMove where
-  level := 5
-  source := 532478
-  destination := 45054
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove145 : CheckedMaskMove where
-  level := 5
-  source := 1581054
-  destination := 120830
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove146 : CheckedMaskMove where
-  level := 5
-  source := 1597438
-  destination := 122878
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove147 : CheckedMaskMove where
-  level := 5
-  source := 1187838
-  destination := 120830
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove148 : CheckedMaskMove where
-  level := 5
-  source := 1204222
-  destination := 122878
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove149 : CheckedMaskMove where
-  level := 5
-  source := 662494
-  destination := 112110
-  witness := ⟨#[2, 3, 4, 0, 1, 5, 6], #[3, 4, 0, 1, 2, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove150 : CheckedMaskMove where
-  level := 5
-  source := 1711070
-  destination := 128956
-  witness := ⟨#[4, 5, 3, 0, 1, 2, 6], #[3, 4, 5, 2, 0, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove151 : CheckedMaskMove where
-  level := 4
-  source := 2046
-  destination := 2046
-  witness := ⟨#[1, 0, 2, 4, 3, 5], #[1, 0, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove152 : CheckedMaskMove where
-  level := 5
-  source := 532478
-  destination := 45054
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove153 : CheckedMaskMove where
-  level := 5
-  source := 548862
-  destination := 49150
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove154 : CheckedMaskMove where
-  level := 5
-  source := 1581054
-  destination := 120830
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove155 : CheckedMaskMove where
-  level := 5
-  source := 1597438
-  destination := 122878
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove156 : CheckedMaskMove where
-  level := 5
-  source := 24542
-  destination := 15869
-  witness := ⟨#[2, 0, 1, 4, 3, 5, 6], #[1, 2, 0, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove157 : CheckedMaskMove where
-  level := 5
-  source := 547806
-  destination := 48886
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove158 : CheckedMaskMove where
-  level := 5
-  source := 679902
-  destination := 114558
-  witness := ⟨#[1, 0, 2, 5, 4, 6, 3], #[1, 0, 2, 6, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove159 : CheckedMaskMove where
-  level := 5
-  source := 1073118
-  destination := 61309
-  witness := ⟨#[2, 0, 1, 6, 5, 3, 4], #[1, 2, 0, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove160 : CheckedMaskMove where
-  level := 5
-  source := 1596382
-  destination := 122746
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove161 : CheckedMaskMove where
-  level := 5
-  source := 1728478
-  destination := 131005
-  witness := ⟨#[2, 0, 3, 5, 4, 6, 1], #[1, 6, 0, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove162 : CheckedMaskMove where
-  level := 5
-  source := 663518
-  destination := 112126
-  witness := ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove163 : CheckedMaskMove where
-  level := 5
-  source := 1712094
-  destination := 128958
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove164 : CheckedMaskMove where
-  level := 5
-  source := 1056734
-  destination := 59134
-  witness := ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove165 : CheckedMaskMove where
-  level := 5
-  source := 1056766
-  destination := 59390
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove166 : CheckedMaskMove where
-  level := 5
-  source := 1073150
-  destination := 61438
-  witness := ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove167 : CheckedMaskMove where
-  level := 5
-  source := 1072094
-  destination := 61115
-  witness := ⟨#[2, 1, 0, 5, 6, 3, 4], #[2, 1, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove168 : CheckedMaskMove where
-  level := 5
-  source := 1055710
-  destination := 59126
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove169 : CheckedMaskMove where
-  level := 5
-  source := 23518
-  destination := 15279
-  witness := ⟨#[1, 2, 0, 4, 3, 5, 6], #[2, 0, 1, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove170 : CheckedMaskMove where
-  level := 5
-  source := 1072094
-  destination := 61115
-  witness := ⟨#[1, 2, 0, 6, 5, 3, 4], #[2, 0, 1, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove171 : CheckedMaskMove where
-  level := 5
-  source := 1711070
-  destination := 128956
-  witness := ⟨#[4, 5, 3, 1, 0, 2, 6], #[4, 3, 5, 2, 0, 1, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove172 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[1, 0, 2, 3, 4, 5], #[1, 0, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove173 : CheckedMaskMove where
-  level := 5
-  source := 7167
-  destination := 7167
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove174 : CheckedMaskMove where
-  level := 5
-  source := 8191
-  destination := 8191
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove175 : CheckedMaskMove where
-  level := 5
-  source := 23551
-  destination := 15871
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove176 : CheckedMaskMove where
-  level := 5
-  source := 24575
-  destination := 16383
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove177 : CheckedMaskMove where
-  level := 5
-  source := 138239
-  destination := 44543
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove178 : CheckedMaskMove where
-  level := 5
-  source := 139263
-  destination := 45055
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove179 : CheckedMaskMove where
-  level := 5
-  source := 154623
-  destination := 48895
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove180 : CheckedMaskMove where
-  level := 5
-  source := 155647
-  destination := 49151
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove181 : CheckedMaskMove where
-  level := 5
-  source := 531455
-  destination := 44543
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove182 : CheckedMaskMove where
-  level := 5
-  source := 532479
-  destination := 45055
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove183 : CheckedMaskMove where
-  level := 5
-  source := 547839
-  destination := 48895
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove184 : CheckedMaskMove where
-  level := 5
-  source := 548863
-  destination := 49151
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove185 : CheckedMaskMove where
-  level := 5
-  source := 662527
-  destination := 112127
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove186 : CheckedMaskMove where
-  level := 5
-  source := 663551
-  destination := 112639
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove187 : CheckedMaskMove where
-  level := 5
-  source := 678911
-  destination := 114559
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove188 : CheckedMaskMove where
-  level := 5
-  source := 679935
-  destination := 114687
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove189 : CheckedMaskMove where
-  level := 5
-  source := 1055743
-  destination := 59135
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove190 : CheckedMaskMove where
-  level := 5
-  source := 1056767
-  destination := 59391
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove191 : CheckedMaskMove where
-  level := 5
-  source := 1072127
-  destination := 61311
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove192 : CheckedMaskMove where
-  level := 5
-  source := 1073151
-  destination := 61439
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove193 : CheckedMaskMove where
-  level := 5
-  source := 1186815
-  destination := 120703
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove194 : CheckedMaskMove where
-  level := 5
-  source := 1187839
-  destination := 120831
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove195 : CheckedMaskMove where
-  level := 5
-  source := 1203199
-  destination := 122751
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove196 : CheckedMaskMove where
-  level := 5
-  source := 1204223
-  destination := 122879
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove197 : CheckedMaskMove where
-  level := 5
-  source := 1580031
-  destination := 120703
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove198 : CheckedMaskMove where
-  level := 5
-  source := 1581055
-  destination := 120831
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove199 : CheckedMaskMove where
-  level := 5
-  source := 1596415
-  destination := 122751
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove200 : CheckedMaskMove where
-  level := 5
-  source := 1597439
-  destination := 122879
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove201 : CheckedMaskMove where
-  level := 5
-  source := 1711103
-  destination := 128959
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove202 : CheckedMaskMove where
-  level := 5
-  source := 1712127
-  destination := 129023
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove203 : CheckedMaskMove where
-  level := 5
-  source := 1727487
-  destination := 131007
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove204 : CheckedMaskMove where
-  level := 5
-  source := 1728511
-  destination := 131071
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove205 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove206 : CheckedMaskMove where
-  level := 5
-  source := 23519
-  destination := 15343
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove207 : CheckedMaskMove where
-  level := 5
-  source := 24543
-  destination := 15871
-  witness := ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove208 : CheckedMaskMove where
-  level := 5
-  source := 154591
-  destination := 48887
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove209 : CheckedMaskMove where
-  level := 5
-  source := 155615
-  destination := 48895
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove210 : CheckedMaskMove where
-  level := 5
-  source := 547807
-  destination := 48887
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove211 : CheckedMaskMove where
-  level := 5
-  source := 548831
-  destination := 48895
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove212 : CheckedMaskMove where
-  level := 5
-  source := 678879
-  destination := 114555
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove213 : CheckedMaskMove where
-  level := 5
-  source := 679903
-  destination := 114559
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove214 : CheckedMaskMove where
-  level := 5
-  source := 1072095
-  destination := 61179
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove215 : CheckedMaskMove where
-  level := 5
-  source := 1073119
-  destination := 61311
-  witness := ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove216 : CheckedMaskMove where
-  level := 5
-  source := 1203167
-  destination := 122747
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove217 : CheckedMaskMove where
-  level := 5
-  source := 1204191
-  destination := 122751
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove218 : CheckedMaskMove where
-  level := 5
-  source := 1596383
-  destination := 122747
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove219 : CheckedMaskMove where
-  level := 5
-  source := 1597407
-  destination := 122751
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove220 : CheckedMaskMove where
-  level := 5
-  source := 1727455
-  destination := 131005
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove221 : CheckedMaskMove where
-  level := 5
-  source := 1728479
-  destination := 131007
-  witness := ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove222 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove223 : CheckedMaskMove where
-  level := 5
-  source := 138207
-  destination := 44527
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove224 : CheckedMaskMove where
-  level := 5
-  source := 139231
-  destination := 44543
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove225 : CheckedMaskMove where
-  level := 5
-  source := 662495
-  destination := 112111
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove226 : CheckedMaskMove where
-  level := 5
-  source := 663519
-  destination := 112127
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove227 : CheckedMaskMove where
-  level := 5
-  source := 1186783
-  destination := 120699
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove228 : CheckedMaskMove where
-  level := 5
-  source := 1187807
-  destination := 120703
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove229 : CheckedMaskMove where
-  level := 5
-  source := 1711071
-  destination := 128957
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove230 : CheckedMaskMove where
-  level := 5
-  source := 1712095
-  destination := 128959
-  witness := ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove231 : CheckedMaskMove where
-  level := 5
-  source := 1055711
-  destination := 59127
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove232 : CheckedMaskMove where
-  level := 5
-  source := 1056735
-  destination := 59135
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove233 : CheckedMaskMove where
-  level := 5
-  source := 1579999
-  destination := 120699
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove234 : CheckedMaskMove where
-  level := 5
-  source := 1581023
-  destination := 120703
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove235 : CheckedMaskMove where
-  level := 5
-  source := 663551
-  destination := 112639
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove236 : CheckedMaskMove where
-  level := 5
-  source := 8159
-  destination := 7167
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove237 : CheckedMaskMove where
-  level := 5
-  source := 532447
-  destination := 44543
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove238 : CheckedMaskMove where
-  level := 5
-  source := 139263
-  destination := 45055
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove239 : CheckedMaskMove where
-  level := 5
-  source := 532479
-  destination := 45055
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove240 : CheckedMaskMove where
-  level := 5
-  source := 1581055
-  destination := 120831
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove241 : CheckedMaskMove where
-  level := 5
-  source := 1597439
-  destination := 122879
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove242 : CheckedMaskMove where
-  level := 5
-  source := 531423
-  destination := 44527
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove243 : CheckedMaskMove where
-  level := 5
-  source := 23551
-  destination := 15871
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove244 : CheckedMaskMove where
-  level := 5
-  source := 1072127
-  destination := 61311
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
+def maskMove0 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 2015 2015 (by checked_rfl)
+
+def maskMove1 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 8095 7165 (by checked_rfl)
+
+def maskMove2 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 8127 8127 (by checked_rfl)
+
+def maskMove3 : CheckedMaskMove := EdgeTable.move EdgeTable.action531 24479 15869 (by checked_rfl)
+
+def maskMove4 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 24511 16319 (by checked_rfl)
+
+def maskMove5 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 139167 44539 (by checked_rfl)
+
+def maskMove6 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 139199 44927 (by checked_rfl)
+
+def maskMove7 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 155551 48893 (by checked_rfl)
+
+def maskMove8 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 155583 49087 (by checked_rfl)
+
+def maskMove9 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532383 44539 (by checked_rfl)
+
+def maskMove10 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 532415 44927 (by checked_rfl)
+
+def maskMove11 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548767 48893 (by checked_rfl)
+
+def maskMove12 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 548799 49087 (by checked_rfl)
+
+def maskMove13 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 663455 112119 (by checked_rfl)
+
+def maskMove14 : CheckedMaskMove := EdgeTable.move EdgeTable.action364 663487 112127 (by checked_rfl)
+
+def maskMove15 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 679839 114557 (by checked_rfl)
+
+def maskMove16 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 679871 114559 (by checked_rfl)
+
+def maskMove17 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056671 59133 (by checked_rfl)
+
+def maskMove18 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1056703 59327 (by checked_rfl)
+
+def maskMove19 : CheckedMaskMove := EdgeTable.move EdgeTable.action7 1073055 61309 (by checked_rfl)
+
+def maskMove20 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1073087 61375 (by checked_rfl)
+
+def maskMove21 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1187743 120701 (by checked_rfl)
+
+def maskMove22 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1187775 120703 (by checked_rfl)
+
+def maskMove23 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1204127 122749 (by checked_rfl)
+
+def maskMove24 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1204159 122751 (by checked_rfl)
+
+def maskMove25 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1580959 120701 (by checked_rfl)
+
+def maskMove26 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1580991 120703 (by checked_rfl)
+
+def maskMove27 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1597343 122749 (by checked_rfl)
+
+def maskMove28 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597375 122751 (by checked_rfl)
+
+def maskMove29 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712031 128893 (by checked_rfl)
+
+def maskMove30 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712063 128895 (by checked_rfl)
+
+def maskMove31 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1728415 129022 (by checked_rfl)
+
+def maskMove32 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1728447 129023 (by checked_rfl)
+
+def maskMove33 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 23455 15341 (by checked_rfl)
+
+def maskMove34 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 23487 15807 (by checked_rfl)
+
+def maskMove35 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154527 48823 (by checked_rfl)
+
+def maskMove36 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154559 48831 (by checked_rfl)
+
+def maskMove37 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547743 48823 (by checked_rfl)
+
+def maskMove38 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547775 48831 (by checked_rfl)
+
+def maskMove39 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678815 114491 (by checked_rfl)
+
+def maskMove40 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678847 114495 (by checked_rfl)
+
+def maskMove41 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1072031 61177 (by checked_rfl)
+
+def maskMove42 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1072063 61247 (by checked_rfl)
+
+def maskMove43 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203103 122683 (by checked_rfl)
+
+def maskMove44 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203135 122687 (by checked_rfl)
+
+def maskMove45 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596319 122683 (by checked_rfl)
+
+def maskMove46 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596351 122687 (by checked_rfl)
+
+def maskMove47 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1727391 128958 (by checked_rfl)
+
+def maskMove48 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1727423 128959 (by checked_rfl)
+
+def maskMove49 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 2015 2015 (by checked_rfl)
+
+def maskMove50 : CheckedMaskMove := EdgeTable.move EdgeTable.action412 138143 44011 (by checked_rfl)
+
+def maskMove51 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138175 44415 (by checked_rfl)
+
+def maskMove52 : CheckedMaskMove := EdgeTable.move EdgeTable.action291 662431 48886 (by checked_rfl)
+
+def maskMove53 : CheckedMaskMove := EdgeTable.move EdgeTable.action504 662463 61119 (by checked_rfl)
+
+def maskMove54 : CheckedMaskMove := EdgeTable.move EdgeTable.action603 1186719 114042 (by checked_rfl)
+
+def maskMove55 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186751 120639 (by checked_rfl)
+
+def maskMove56 : CheckedMaskMove := EdgeTable.move EdgeTable.action573 1711007 122746 (by checked_rfl)
+
+def maskMove57 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711039 128831 (by checked_rfl)
+
+def maskMove58 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055647 59063 (by checked_rfl)
+
+def maskMove59 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055679 59071 (by checked_rfl)
+
+def maskMove60 : CheckedMaskMove := EdgeTable.move EdgeTable.action544 1579935 114042 (by checked_rfl)
+
+def maskMove61 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1579967 120639 (by checked_rfl)
+
+def maskMove62 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 7103 7103 (by checked_rfl)
+
+def maskMove63 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 23487 15807 (by checked_rfl)
+
+def maskMove64 : CheckedMaskMove := EdgeTable.move EdgeTable.action572 138175 44415 (by checked_rfl)
+
+def maskMove65 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531391 44415 (by checked_rfl)
+
+def maskMove66 : CheckedMaskMove := EdgeTable.move EdgeTable.action604 1711039 128831 (by checked_rfl)
+
+def maskMove67 : CheckedMaskMove := EdgeTable.move EdgeTable.action395 531359 44011 (by checked_rfl)
+
+def maskMove68 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1072063 61247 (by checked_rfl)
+
+def maskMove69 : CheckedMaskMove := EdgeTable.move EdgeTable.action605 1186751 120639 (by checked_rfl)
+
+def maskMove70 : CheckedMaskMove := EdgeTable.move EdgeTable.action433 531391 44415 (by checked_rfl)
+
+def maskMove71 : CheckedMaskMove := EdgeTable.move EdgeTable.action547 1579967 120639 (by checked_rfl)
+
+def maskMove72 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 2046 2046 (by checked_rfl)
+
+def maskMove73 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 7166 7166 (by checked_rfl)
+
+def maskMove74 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 8190 8190 (by checked_rfl)
+
+def maskMove75 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 23550 15869 (by checked_rfl)
+
+def maskMove76 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 24574 16382 (by checked_rfl)
+
+def maskMove77 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138238 44542 (by checked_rfl)
+
+def maskMove78 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 139262 45054 (by checked_rfl)
+
+def maskMove79 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154622 48894 (by checked_rfl)
+
+def maskMove80 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 155646 49150 (by checked_rfl)
+
+def maskMove81 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531454 44542 (by checked_rfl)
+
+def maskMove82 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 532478 45054 (by checked_rfl)
+
+def maskMove83 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547838 48894 (by checked_rfl)
+
+def maskMove84 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 548862 49150 (by checked_rfl)
+
+def maskMove85 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 662526 112126 (by checked_rfl)
+
+def maskMove86 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 663550 112638 (by checked_rfl)
+
+def maskMove87 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678910 114558 (by checked_rfl)
+
+def maskMove88 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 679934 114686 (by checked_rfl)
+
+def maskMove89 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055742 59134 (by checked_rfl)
+
+def maskMove90 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1056766 59390 (by checked_rfl)
+
+def maskMove91 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1072126 61309 (by checked_rfl)
+
+def maskMove92 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1073150 61438 (by checked_rfl)
+
+def maskMove93 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186814 120702 (by checked_rfl)
+
+def maskMove94 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1187838 120830 (by checked_rfl)
+
+def maskMove95 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203198 122750 (by checked_rfl)
+
+def maskMove96 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1204222 122878 (by checked_rfl)
+
+def maskMove97 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1580030 120702 (by checked_rfl)
+
+def maskMove98 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1581054 120830 (by checked_rfl)
+
+def maskMove99 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596414 122750 (by checked_rfl)
+
+def maskMove100 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1597438 122878 (by checked_rfl)
+
+def maskMove101 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711102 128958 (by checked_rfl)
+
+def maskMove102 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712126 129022 (by checked_rfl)
+
+def maskMove103 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1727486 131005 (by checked_rfl)
+
+def maskMove104 : CheckedMaskMove := EdgeTable.move EdgeTable.action10 1728510 131007 (by checked_rfl)
+
+def maskMove105 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 8158 7166 (by checked_rfl)
+
+def maskMove106 : CheckedMaskMove := EdgeTable.move EdgeTable.action534 24542 15869 (by checked_rfl)
+
+def maskMove107 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 139230 44542 (by checked_rfl)
+
+def maskMove108 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 155614 48894 (by checked_rfl)
+
+def maskMove109 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532446 44542 (by checked_rfl)
+
+def maskMove110 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548830 48894 (by checked_rfl)
+
+def maskMove111 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 663518 112126 (by checked_rfl)
+
+def maskMove112 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 679902 114558 (by checked_rfl)
+
+def maskMove113 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056734 59134 (by checked_rfl)
+
+def maskMove114 : CheckedMaskMove := EdgeTable.move EdgeTable.action271 1073118 61309 (by checked_rfl)
+
+def maskMove115 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1187806 120702 (by checked_rfl)
+
+def maskMove116 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1204190 122750 (by checked_rfl)
+
+def maskMove117 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1581022 120702 (by checked_rfl)
+
+def maskMove118 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1597406 122750 (by checked_rfl)
+
+def maskMove119 : CheckedMaskMove := EdgeTable.move EdgeTable.action215 1712094 128958 (by checked_rfl)
+
+def maskMove120 : CheckedMaskMove := EdgeTable.move EdgeTable.action254 1728478 131005 (by checked_rfl)
+
+def maskMove121 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 23518 15279 (by checked_rfl)
+
+def maskMove122 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154590 48886 (by checked_rfl)
+
+def maskMove123 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547806 48886 (by checked_rfl)
+
+def maskMove124 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678878 114554 (by checked_rfl)
+
+def maskMove125 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1072094 61115 (by checked_rfl)
+
+def maskMove126 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203166 122746 (by checked_rfl)
+
+def maskMove127 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596382 122746 (by checked_rfl)
+
+def maskMove128 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1727454 131004 (by checked_rfl)
+
+def maskMove129 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 2046 2046 (by checked_rfl)
+
+def maskMove130 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138206 44526 (by checked_rfl)
+
+def maskMove131 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 662494 112110 (by checked_rfl)
+
+def maskMove132 : CheckedMaskMove := EdgeTable.move EdgeTable.action558 1186782 114490 (by checked_rfl)
+
+def maskMove133 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711070 128956 (by checked_rfl)
+
+def maskMove134 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055710 59126 (by checked_rfl)
+
+def maskMove135 : CheckedMaskMove := EdgeTable.move EdgeTable.action241 1579998 114490 (by checked_rfl)
+
+def maskMove136 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 663550 112638 (by checked_rfl)
+
+def maskMove137 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531422 44526 (by checked_rfl)
+
+def maskMove138 : CheckedMaskMove := EdgeTable.move EdgeTable.action40 2046 2046 (by checked_rfl)
+
+def maskMove139 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 138206 44526 (by checked_rfl)
+
+def maskMove140 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 662494 112110 (by checked_rfl)
+
+def maskMove141 : CheckedMaskMove := EdgeTable.move EdgeTable.action606 1186782 114490 (by checked_rfl)
+
+def maskMove142 : CheckedMaskMove := EdgeTable.move EdgeTable.action607 1579998 114490 (by checked_rfl)
+
+def maskMove143 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 139262 45054 (by checked_rfl)
+
+def maskMove144 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 532478 45054 (by checked_rfl)
+
+def maskMove145 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1581054 120830 (by checked_rfl)
+
+def maskMove146 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597438 122878 (by checked_rfl)
+
+def maskMove147 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1187838 120830 (by checked_rfl)
+
+def maskMove148 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1204222 122878 (by checked_rfl)
+
+def maskMove149 : CheckedMaskMove := EdgeTable.move EdgeTable.action372 662494 112110 (by checked_rfl)
+
+def maskMove150 : CheckedMaskMove := EdgeTable.move EdgeTable.action608 1711070 128956 (by checked_rfl)
+
+def maskMove151 : CheckedMaskMove := EdgeTable.move EdgeTable.action424 2046 2046 (by checked_rfl)
+
+def maskMove152 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532478 45054 (by checked_rfl)
+
+def maskMove153 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548862 49150 (by checked_rfl)
+
+def maskMove154 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1581054 120830 (by checked_rfl)
+
+def maskMove155 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1597438 122878 (by checked_rfl)
+
+def maskMove156 : CheckedMaskMove := EdgeTable.move EdgeTable.action609 24542 15869 (by checked_rfl)
+
+def maskMove157 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 547806 48886 (by checked_rfl)
+
+def maskMove158 : CheckedMaskMove := EdgeTable.move EdgeTable.action253 679902 114558 (by checked_rfl)
+
+def maskMove159 : CheckedMaskMove := EdgeTable.move EdgeTable.action50 1073118 61309 (by checked_rfl)
+
+def maskMove160 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1596382 122746 (by checked_rfl)
+
+def maskMove161 : CheckedMaskMove := EdgeTable.move EdgeTable.action610 1728478 131005 (by checked_rfl)
+
+def maskMove162 : CheckedMaskMove := EdgeTable.move EdgeTable.action233 663518 112126 (by checked_rfl)
+
+def maskMove163 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1712094 128958 (by checked_rfl)
+
+def maskMove164 : CheckedMaskMove := EdgeTable.move EdgeTable.action406 1056734 59134 (by checked_rfl)
+
+def maskMove165 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056766 59390 (by checked_rfl)
+
+def maskMove166 : CheckedMaskMove := EdgeTable.move EdgeTable.action7 1073150 61438 (by checked_rfl)
+
+def maskMove167 : CheckedMaskMove := EdgeTable.move EdgeTable.action589 1072094 61115 (by checked_rfl)
+
+def maskMove168 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1055710 59126 (by checked_rfl)
+
+def maskMove169 : CheckedMaskMove := EdgeTable.move EdgeTable.action49 23518 15279 (by checked_rfl)
+
+def maskMove170 : CheckedMaskMove := EdgeTable.move EdgeTable.action184 1072094 61115 (by checked_rfl)
+
+def maskMove171 : CheckedMaskMove := EdgeTable.move EdgeTable.action611 1711070 128956 (by checked_rfl)
+
+def maskMove172 : CheckedMaskMove := EdgeTable.move EdgeTable.action40 2047 2047 (by checked_rfl)
+
+def maskMove173 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 7167 7167 (by checked_rfl)
+
+def maskMove174 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 8191 8191 (by checked_rfl)
+
+def maskMove175 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 23551 15871 (by checked_rfl)
+
+def maskMove176 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 24575 16383 (by checked_rfl)
+
+def maskMove177 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138239 44543 (by checked_rfl)
+
+def maskMove178 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 139263 45055 (by checked_rfl)
+
+def maskMove179 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154623 48895 (by checked_rfl)
+
+def maskMove180 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 155647 49151 (by checked_rfl)
+
+def maskMove181 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531455 44543 (by checked_rfl)
+
+def maskMove182 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 532479 45055 (by checked_rfl)
+
+def maskMove183 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547839 48895 (by checked_rfl)
+
+def maskMove184 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 548863 49151 (by checked_rfl)
+
+def maskMove185 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 662527 112127 (by checked_rfl)
+
+def maskMove186 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 663551 112639 (by checked_rfl)
+
+def maskMove187 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678911 114559 (by checked_rfl)
+
+def maskMove188 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 679935 114687 (by checked_rfl)
+
+def maskMove189 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055743 59135 (by checked_rfl)
+
+def maskMove190 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1056767 59391 (by checked_rfl)
+
+def maskMove191 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1072127 61311 (by checked_rfl)
+
+def maskMove192 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1073151 61439 (by checked_rfl)
+
+def maskMove193 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186815 120703 (by checked_rfl)
+
+def maskMove194 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1187839 120831 (by checked_rfl)
+
+def maskMove195 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203199 122751 (by checked_rfl)
+
+def maskMove196 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1204223 122879 (by checked_rfl)
+
+def maskMove197 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1580031 120703 (by checked_rfl)
+
+def maskMove198 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1581055 120831 (by checked_rfl)
+
+def maskMove199 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596415 122751 (by checked_rfl)
+
+def maskMove200 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1597439 122879 (by checked_rfl)
+
+def maskMove201 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711103 128959 (by checked_rfl)
+
+def maskMove202 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712127 129023 (by checked_rfl)
+
+def maskMove203 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1727487 131007 (by checked_rfl)
+
+def maskMove204 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1728511 131071 (by checked_rfl)
+
+def maskMove205 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 2047 2047 (by checked_rfl)
+
+def maskMove206 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 23519 15343 (by checked_rfl)
+
+def maskMove207 : CheckedMaskMove := EdgeTable.move EdgeTable.action531 24543 15871 (by checked_rfl)
+
+def maskMove208 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154591 48887 (by checked_rfl)
+
+def maskMove209 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 155615 48895 (by checked_rfl)
+
+def maskMove210 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547807 48887 (by checked_rfl)
+
+def maskMove211 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548831 48895 (by checked_rfl)
+
+def maskMove212 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678879 114555 (by checked_rfl)
+
+def maskMove213 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 679903 114559 (by checked_rfl)
+
+def maskMove214 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1072095 61179 (by checked_rfl)
+
+def maskMove215 : CheckedMaskMove := EdgeTable.move EdgeTable.action7 1073119 61311 (by checked_rfl)
+
+def maskMove216 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203167 122747 (by checked_rfl)
+
+def maskMove217 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1204191 122751 (by checked_rfl)
+
+def maskMove218 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596383 122747 (by checked_rfl)
+
+def maskMove219 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1597407 122751 (by checked_rfl)
+
+def maskMove220 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1727455 131005 (by checked_rfl)
+
+def maskMove221 : CheckedMaskMove := EdgeTable.move EdgeTable.action215 1728479 131007 (by checked_rfl)
+
+def maskMove222 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 2047 2047 (by checked_rfl)
+
+def maskMove223 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138207 44527 (by checked_rfl)
+
+def maskMove224 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 139231 44543 (by checked_rfl)
+
+def maskMove225 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 662495 112111 (by checked_rfl)
+
+def maskMove226 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 663519 112127 (by checked_rfl)
+
+def maskMove227 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186783 120699 (by checked_rfl)
+
+def maskMove228 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1187807 120703 (by checked_rfl)
+
+def maskMove229 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711071 128957 (by checked_rfl)
+
+def maskMove230 : CheckedMaskMove := EdgeTable.move EdgeTable.action215 1712095 128959 (by checked_rfl)
+
+def maskMove231 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055711 59127 (by checked_rfl)
+
+def maskMove232 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056735 59135 (by checked_rfl)
+
+def maskMove233 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1579999 120699 (by checked_rfl)
+
+def maskMove234 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1581023 120703 (by checked_rfl)
+
+def maskMove235 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 663551 112639 (by checked_rfl)
+
+def maskMove236 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 8159 7167 (by checked_rfl)
+
+def maskMove237 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532447 44543 (by checked_rfl)
+
+def maskMove238 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 139263 45055 (by checked_rfl)
+
+def maskMove239 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 532479 45055 (by checked_rfl)
+
+def maskMove240 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1581055 120831 (by checked_rfl)
+
+def maskMove241 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597439 122879 (by checked_rfl)
+
+def maskMove242 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531423 44527 (by checked_rfl)
+
+def maskMove243 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 23551 15871 (by checked_rfl)
+
+def maskMove244 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1072127 61311 (by checked_rfl)
 
 end EN.Certificate.ReplayDegreeMaskMoves.Rows13440
 end
@@ -3235,2661 +831,669 @@ namespace EN.Certificate.ReplayDegreeMaskMoves.Rows13632
 
 set_option maxRecDepth 30000
 
-def maskMove0 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[1, 0, 2, 3, 4, 5], #[1, 0, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove1 : CheckedMaskMove where
-  level := 5
-  source := 7167
-  destination := 7167
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove2 : CheckedMaskMove where
-  level := 5
-  source := 8191
-  destination := 8191
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove3 : CheckedMaskMove where
-  level := 5
-  source := 23551
-  destination := 15871
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove4 : CheckedMaskMove where
-  level := 5
-  source := 24575
-  destination := 16383
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove5 : CheckedMaskMove where
-  level := 5
-  source := 138239
-  destination := 44543
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove6 : CheckedMaskMove where
-  level := 5
-  source := 139263
-  destination := 45055
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove7 : CheckedMaskMove where
-  level := 5
-  source := 154623
-  destination := 48895
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove8 : CheckedMaskMove where
-  level := 5
-  source := 155647
-  destination := 49151
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove9 : CheckedMaskMove where
-  level := 5
-  source := 531455
-  destination := 44543
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove10 : CheckedMaskMove where
-  level := 5
-  source := 532479
-  destination := 45055
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove11 : CheckedMaskMove where
-  level := 5
-  source := 547839
-  destination := 48895
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove12 : CheckedMaskMove where
-  level := 5
-  source := 548863
-  destination := 49151
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove13 : CheckedMaskMove where
-  level := 5
-  source := 662527
-  destination := 112127
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove14 : CheckedMaskMove where
-  level := 5
-  source := 663551
-  destination := 112639
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove15 : CheckedMaskMove where
-  level := 5
-  source := 678911
-  destination := 114559
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove16 : CheckedMaskMove where
-  level := 5
-  source := 679935
-  destination := 114687
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove17 : CheckedMaskMove where
-  level := 5
-  source := 1055743
-  destination := 59135
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove18 : CheckedMaskMove where
-  level := 5
-  source := 1056767
-  destination := 59391
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove19 : CheckedMaskMove where
-  level := 5
-  source := 1072127
-  destination := 61311
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove20 : CheckedMaskMove where
-  level := 5
-  source := 1073151
-  destination := 61439
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove21 : CheckedMaskMove where
-  level := 5
-  source := 1186815
-  destination := 120703
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove22 : CheckedMaskMove where
-  level := 5
-  source := 1187839
-  destination := 120831
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove23 : CheckedMaskMove where
-  level := 5
-  source := 1203199
-  destination := 122751
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove24 : CheckedMaskMove where
-  level := 5
-  source := 1204223
-  destination := 122879
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove25 : CheckedMaskMove where
-  level := 5
-  source := 1580031
-  destination := 120703
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove26 : CheckedMaskMove where
-  level := 5
-  source := 1581055
-  destination := 120831
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove27 : CheckedMaskMove where
-  level := 5
-  source := 1596415
-  destination := 122751
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove28 : CheckedMaskMove where
-  level := 5
-  source := 1597439
-  destination := 122879
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove29 : CheckedMaskMove where
-  level := 5
-  source := 1711103
-  destination := 128959
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove30 : CheckedMaskMove where
-  level := 5
-  source := 1712127
-  destination := 129023
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove31 : CheckedMaskMove where
-  level := 5
-  source := 1727487
-  destination := 131007
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove32 : CheckedMaskMove where
-  level := 5
-  source := 1728511
-  destination := 131071
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove33 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove34 : CheckedMaskMove where
-  level := 5
-  source := 23519
-  destination := 15343
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove35 : CheckedMaskMove where
-  level := 5
-  source := 24543
-  destination := 15871
-  witness := ⟨#[2, 0, 1, 3, 4, 5, 6], #[1, 2, 0, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove36 : CheckedMaskMove where
-  level := 5
-  source := 154591
-  destination := 48887
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove37 : CheckedMaskMove where
-  level := 5
-  source := 155615
-  destination := 48895
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove38 : CheckedMaskMove where
-  level := 5
-  source := 547807
-  destination := 48887
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove39 : CheckedMaskMove where
-  level := 5
-  source := 548831
-  destination := 48895
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove40 : CheckedMaskMove where
-  level := 5
-  source := 678879
-  destination := 114555
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove41 : CheckedMaskMove where
-  level := 5
-  source := 679903
-  destination := 114559
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove42 : CheckedMaskMove where
-  level := 5
-  source := 1072095
-  destination := 61179
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove43 : CheckedMaskMove where
-  level := 5
-  source := 1073119
-  destination := 61311
-  witness := ⟨#[2, 0, 1, 5, 6, 3, 4], #[1, 2, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove44 : CheckedMaskMove where
-  level := 5
-  source := 1203167
-  destination := 122747
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove45 : CheckedMaskMove where
-  level := 5
-  source := 1204191
-  destination := 122751
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove46 : CheckedMaskMove where
-  level := 5
-  source := 1596383
-  destination := 122747
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove47 : CheckedMaskMove where
-  level := 5
-  source := 1597407
-  destination := 122751
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove48 : CheckedMaskMove where
-  level := 5
-  source := 1727455
-  destination := 131005
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove49 : CheckedMaskMove where
-  level := 5
-  source := 1728479
-  destination := 131007
-  witness := ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove50 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove51 : CheckedMaskMove where
-  level := 5
-  source := 138207
-  destination := 44527
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove52 : CheckedMaskMove where
-  level := 5
-  source := 139231
-  destination := 44543
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove53 : CheckedMaskMove where
-  level := 5
-  source := 662495
-  destination := 112111
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove54 : CheckedMaskMove where
-  level := 5
-  source := 663519
-  destination := 112127
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove55 : CheckedMaskMove where
-  level := 5
-  source := 1186783
-  destination := 120699
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove56 : CheckedMaskMove where
-  level := 5
-  source := 1187807
-  destination := 120703
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove57 : CheckedMaskMove where
-  level := 5
-  source := 1711071
-  destination := 128957
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove58 : CheckedMaskMove where
-  level := 5
-  source := 1712095
-  destination := 128959
-  witness := ⟨#[1, 0, 3, 4, 5, 6, 2], #[1, 0, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove59 : CheckedMaskMove where
-  level := 5
-  source := 1055711
-  destination := 59127
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove60 : CheckedMaskMove where
-  level := 5
-  source := 1056735
-  destination := 59135
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove61 : CheckedMaskMove where
-  level := 5
-  source := 1579999
-  destination := 120699
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove62 : CheckedMaskMove where
-  level := 5
-  source := 1581023
-  destination := 120703
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove63 : CheckedMaskMove where
-  level := 5
-  source := 8159
-  destination := 7167
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove64 : CheckedMaskMove where
-  level := 5
-  source := 24543
-  destination := 15871
-  witness := ⟨#[1, 0, 2, 3, 4, 6, 5], #[1, 0, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove65 : CheckedMaskMove where
-  level := 5
-  source := 532447
-  destination := 44543
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove66 : CheckedMaskMove where
-  level := 5
-  source := 1073119
-  destination := 61311
-  witness := ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove67 : CheckedMaskMove where
-  level := 5
-  source := 138207
-  destination := 44527
-  witness := ⟨#[1, 0, 3, 2, 4, 6, 5], #[1, 0, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove68 : CheckedMaskMove where
-  level := 5
-  source := 662495
-  destination := 112111
-  witness := ⟨#[1, 0, 4, 2, 3, 6, 5], #[1, 0, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove69 : CheckedMaskMove where
-  level := 5
-  source := 531423
-  destination := 44527
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove70 : CheckedMaskMove where
-  level := 5
-  source := 23551
-  destination := 15871
-  witness := ⟨#[0, 1, 2, 3, 4, 6, 5], #[0, 1, 2, 3, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove71 : CheckedMaskMove where
-  level := 5
-  source := 139263
-  destination := 45055
-  witness := ⟨#[0, 1, 3, 2, 4, 6, 5], #[0, 1, 3, 2, 4, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove72 : CheckedMaskMove where
-  level := 5
-  source := 532479
-  destination := 45055
-  witness := ⟨#[0, 1, 3, 4, 2, 6, 5], #[0, 1, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove73 : CheckedMaskMove where
-  level := 5
-  source := 663551
-  destination := 112639
-  witness := ⟨#[0, 1, 4, 2, 3, 6, 5], #[0, 1, 3, 4, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove74 : CheckedMaskMove where
-  level := 5
-  source := 1072127
-  destination := 61311
-  witness := ⟨#[0, 1, 2, 5, 6, 4, 3], #[0, 1, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove75 : CheckedMaskMove where
-  level := 5
-  source := 1581055
-  destination := 120831
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove76 : CheckedMaskMove where
-  level := 5
-  source := 1597439
-  destination := 122879
-  witness := ⟨#[0, 1, 3, 5, 4, 6, 2], #[0, 1, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove77 : CheckedMaskMove where
-  level := 5
-  source := 1187839
-  destination := 120831
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove78 : CheckedMaskMove where
-  level := 5
-  source := 1204223
-  destination := 122879
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove79 : CheckedMaskMove where
-  level := 4
-  source := 2047
-  destination := 2047
-  witness := ⟨#[1, 0, 2, 4, 3, 5], #[1, 0, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove80 : CheckedMaskMove where
-  level := 5
-  source := 532479
-  destination := 45055
-  witness := ⟨#[1, 0, 3, 4, 2, 6, 5], #[1, 0, 4, 2, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove81 : CheckedMaskMove where
-  level := 5
-  source := 548863
-  destination := 49151
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove82 : CheckedMaskMove where
-  level := 5
-  source := 1581055
-  destination := 120831
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove83 : CheckedMaskMove where
-  level := 5
-  source := 1597439
-  destination := 122879
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove84 : CheckedMaskMove where
-  level := 5
-  source := 24543
-  destination := 15871
-  witness := ⟨#[1, 0, 2, 4, 3, 6, 5], #[1, 0, 2, 4, 3, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove85 : CheckedMaskMove where
-  level := 5
-  source := 547807
-  destination := 48887
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove86 : CheckedMaskMove where
-  level := 5
-  source := 679903
-  destination := 114559
-  witness := ⟨#[1, 0, 2, 5, 4, 6, 3], #[1, 0, 2, 6, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove87 : CheckedMaskMove where
-  level := 5
-  source := 1073119
-  destination := 61311
-  witness := ⟨#[1, 0, 2, 6, 5, 4, 3], #[1, 0, 2, 6, 5, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove88 : CheckedMaskMove where
-  level := 5
-  source := 1596383
-  destination := 122747
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove89 : CheckedMaskMove where
-  level := 5
-  source := 1728479
-  destination := 131007
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove90 : CheckedMaskMove where
-  level := 5
-  source := 663519
-  destination := 112127
-  witness := ⟨#[1, 0, 4, 3, 2, 6, 5], #[1, 0, 4, 3, 2, 6, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove91 : CheckedMaskMove where
-  level := 5
-  source := 1712095
-  destination := 128959
-  witness := ⟨#[1, 0, 3, 5, 4, 6, 2], #[1, 0, 6, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove92 : CheckedMaskMove where
-  level := 5
-  source := 1056735
-  destination := 59135
-  witness := ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove93 : CheckedMaskMove where
-  level := 5
-  source := 1579999
-  destination := 120699
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove94 : CheckedMaskMove where
-  level := 5
-  source := 1056767
-  destination := 59391
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove95 : CheckedMaskMove where
-  level := 5
-  source := 1073151
-  destination := 61439
-  witness := ⟨#[1, 0, 2, 5, 6, 4, 3], #[1, 0, 2, 6, 5, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove96 : CheckedMaskMove where
-  level := 5
-  source := 1072095
-  destination := 61179
-  witness := ⟨#[2, 1, 0, 5, 6, 3, 4], #[2, 1, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove97 : CheckedMaskMove where
-  level := 5
-  source := 1055711
-  destination := 59127
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove98 : CheckedMaskMove where
-  level := 5
-  source := 23519
-  destination := 15343
-  witness := ⟨#[1, 2, 0, 4, 3, 5, 6], #[2, 0, 1, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove99 : CheckedMaskMove where
-  level := 5
-  source := 1072095
-  destination := 61179
-  witness := ⟨#[1, 2, 0, 6, 5, 3, 4], #[2, 0, 1, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove100 : CheckedMaskMove where
-  level := 4
-  source := 4060
-  destination := 4060
-  witness := ⟨#[3, 4, 5, 0, 1, 2], #[3, 4, 5, 0, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove101 : CheckedMaskMove where
-  level := 5
-  source := 15292
-  destination := 15292
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove102 : CheckedMaskMove where
-  level := 5
-  source := 16316
-  destination := 16316
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove103 : CheckedMaskMove where
-  level := 5
-  source := 31676
-  destination := 16316
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove104 : CheckedMaskMove where
-  level := 5
-  source := 32700
-  destination := 32700
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove105 : CheckedMaskMove where
-  level := 5
-  source := 146364
-  destination := 61116
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove106 : CheckedMaskMove where
-  level := 5
-  source := 147388
-  destination := 61372
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove107 : CheckedMaskMove where
-  level := 5
-  source := 162748
-  destination := 61372
-  witness := ⟨#[0, 2, 1, 3, 5, 6, 4], #[0, 2, 1, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove108 : CheckedMaskMove where
-  level := 5
-  source := 163772
-  destination := 65468
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove109 : CheckedMaskMove where
-  level := 5
-  source := 539580
-  destination := 61116
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove110 : CheckedMaskMove where
-  level := 5
-  source := 540604
-  destination := 61372
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove111 : CheckedMaskMove where
-  level := 5
-  source := 555964
-  destination := 61372
-  witness := ⟨#[0, 2, 1, 5, 3, 6, 4], #[0, 2, 1, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove112 : CheckedMaskMove where
-  level := 5
-  source := 556988
-  destination := 65468
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove113 : CheckedMaskMove where
-  level := 5
-  source := 670652
-  destination := 61372
-  witness := ⟨#[3, 5, 6, 0, 1, 2, 4], #[3, 4, 5, 0, 6, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove114 : CheckedMaskMove where
-  level := 5
-  source := 671676
-  destination := 128956
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove115 : CheckedMaskMove where
-  level := 5
-  source := 687036
-  destination := 128956
-  witness := ⟨#[0, 2, 1, 4, 5, 6, 3], #[0, 2, 1, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove116 : CheckedMaskMove where
-  level := 5
-  source := 688060
-  destination := 131004
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove117 : CheckedMaskMove where
-  level := 5
-  source := 1063868
-  destination := 61116
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove118 : CheckedMaskMove where
-  level := 5
-  source := 1064892
-  destination := 61372
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove119 : CheckedMaskMove where
-  level := 5
-  source := 1080252
-  destination := 61372
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove120 : CheckedMaskMove where
-  level := 5
-  source := 1081276
-  destination := 65468
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove121 : CheckedMaskMove where
-  level := 5
-  source := 1194940
-  destination := 61372
-  witness := ⟨#[3, 5, 6, 0, 2, 1, 4], #[3, 5, 4, 0, 6, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove122 : CheckedMaskMove where
-  level := 5
-  source := 1195964
-  destination := 128956
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove123 : CheckedMaskMove where
-  level := 5
-  source := 1211324
-  destination := 128956
-  witness := ⟨#[0, 2, 1, 4, 6, 5, 3], #[0, 2, 1, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove124 : CheckedMaskMove where
-  level := 5
-  source := 1212348
-  destination := 131004
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove125 : CheckedMaskMove where
-  level := 5
-  source := 1588156
-  destination := 61372
-  witness := ⟨#[3, 5, 6, 2, 0, 1, 4], #[4, 5, 3, 0, 6, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove126 : CheckedMaskMove where
-  level := 5
-  source := 1589180
-  destination := 128956
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove127 : CheckedMaskMove where
-  level := 5
-  source := 1604540
-  destination := 128956
-  witness := ⟨#[0, 2, 1, 6, 4, 5, 3], #[0, 2, 1, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove128 : CheckedMaskMove where
-  level := 5
-  source := 1605564
-  destination := 131004
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove129 : CheckedMaskMove where
-  level := 5
-  source := 1719228
-  destination := 65468
-  witness := ⟨#[3, 5, 6, 0, 1, 2, 4], #[3, 4, 5, 0, 6, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove130 : CheckedMaskMove where
-  level := 5
-  source := 1720252
-  destination := 131004
-  witness := ⟨#[4, 5, 6, 0, 1, 2, 3], #[3, 4, 5, 6, 0, 1, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove131 : CheckedMaskMove where
-  level := 5
-  source := 1735612
-  destination := 131004
-  witness := ⟨#[4, 6, 5, 0, 1, 2, 3], #[3, 4, 5, 6, 0, 2, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove132 : CheckedMaskMove where
-  level := 5
-  source := 1736636
-  destination := 259903
-  witness := ⟨#[1, 2, 3, 4, 5, 6, 0], #[6, 0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove133 : CheckedMaskMove where
-  level := 4
-  source := 4060
-  destination := 4060
-  witness := ⟨#[3, 5, 4, 0, 2, 1], #[3, 5, 4, 0, 2, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove134 : CheckedMaskMove where
-  level := 5
-  source := 16284
-  destination := 15292
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove135 : CheckedMaskMove where
-  level := 5
-  source := 32668
-  destination := 16316
-  witness := ⟨#[2, 0, 1, 3, 4, 5, 6], #[1, 2, 0, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove136 : CheckedMaskMove where
-  level := 5
-  source := 147356
-  destination := 61116
-  witness := ⟨#[5, 3, 6, 0, 1, 2, 4], #[3, 4, 5, 1, 6, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove137 : CheckedMaskMove where
-  level := 5
-  source := 163740
-  destination := 61372
-  witness := ⟨#[2, 0, 1, 3, 5, 6, 4], #[1, 2, 0, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove138 : CheckedMaskMove where
-  level := 5
-  source := 540572
-  destination := 61116
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove139 : CheckedMaskMove where
-  level := 5
-  source := 556956
-  destination := 61372
-  witness := ⟨#[2, 0, 1, 5, 3, 6, 4], #[1, 2, 0, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove140 : CheckedMaskMove where
-  level := 5
-  source := 671644
-  destination := 61372
-  witness := ⟨#[5, 3, 6, 0, 1, 2, 4], #[3, 4, 5, 1, 6, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove141 : CheckedMaskMove where
-  level := 5
-  source := 688028
-  destination := 128956
-  witness := ⟨#[6, 4, 5, 0, 1, 2, 3], #[3, 4, 5, 6, 1, 2, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove142 : CheckedMaskMove where
-  level := 5
-  source := 1064860
-  destination := 61116
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove143 : CheckedMaskMove where
-  level := 5
-  source := 1081244
-  destination := 61372
-  witness := ⟨#[2, 0, 1, 5, 6, 3, 4], #[1, 2, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove144 : CheckedMaskMove where
-  level := 5
-  source := 1195932
-  destination := 61372
-  witness := ⟨#[5, 3, 6, 0, 2, 1, 4], #[3, 5, 4, 1, 6, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove145 : CheckedMaskMove where
-  level := 5
-  source := 1212316
-  destination := 128956
-  witness := ⟨#[6, 4, 5, 0, 2, 1, 3], #[3, 5, 4, 6, 1, 2, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove146 : CheckedMaskMove where
-  level := 5
-  source := 1589148
-  destination := 61372
-  witness := ⟨#[5, 3, 6, 2, 0, 1, 4], #[4, 5, 3, 1, 6, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove147 : CheckedMaskMove where
-  level := 5
-  source := 1605532
-  destination := 128956
-  witness := ⟨#[2, 0, 1, 6, 4, 5, 3], #[1, 2, 0, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove148 : CheckedMaskMove where
-  level := 5
-  source := 1720220
-  destination := 65468
-  witness := ⟨#[5, 3, 6, 0, 1, 2, 4], #[3, 4, 5, 1, 6, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove149 : CheckedMaskMove where
-  level := 5
-  source := 1736604
-  destination := 131004
-  witness := ⟨#[6, 4, 5, 0, 1, 2, 3], #[3, 4, 5, 6, 1, 2, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove150 : CheckedMaskMove where
-  level := 4
-  source := 4060
-  destination := 4060
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove151 : CheckedMaskMove where
-  level := 4
-  source := 4060
-  destination := 4060
-  witness := ⟨#[0, 2, 1, 3, 4, 5], #[0, 2, 1, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove152 : CheckedMaskMove where
-  level := 5
-  source := 540572
-  destination := 61116
-  witness := ⟨#[5, 3, 6, 1, 0, 2, 4], #[4, 3, 5, 1, 6, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove153 : CheckedMaskMove where
-  level := 5
-  source := 1605532
-  destination := 128956
-  witness := ⟨#[6, 4, 5, 2, 0, 1, 3], #[4, 5, 3, 6, 1, 2, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove154 : CheckedMaskMove where
-  level := 4
-  source := 4060
-  destination := 4060
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove155 : CheckedMaskMove where
-  level := 5
-  source := 146332
-  destination := 15292
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove156 : CheckedMaskMove where
-  level := 5
-  source := 162716
-  destination := 61116
-  witness := ⟨#[5, 6, 3, 0, 1, 2, 4], #[3, 4, 5, 2, 6, 0, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove157 : CheckedMaskMove where
-  level := 5
-  source := 670620
-  destination := 16316
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove158 : CheckedMaskMove where
-  level := 5
-  source := 687004
-  destination := 61372
-  witness := ⟨#[5, 6, 3, 0, 1, 2, 4], #[3, 4, 5, 2, 6, 0, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove159 : CheckedMaskMove where
-  level := 5
-  source := 1194908
-  destination := 16316
-  witness := ⟨#[3, 4, 5, 0, 2, 1, 6], #[3, 5, 4, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove160 : CheckedMaskMove where
-  level := 5
-  source := 1211292
-  destination := 61372
-  witness := ⟨#[5, 6, 3, 0, 2, 1, 4], #[3, 5, 4, 2, 6, 0, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove161 : CheckedMaskMove where
-  level := 5
-  source := 1719196
-  destination := 32700
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove162 : CheckedMaskMove where
-  level := 5
-  source := 1735580
-  destination := 65468
-  witness := ⟨#[5, 6, 3, 0, 1, 2, 4], #[3, 4, 5, 2, 6, 0, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove163 : CheckedMaskMove where
-  level := 5
-  source := 1063836
-  destination := 15292
-  witness := ⟨#[3, 4, 5, 1, 2, 0, 6], #[5, 3, 4, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove164 : CheckedMaskMove where
-  level := 5
-  source := 1080220
-  destination := 61116
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove165 : CheckedMaskMove where
-  level := 5
-  source := 1588124
-  destination := 16316
-  witness := ⟨#[3, 4, 5, 2, 0, 1, 6], #[4, 5, 3, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove166 : CheckedMaskMove where
-  level := 5
-  source := 1604508
-  destination := 61372
-  witness := ⟨#[5, 6, 3, 2, 0, 1, 4], #[4, 5, 3, 2, 6, 0, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove167 : CheckedMaskMove where
-  level := 4
-  source := 4060
-  destination := 4060
-  witness := ⟨#[4, 3, 5, 1, 0, 2], #[4, 3, 5, 1, 0, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove168 : CheckedMaskMove where
-  level := 5
-  source := 540604
-  destination := 61372
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove169 : CheckedMaskMove where
-  level := 5
-  source := 556988
-  destination := 65468
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove170 : CheckedMaskMove where
-  level := 5
-  source := 687036
-  destination := 128956
-  witness := ⟨#[4, 6, 5, 0, 1, 2, 3], #[3, 4, 5, 6, 0, 2, 1]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove171 : CheckedMaskMove where
-  level := 5
-  source := 1589180
-  destination := 128956
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove172 : CheckedMaskMove where
-  level := 5
-  source := 1605564
-  destination := 131004
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove173 : CheckedMaskMove where
-  level := 5
-  source := 31644
-  destination := 15292
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove174 : CheckedMaskMove where
-  level := 5
-  source := 32668
-  destination := 16316
-  witness := ⟨#[2, 0, 1, 4, 3, 5, 6], #[1, 2, 0, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove175 : CheckedMaskMove where
-  level := 5
-  source := 555932
-  destination := 61116
-  witness := ⟨#[6, 5, 3, 1, 0, 2, 4], #[4, 3, 5, 2, 6, 1, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove176 : CheckedMaskMove where
-  level := 5
-  source := 688028
-  destination := 128956
-  witness := ⟨#[6, 4, 5, 1, 0, 2, 3], #[4, 3, 5, 6, 1, 2, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove177 : CheckedMaskMove where
-  level := 5
-  source := 1081244
-  destination := 61372
-  witness := ⟨#[2, 0, 1, 6, 5, 3, 4], #[1, 2, 0, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove178 : CheckedMaskMove where
-  level := 5
-  source := 1212316
-  destination := 128956
-  witness := ⟨#[2, 0, 1, 4, 6, 5, 3], #[1, 2, 0, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove179 : CheckedMaskMove where
-  level := 5
-  source := 1604508
-  destination := 61372
-  witness := ⟨#[6, 5, 3, 2, 0, 1, 4], #[4, 5, 3, 2, 6, 1, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove180 : CheckedMaskMove where
-  level := 5
-  source := 1736604
-  destination := 131004
-  witness := ⟨#[6, 4, 5, 1, 0, 2, 3], #[4, 3, 5, 6, 1, 2, 0]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove181 : CheckedMaskMove where
-  level := 4
-  source := 4061
-  destination := 4061
-  witness := ⟨#[1, 0, 2, 3, 4, 5], #[1, 0, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove182 : CheckedMaskMove where
-  level := 5
-  source := 15293
-  destination := 15293
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove183 : CheckedMaskMove where
-  level := 5
-  source := 16317
-  destination := 16317
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove184 : CheckedMaskMove where
-  level := 5
-  source := 31677
-  destination := 16318
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove185 : CheckedMaskMove where
-  level := 5
-  source := 32701
-  destination := 32701
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove186 : CheckedMaskMove where
-  level := 5
-  source := 146365
-  destination := 61117
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove187 : CheckedMaskMove where
-  level := 5
-  source := 147389
-  destination := 61373
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove188 : CheckedMaskMove where
-  level := 5
-  source := 162749
-  destination := 61374
-  witness := ⟨#[0, 2, 1, 3, 5, 6, 4], #[0, 2, 1, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove189 : CheckedMaskMove where
-  level := 5
-  source := 163773
-  destination := 65469
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove190 : CheckedMaskMove where
-  level := 5
-  source := 539581
-  destination := 61117
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove191 : CheckedMaskMove where
-  level := 5
-  source := 540605
-  destination := 61373
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove192 : CheckedMaskMove where
-  level := 5
-  source := 555965
-  destination := 61374
-  witness := ⟨#[0, 2, 1, 5, 3, 6, 4], #[0, 2, 1, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove193 : CheckedMaskMove where
-  level := 5
-  source := 556989
-  destination := 65469
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove194 : CheckedMaskMove where
-  level := 5
-  source := 670653
-  destination := 122746
-  witness := ⟨#[2, 4, 5, 0, 1, 3, 6], #[3, 4, 0, 5, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove195 : CheckedMaskMove where
-  level := 5
-  source := 671677
-  destination := 128957
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove196 : CheckedMaskMove where
-  level := 5
-  source := 687037
-  destination := 128958
-  witness := ⟨#[0, 2, 1, 4, 5, 6, 3], #[0, 2, 1, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove197 : CheckedMaskMove where
-  level := 5
-  source := 688061
-  destination := 131005
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove198 : CheckedMaskMove where
-  level := 5
-  source := 1063869
-  destination := 61117
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove199 : CheckedMaskMove where
-  level := 5
-  source := 1064893
-  destination := 61373
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove200 : CheckedMaskMove where
-  level := 5
-  source := 1080253
-  destination := 61374
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove201 : CheckedMaskMove where
-  level := 5
-  source := 1081277
-  destination := 65469
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove202 : CheckedMaskMove where
-  level := 5
-  source := 1194941
-  destination := 122746
-  witness := ⟨#[2, 4, 5, 0, 3, 1, 6], #[3, 5, 0, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove203 : CheckedMaskMove where
-  level := 5
-  source := 1195965
-  destination := 128957
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove204 : CheckedMaskMove where
-  level := 5
-  source := 1211325
-  destination := 128958
-  witness := ⟨#[0, 2, 1, 4, 6, 5, 3], #[0, 2, 1, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove205 : CheckedMaskMove where
-  level := 5
-  source := 1212349
-  destination := 131005
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove206 : CheckedMaskMove where
-  level := 5
-  source := 1588157
-  destination := 122746
-  witness := ⟨#[2, 4, 5, 3, 0, 1, 6], #[4, 5, 0, 3, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove207 : CheckedMaskMove where
-  level := 5
-  source := 1589181
-  destination := 128957
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove208 : CheckedMaskMove where
-  level := 5
-  source := 1604541
-  destination := 128958
-  witness := ⟨#[0, 2, 1, 6, 4, 5, 3], #[0, 2, 1, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove209 : CheckedMaskMove where
-  level := 5
-  source := 1605565
-  destination := 131005
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove210 : CheckedMaskMove where
-  level := 5
-  source := 1719229
-  destination := 131004
-  witness := ⟨#[3, 4, 6, 0, 1, 2, 5], #[3, 4, 5, 0, 1, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove211 : CheckedMaskMove where
-  level := 5
-  source := 1720253
-  destination := 259963
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove212 : CheckedMaskMove where
-  level := 5
-  source := 1735613
-  destination := 259965
-  witness := ⟨#[0, 3, 2, 4, 5, 6, 1], #[0, 6, 2, 1, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove213 : CheckedMaskMove where
-  level := 5
-  source := 1736637
-  destination := 259967
-  witness := ⟨#[1, 2, 3, 4, 5, 6, 0], #[6, 0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove214 : CheckedMaskMove where
-  level := 4
-  source := 4061
-  destination := 4061
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove215 : CheckedMaskMove where
-  level := 5
-  source := 31645
-  destination := 15356
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove216 : CheckedMaskMove where
-  level := 5
-  source := 32669
-  destination := 16318
-  witness := ⟨#[2, 0, 1, 3, 4, 5, 6], #[1, 2, 0, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove217 : CheckedMaskMove where
-  level := 5
-  source := 162717
-  destination := 61180
-  witness := ⟨#[1, 2, 0, 3, 5, 6, 4], #[2, 0, 1, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove218 : CheckedMaskMove where
-  level := 5
-  source := 163741
-  destination := 61374
-  witness := ⟨#[2, 0, 1, 3, 5, 6, 4], #[1, 2, 0, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove219 : CheckedMaskMove where
-  level := 5
-  source := 555933
-  destination := 61180
-  witness := ⟨#[1, 2, 0, 5, 3, 6, 4], #[2, 0, 1, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove220 : CheckedMaskMove where
-  level := 5
-  source := 556957
-  destination := 61374
-  witness := ⟨#[2, 0, 1, 5, 3, 6, 4], #[1, 2, 0, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove221 : CheckedMaskMove where
-  level := 5
-  source := 687005
-  destination := 128892
-  witness := ⟨#[1, 2, 0, 4, 5, 6, 3], #[2, 0, 1, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove222 : CheckedMaskMove where
-  level := 5
-  source := 688029
-  destination := 128958
-  witness := ⟨#[2, 0, 1, 4, 5, 6, 3], #[1, 2, 0, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove223 : CheckedMaskMove where
-  level := 5
-  source := 1080221
-  destination := 61180
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove224 : CheckedMaskMove where
-  level := 5
-  source := 1081245
-  destination := 61374
-  witness := ⟨#[2, 0, 1, 5, 6, 3, 4], #[1, 2, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove225 : CheckedMaskMove where
-  level := 5
-  source := 1211293
-  destination := 128892
-  witness := ⟨#[1, 2, 0, 4, 6, 5, 3], #[2, 0, 1, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove226 : CheckedMaskMove where
-  level := 5
-  source := 1212317
-  destination := 128958
-  witness := ⟨#[2, 0, 1, 4, 6, 5, 3], #[1, 2, 0, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove227 : CheckedMaskMove where
-  level := 5
-  source := 1604509
-  destination := 128892
-  witness := ⟨#[1, 2, 0, 6, 4, 5, 3], #[2, 0, 1, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove228 : CheckedMaskMove where
-  level := 5
-  source := 1605533
-  destination := 128958
-  witness := ⟨#[2, 0, 1, 6, 4, 5, 3], #[1, 2, 0, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove229 : CheckedMaskMove where
-  level := 5
-  source := 1735581
-  destination := 259964
-  witness := ⟨#[0, 3, 1, 4, 5, 6, 2], #[0, 2, 6, 1, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove230 : CheckedMaskMove where
-  level := 5
-  source := 1736605
-  destination := 259965
-  witness := ⟨#[3, 0, 2, 4, 5, 6, 1], #[1, 6, 2, 0, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove231 : CheckedMaskMove where
-  level := 4
-  source := 4061
-  destination := 4061
-  witness := ⟨#[0, 1, 2, 5, 4, 3], #[0, 1, 2, 5, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove232 : CheckedMaskMove where
-  level := 5
-  source := 146333
-  destination := 48060
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove233 : CheckedMaskMove where
-  level := 5
-  source := 147357
-  destination := 61117
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove234 : CheckedMaskMove where
-  level := 5
-  source := 670621
-  destination := 49084
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove235 : CheckedMaskMove where
-  level := 5
-  source := 671645
-  destination := 122746
-  witness := ⟨#[4, 2, 5, 0, 1, 3, 6], #[3, 4, 1, 5, 0, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove236 : CheckedMaskMove where
-  level := 5
-  source := 1194909
-  destination := 49084
-  witness := ⟨#[3, 4, 5, 0, 2, 1, 6], #[3, 5, 4, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove237 : CheckedMaskMove where
-  level := 5
-  source := 1195933
-  destination := 122746
-  witness := ⟨#[4, 2, 5, 0, 3, 1, 6], #[3, 5, 1, 4, 0, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove238 : CheckedMaskMove where
-  level := 5
-  source := 1719197
-  destination := 65468
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove239 : CheckedMaskMove where
-  level := 5
-  source := 1720221
-  destination := 131004
-  witness := ⟨#[4, 3, 6, 0, 1, 2, 5], #[3, 4, 5, 1, 0, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove240 : CheckedMaskMove where
-  level := 5
-  source := 16285
-  destination := 15293
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove241 : CheckedMaskMove where
-  level := 5
-  source := 540573
-  destination := 61117
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove242 : CheckedMaskMove where
-  level := 5
-  source := 1064861
-  destination := 61117
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove243 : CheckedMaskMove where
-  level := 5
-  source := 1589149
-  destination := 122746
-  witness := ⟨#[4, 2, 5, 3, 0, 1, 6], #[4, 5, 1, 3, 0, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove244 : CheckedMaskMove where
-  level := 4
-  source := 4061
-  destination := 4061
-  witness := ⟨#[0, 1, 2, 3, 5, 4], #[0, 1, 2, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove245 : CheckedMaskMove where
-  level := 5
-  source := 539549
-  destination := 48060
-  witness := ⟨#[3, 4, 5, 1, 0, 2, 6], #[4, 3, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove246 : CheckedMaskMove where
-  level := 5
-  source := 1588125
-  destination := 49084
-  witness := ⟨#[3, 4, 5, 2, 0, 1, 6], #[4, 5, 3, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove247 : CheckedMaskMove where
-  level := 5
-  source := 1736605
-  destination := 259965
-  witness := ⟨#[2, 1, 3, 4, 5, 6, 0], #[6, 1, 0, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove248 : CheckedMaskMove where
-  level := 4
-  source := 4061
-  destination := 4061
-  witness := ⟨#[0, 1, 2, 4, 3, 5], #[0, 1, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove249 : CheckedMaskMove where
-  level := 5
-  source := 1063837
-  destination := 48060
-  witness := ⟨#[3, 4, 5, 1, 2, 0, 6], #[5, 3, 4, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove250 : CheckedMaskMove where
-  level := 4
-  source := 4061
-  destination := 4061
-  witness := ⟨#[1, 0, 2, 4, 3, 5], #[1, 0, 2, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove251 : CheckedMaskMove where
-  level := 5
-  source := 540605
-  destination := 61373
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove252 : CheckedMaskMove where
-  level := 5
-  source := 556989
-  destination := 65469
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove253 : CheckedMaskMove where
-  level := 5
-  source := 1589181
-  destination := 128957
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove254 : CheckedMaskMove where
-  level := 5
-  source := 1605565
-  destination := 131005
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove255 : CheckedMaskMove where
-  level := 5
-  source := 32669
-  destination := 16318
-  witness := ⟨#[2, 0, 1, 4, 3, 5, 6], #[1, 2, 0, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove256 : CheckedMaskMove where
-  level := 5
-  source := 555933
-  destination := 61180
-  witness := ⟨#[2, 1, 0, 5, 3, 6, 4], #[2, 1, 0, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove257 : CheckedMaskMove where
-  level := 5
-  source := 688029
-  destination := 128958
-  witness := ⟨#[2, 0, 1, 5, 4, 6, 3], #[1, 2, 0, 6, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove258 : CheckedMaskMove where
-  level := 5
-  source := 1081245
-  destination := 61374
-  witness := ⟨#[2, 0, 1, 6, 5, 3, 4], #[1, 2, 0, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove259 : CheckedMaskMove where
-  level := 5
-  source := 1604509
-  destination := 128892
-  witness := ⟨#[2, 1, 0, 6, 4, 5, 3], #[2, 1, 0, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove260 : CheckedMaskMove where
-  level := 5
-  source := 1736605
-  destination := 259965
-  witness := ⟨#[3, 0, 2, 5, 4, 6, 1], #[1, 6, 2, 0, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove261 : CheckedMaskMove where
-  level := 5
-  source := 671645
-  destination := 122746
-  witness := ⟨#[4, 2, 5, 1, 0, 3, 6], #[4, 3, 1, 5, 0, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove262 : CheckedMaskMove where
-  level := 5
-  source := 1720221
-  destination := 131004
-  witness := ⟨#[4, 3, 6, 1, 0, 2, 5], #[4, 3, 5, 1, 0, 6, 2]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove263 : CheckedMaskMove where
-  level := 5
-  source := 1064861
-  destination := 61117
-  witness := ⟨#[1, 0, 2, 6, 5, 3, 4], #[1, 0, 2, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove264 : CheckedMaskMove where
-  level := 5
-  source := 1588125
-  destination := 49084
-  witness := ⟨#[4, 3, 5, 2, 0, 1, 6], #[4, 5, 3, 1, 0, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove265 : CheckedMaskMove where
-  level := 5
-  source := 1735581
-  destination := 259964
-  witness := ⟨#[1, 2, 0, 4, 5, 6, 3], #[2, 0, 1, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove266 : CheckedMaskMove where
-  level := 5
-  source := 31645
-  destination := 15356
-  witness := ⟨#[1, 2, 0, 4, 3, 5, 6], #[2, 0, 1, 4, 3, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove267 : CheckedMaskMove where
-  level := 5
-  source := 687005
-  destination := 128892
-  witness := ⟨#[1, 2, 0, 5, 4, 6, 3], #[2, 0, 1, 6, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove268 : CheckedMaskMove where
-  level := 5
-  source := 1080221
-  destination := 61180
-  witness := ⟨#[1, 2, 0, 6, 5, 3, 4], #[2, 0, 1, 5, 6, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove269 : CheckedMaskMove where
-  level := 5
-  source := 1735581
-  destination := 259964
-  witness := ⟨#[1, 2, 0, 5, 4, 6, 3], #[2, 0, 1, 6, 4, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove270 : CheckedMaskMove where
-  level := 4
-  source := 4063
-  destination := 4063
-  witness := ⟨#[0, 1, 2, 3, 4, 5], #[0, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove271 : CheckedMaskMove where
-  level := 5
-  source := 15295
-  destination := 15295
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove272 : CheckedMaskMove where
-  level := 5
-  source := 16319
-  destination := 16319
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove273 : CheckedMaskMove where
-  level := 5
-  source := 31679
-  destination := 16319
-  witness := ⟨#[0, 2, 1, 3, 4, 5, 6], #[0, 2, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove274 : CheckedMaskMove where
-  level := 5
-  source := 32703
-  destination := 32703
-  witness := ⟨#[0, 1, 2, 3, 4, 5, 6], #[0, 1, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove275 : CheckedMaskMove where
-  level := 5
-  source := 146367
-  destination := 61119
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove276 : CheckedMaskMove where
-  level := 5
-  source := 147391
-  destination := 61375
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove277 : CheckedMaskMove where
-  level := 5
-  source := 162751
-  destination := 61375
-  witness := ⟨#[0, 2, 1, 3, 5, 6, 4], #[0, 2, 1, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove278 : CheckedMaskMove where
-  level := 5
-  source := 163775
-  destination := 65471
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove279 : CheckedMaskMove where
-  level := 5
-  source := 539583
-  destination := 61119
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove280 : CheckedMaskMove where
-  level := 5
-  source := 540607
-  destination := 61375
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove281 : CheckedMaskMove where
-  level := 5
-  source := 555967
-  destination := 61375
-  witness := ⟨#[0, 2, 1, 5, 3, 6, 4], #[0, 2, 1, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove282 : CheckedMaskMove where
-  level := 5
-  source := 556991
-  destination := 65471
-  witness := ⟨#[0, 1, 2, 5, 3, 6, 4], #[0, 1, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove283 : CheckedMaskMove where
-  level := 5
-  source := 670655
-  destination := 128831
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove284 : CheckedMaskMove where
-  level := 5
-  source := 671679
-  destination := 128959
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove285 : CheckedMaskMove where
-  level := 5
-  source := 687039
-  destination := 128959
-  witness := ⟨#[0, 2, 1, 4, 5, 6, 3], #[0, 2, 1, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove286 : CheckedMaskMove where
-  level := 5
-  source := 688063
-  destination := 131007
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove287 : CheckedMaskMove where
-  level := 5
-  source := 1063871
-  destination := 61119
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove288 : CheckedMaskMove where
-  level := 5
-  source := 1064895
-  destination := 61375
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove289 : CheckedMaskMove where
-  level := 5
-  source := 1080255
-  destination := 61375
-  witness := ⟨#[0, 2, 1, 5, 6, 3, 4], #[0, 2, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove290 : CheckedMaskMove where
-  level := 5
-  source := 1081279
-  destination := 65471
-  witness := ⟨#[0, 1, 2, 5, 6, 3, 4], #[0, 1, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove291 : CheckedMaskMove where
-  level := 5
-  source := 1194943
-  destination := 128831
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove292 : CheckedMaskMove where
-  level := 5
-  source := 1195967
-  destination := 128959
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove293 : CheckedMaskMove where
-  level := 5
-  source := 1211327
-  destination := 128959
-  witness := ⟨#[0, 2, 1, 4, 6, 5, 3], #[0, 2, 1, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove294 : CheckedMaskMove where
-  level := 5
-  source := 1212351
-  destination := 131007
-  witness := ⟨#[0, 1, 2, 4, 6, 5, 3], #[0, 1, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove295 : CheckedMaskMove where
-  level := 5
-  source := 1588159
-  destination := 128831
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove296 : CheckedMaskMove where
-  level := 5
-  source := 1589183
-  destination := 128959
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove297 : CheckedMaskMove where
-  level := 5
-  source := 1604543
-  destination := 128959
-  witness := ⟨#[0, 2, 1, 6, 4, 5, 3], #[0, 2, 1, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove298 : CheckedMaskMove where
-  level := 5
-  source := 1605567
-  destination := 131007
-  witness := ⟨#[0, 1, 2, 6, 4, 5, 3], #[0, 1, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove299 : CheckedMaskMove where
-  level := 5
-  source := 1719231
-  destination := 259903
-  witness := ⟨#[0, 1, 2, 4, 5, 6, 3], #[0, 1, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove300 : CheckedMaskMove where
-  level := 5
-  source := 1720255
-  destination := 259967
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove301 : CheckedMaskMove where
-  level := 5
-  source := 1735615
-  destination := 259967
-  witness := ⟨#[0, 3, 1, 4, 5, 6, 2], #[0, 2, 6, 1, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove302 : CheckedMaskMove where
-  level := 5
-  source := 1736639
-  destination := 260095
-  witness := ⟨#[0, 2, 3, 4, 5, 6, 1], #[0, 6, 1, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove303 : CheckedMaskMove where
-  level := 5
-  source := 16287
-  destination := 15357
-  witness := ⟨#[1, 0, 2, 3, 4, 5, 6], #[1, 0, 2, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove304 : CheckedMaskMove where
-  level := 5
-  source := 32671
-  destination := 16382
-  witness := ⟨#[2, 0, 1, 3, 4, 5, 6], #[1, 2, 0, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove305 : CheckedMaskMove where
-  level := 5
-  source := 147359
-  destination := 61181
-  witness := ⟨#[1, 0, 2, 3, 5, 6, 4], #[1, 0, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove306 : CheckedMaskMove where
-  level := 5
-  source := 163743
-  destination := 61438
-  witness := ⟨#[2, 0, 1, 3, 5, 6, 4], #[1, 2, 0, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove307 : CheckedMaskMove where
-  level := 5
-  source := 540575
-  destination := 61181
-  witness := ⟨#[1, 0, 2, 5, 3, 6, 4], #[1, 0, 2, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove308 : CheckedMaskMove where
-  level := 5
-  source := 556959
-  destination := 61438
-  witness := ⟨#[2, 0, 1, 5, 3, 6, 4], #[1, 2, 0, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove309 : CheckedMaskMove where
-  level := 5
-  source := 671647
-  destination := 128893
-  witness := ⟨#[1, 0, 2, 4, 5, 6, 3], #[1, 0, 2, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove310 : CheckedMaskMove where
-  level := 5
-  source := 688031
-  destination := 129022
-  witness := ⟨#[2, 0, 1, 4, 5, 6, 3], #[1, 2, 0, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove311 : CheckedMaskMove where
-  level := 5
-  source := 1064863
-  destination := 61181
-  witness := ⟨#[1, 0, 2, 5, 6, 3, 4], #[1, 0, 2, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove312 : CheckedMaskMove where
-  level := 5
-  source := 1081247
-  destination := 61438
-  witness := ⟨#[2, 0, 1, 5, 6, 3, 4], #[1, 2, 0, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove313 : CheckedMaskMove where
-  level := 5
-  source := 1195935
-  destination := 128893
-  witness := ⟨#[1, 0, 2, 4, 6, 5, 3], #[1, 0, 2, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove314 : CheckedMaskMove where
-  level := 5
-  source := 1212319
-  destination := 129022
-  witness := ⟨#[2, 0, 1, 4, 6, 5, 3], #[1, 2, 0, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove315 : CheckedMaskMove where
-  level := 5
-  source := 1589151
-  destination := 128893
-  witness := ⟨#[1, 0, 2, 6, 4, 5, 3], #[1, 0, 2, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove316 : CheckedMaskMove where
-  level := 5
-  source := 1605535
-  destination := 129022
-  witness := ⟨#[2, 0, 1, 6, 4, 5, 3], #[1, 2, 0, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove317 : CheckedMaskMove where
-  level := 5
-  source := 1720223
-  destination := 259965
-  witness := ⟨#[0, 1, 3, 4, 5, 6, 2], #[0, 1, 6, 2, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove318 : CheckedMaskMove where
-  level := 5
-  source := 1736607
-  destination := 260094
-  witness := ⟨#[2, 0, 1, 4, 5, 6, 3], #[1, 2, 0, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove319 : CheckedMaskMove where
-  level := 5
-  source := 31647
-  destination := 15357
-  witness := ⟨#[1, 2, 0, 3, 4, 5, 6], #[2, 0, 1, 3, 4, 5, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove320 : CheckedMaskMove where
-  level := 5
-  source := 162719
-  destination := 61181
-  witness := ⟨#[1, 2, 0, 3, 5, 6, 4], #[2, 0, 1, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove321 : CheckedMaskMove where
-  level := 5
-  source := 555935
-  destination := 61181
-  witness := ⟨#[1, 2, 0, 5, 3, 6, 4], #[2, 0, 1, 4, 6, 3, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove322 : CheckedMaskMove where
-  level := 5
-  source := 687007
-  destination := 128893
-  witness := ⟨#[1, 2, 0, 4, 5, 6, 3], #[2, 0, 1, 6, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove323 : CheckedMaskMove where
-  level := 5
-  source := 1080223
-  destination := 61181
-  witness := ⟨#[1, 2, 0, 5, 6, 3, 4], #[2, 0, 1, 5, 6, 3, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove324 : CheckedMaskMove where
-  level := 5
-  source := 1211295
-  destination := 128893
-  witness := ⟨#[1, 2, 0, 4, 6, 5, 3], #[2, 0, 1, 6, 3, 5, 4]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove325 : CheckedMaskMove where
-  level := 5
-  source := 1604511
-  destination := 128893
-  witness := ⟨#[1, 2, 0, 6, 4, 5, 3], #[2, 0, 1, 6, 4, 5, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove326 : CheckedMaskMove where
-  level := 5
-  source := 1735583
-  destination := 259965
-  witness := ⟨#[0, 3, 1, 4, 5, 6, 2], #[0, 2, 6, 1, 3, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove327 : CheckedMaskMove where
-  level := 4
-  source := 4063
-  destination := 4063
-  witness := ⟨#[0, 1, 2, 5, 4, 3], #[0, 1, 2, 5, 4, 3]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove328 : CheckedMaskMove where
-  level := 5
-  source := 146335
-  destination := 61111
-  witness := ⟨#[0, 1, 2, 3, 5, 6, 4], #[0, 1, 2, 3, 6, 4, 5]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove329 : CheckedMaskMove where
-  level := 5
-  source := 670623
-  destination := 114554
-  witness := ⟨#[2, 4, 5, 0, 1, 3, 6], #[3, 4, 0, 5, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove330 : CheckedMaskMove where
-  level := 5
-  source := 1194911
-  destination := 114554
-  witness := ⟨#[2, 4, 5, 0, 3, 1, 6], #[3, 5, 0, 4, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
-
-def maskMove331 : CheckedMaskMove where
-  level := 5
-  source := 1719199
-  destination := 131004
-  witness := ⟨#[3, 4, 5, 0, 1, 2, 6], #[3, 4, 5, 0, 1, 2, 6]⟩
-  valid := by decide +kernel
-  mask_eq := by decide +kernel
+def maskMove0 : CheckedMaskMove := EdgeTable.move EdgeTable.action40 2047 2047 (by checked_rfl)
+
+def maskMove1 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 7167 7167 (by checked_rfl)
+
+def maskMove2 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 8191 8191 (by checked_rfl)
+
+def maskMove3 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 23551 15871 (by checked_rfl)
+
+def maskMove4 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 24575 16383 (by checked_rfl)
+
+def maskMove5 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138239 44543 (by checked_rfl)
+
+def maskMove6 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 139263 45055 (by checked_rfl)
+
+def maskMove7 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154623 48895 (by checked_rfl)
+
+def maskMove8 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 155647 49151 (by checked_rfl)
+
+def maskMove9 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531455 44543 (by checked_rfl)
+
+def maskMove10 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 532479 45055 (by checked_rfl)
+
+def maskMove11 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547839 48895 (by checked_rfl)
+
+def maskMove12 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 548863 49151 (by checked_rfl)
+
+def maskMove13 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 662527 112127 (by checked_rfl)
+
+def maskMove14 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 663551 112639 (by checked_rfl)
+
+def maskMove15 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678911 114559 (by checked_rfl)
+
+def maskMove16 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 679935 114687 (by checked_rfl)
+
+def maskMove17 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055743 59135 (by checked_rfl)
+
+def maskMove18 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1056767 59391 (by checked_rfl)
+
+def maskMove19 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1072127 61311 (by checked_rfl)
+
+def maskMove20 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1073151 61439 (by checked_rfl)
+
+def maskMove21 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186815 120703 (by checked_rfl)
+
+def maskMove22 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1187839 120831 (by checked_rfl)
+
+def maskMove23 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203199 122751 (by checked_rfl)
+
+def maskMove24 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1204223 122879 (by checked_rfl)
+
+def maskMove25 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1580031 120703 (by checked_rfl)
+
+def maskMove26 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1581055 120831 (by checked_rfl)
+
+def maskMove27 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596415 122751 (by checked_rfl)
+
+def maskMove28 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1597439 122879 (by checked_rfl)
+
+def maskMove29 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711103 128959 (by checked_rfl)
+
+def maskMove30 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1712127 129023 (by checked_rfl)
+
+def maskMove31 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1727487 131007 (by checked_rfl)
+
+def maskMove32 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1728511 131071 (by checked_rfl)
+
+def maskMove33 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 2047 2047 (by checked_rfl)
+
+def maskMove34 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 23519 15343 (by checked_rfl)
+
+def maskMove35 : CheckedMaskMove := EdgeTable.move EdgeTable.action534 24543 15871 (by checked_rfl)
+
+def maskMove36 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 154591 48887 (by checked_rfl)
+
+def maskMove37 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 155615 48895 (by checked_rfl)
+
+def maskMove38 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 547807 48887 (by checked_rfl)
+
+def maskMove39 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548831 48895 (by checked_rfl)
+
+def maskMove40 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 678879 114555 (by checked_rfl)
+
+def maskMove41 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 679903 114559 (by checked_rfl)
+
+def maskMove42 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1072095 61179 (by checked_rfl)
+
+def maskMove43 : CheckedMaskMove := EdgeTable.move EdgeTable.action271 1073119 61311 (by checked_rfl)
+
+def maskMove44 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1203167 122747 (by checked_rfl)
+
+def maskMove45 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1204191 122751 (by checked_rfl)
+
+def maskMove46 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1596383 122747 (by checked_rfl)
+
+def maskMove47 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1597407 122751 (by checked_rfl)
+
+def maskMove48 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1727455 131005 (by checked_rfl)
+
+def maskMove49 : CheckedMaskMove := EdgeTable.move EdgeTable.action215 1728479 131007 (by checked_rfl)
+
+def maskMove50 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 2047 2047 (by checked_rfl)
+
+def maskMove51 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 138207 44527 (by checked_rfl)
+
+def maskMove52 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 139231 44543 (by checked_rfl)
+
+def maskMove53 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 662495 112111 (by checked_rfl)
+
+def maskMove54 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 663519 112127 (by checked_rfl)
+
+def maskMove55 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1186783 120699 (by checked_rfl)
+
+def maskMove56 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1187807 120703 (by checked_rfl)
+
+def maskMove57 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1711071 128957 (by checked_rfl)
+
+def maskMove58 : CheckedMaskMove := EdgeTable.move EdgeTable.action215 1712095 128959 (by checked_rfl)
+
+def maskMove59 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1055711 59127 (by checked_rfl)
+
+def maskMove60 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056735 59135 (by checked_rfl)
+
+def maskMove61 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1579999 120699 (by checked_rfl)
+
+def maskMove62 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1581023 120703 (by checked_rfl)
+
+def maskMove63 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 8159 7167 (by checked_rfl)
+
+def maskMove64 : CheckedMaskMove := EdgeTable.move EdgeTable.action531 24543 15871 (by checked_rfl)
+
+def maskMove65 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532447 44543 (by checked_rfl)
+
+def maskMove66 : CheckedMaskMove := EdgeTable.move EdgeTable.action7 1073119 61311 (by checked_rfl)
+
+def maskMove67 : CheckedMaskMove := EdgeTable.move EdgeTable.action486 138207 44527 (by checked_rfl)
+
+def maskMove68 : CheckedMaskMove := EdgeTable.move EdgeTable.action571 662495 112111 (by checked_rfl)
+
+def maskMove69 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 531423 44527 (by checked_rfl)
+
+def maskMove70 : CheckedMaskMove := EdgeTable.move EdgeTable.action47 23551 15871 (by checked_rfl)
+
+def maskMove71 : CheckedMaskMove := EdgeTable.move EdgeTable.action264 139263 45055 (by checked_rfl)
+
+def maskMove72 : CheckedMaskMove := EdgeTable.move EdgeTable.action19 532479 45055 (by checked_rfl)
+
+def maskMove73 : CheckedMaskMove := EdgeTable.move EdgeTable.action396 663551 112639 (by checked_rfl)
+
+def maskMove74 : CheckedMaskMove := EdgeTable.move EdgeTable.action120 1072127 61311 (by checked_rfl)
+
+def maskMove75 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1581055 120831 (by checked_rfl)
+
+def maskMove76 : CheckedMaskMove := EdgeTable.move EdgeTable.action536 1597439 122879 (by checked_rfl)
+
+def maskMove77 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1187839 120831 (by checked_rfl)
+
+def maskMove78 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1204223 122879 (by checked_rfl)
+
+def maskMove79 : CheckedMaskMove := EdgeTable.move EdgeTable.action424 2047 2047 (by checked_rfl)
+
+def maskMove80 : CheckedMaskMove := EdgeTable.move EdgeTable.action252 532479 45055 (by checked_rfl)
+
+def maskMove81 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 548863 49151 (by checked_rfl)
+
+def maskMove82 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1581055 120831 (by checked_rfl)
+
+def maskMove83 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1597439 122879 (by checked_rfl)
+
+def maskMove84 : CheckedMaskMove := EdgeTable.move EdgeTable.action582 24543 15871 (by checked_rfl)
+
+def maskMove85 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 547807 48887 (by checked_rfl)
+
+def maskMove86 : CheckedMaskMove := EdgeTable.move EdgeTable.action253 679903 114559 (by checked_rfl)
+
+def maskMove87 : CheckedMaskMove := EdgeTable.move EdgeTable.action583 1073119 61311 (by checked_rfl)
+
+def maskMove88 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1596383 122747 (by checked_rfl)
+
+def maskMove89 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1728479 131007 (by checked_rfl)
+
+def maskMove90 : CheckedMaskMove := EdgeTable.move EdgeTable.action233 663519 112127 (by checked_rfl)
+
+def maskMove91 : CheckedMaskMove := EdgeTable.move EdgeTable.action472 1712095 128959 (by checked_rfl)
+
+def maskMove92 : CheckedMaskMove := EdgeTable.move EdgeTable.action406 1056735 59135 (by checked_rfl)
+
+def maskMove93 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1579999 120699 (by checked_rfl)
+
+def maskMove94 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1056767 59391 (by checked_rfl)
+
+def maskMove95 : CheckedMaskMove := EdgeTable.move EdgeTable.action7 1073151 61439 (by checked_rfl)
+
+def maskMove96 : CheckedMaskMove := EdgeTable.move EdgeTable.action589 1072095 61179 (by checked_rfl)
+
+def maskMove97 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1055711 59127 (by checked_rfl)
+
+def maskMove98 : CheckedMaskMove := EdgeTable.move EdgeTable.action49 23519 15343 (by checked_rfl)
+
+def maskMove99 : CheckedMaskMove := EdgeTable.move EdgeTable.action184 1072095 61179 (by checked_rfl)
+
+def maskMove100 : CheckedMaskMove := EdgeTable.move EdgeTable.action470 4060 4060 (by checked_rfl)
+
+def maskMove101 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 15292 15292 (by checked_rfl)
+
+def maskMove102 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 16316 16316 (by checked_rfl)
+
+def maskMove103 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 31676 16316 (by checked_rfl)
+
+def maskMove104 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 32700 32700 (by checked_rfl)
+
+def maskMove105 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 146364 61116 (by checked_rfl)
+
+def maskMove106 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 147388 61372 (by checked_rfl)
+
+def maskMove107 : CheckedMaskMove := EdgeTable.move EdgeTable.action363 162748 61372 (by checked_rfl)
+
+def maskMove108 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 163772 65468 (by checked_rfl)
+
+def maskMove109 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 539580 61116 (by checked_rfl)
+
+def maskMove110 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 540604 61372 (by checked_rfl)
+
+def maskMove111 : CheckedMaskMove := EdgeTable.move EdgeTable.action4 555964 61372 (by checked_rfl)
+
+def maskMove112 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 556988 65468 (by checked_rfl)
+
+def maskMove113 : CheckedMaskMove := EdgeTable.move EdgeTable.action434 670652 61372 (by checked_rfl)
+
+def maskMove114 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 671676 128956 (by checked_rfl)
+
+def maskMove115 : CheckedMaskMove := EdgeTable.move EdgeTable.action390 687036 128956 (by checked_rfl)
+
+def maskMove116 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 688060 131004 (by checked_rfl)
+
+def maskMove117 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1063868 61116 (by checked_rfl)
+
+def maskMove118 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1064892 61372 (by checked_rfl)
+
+def maskMove119 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1080252 61372 (by checked_rfl)
+
+def maskMove120 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1081276 65468 (by checked_rfl)
+
+def maskMove121 : CheckedMaskMove := EdgeTable.move EdgeTable.action612 1194940 61372 (by checked_rfl)
+
+def maskMove122 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1195964 128956 (by checked_rfl)
+
+def maskMove123 : CheckedMaskMove := EdgeTable.move EdgeTable.action484 1211324 128956 (by checked_rfl)
+
+def maskMove124 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1212348 131004 (by checked_rfl)
+
+def maskMove125 : CheckedMaskMove := EdgeTable.move EdgeTable.action613 1588156 61372 (by checked_rfl)
+
+def maskMove126 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1589180 128956 (by checked_rfl)
+
+def maskMove127 : CheckedMaskMove := EdgeTable.move EdgeTable.action614 1604540 128956 (by checked_rfl)
+
+def maskMove128 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1605564 131004 (by checked_rfl)
+
+def maskMove129 : CheckedMaskMove := EdgeTable.move EdgeTable.action434 1719228 65468 (by checked_rfl)
+
+def maskMove130 : CheckedMaskMove := EdgeTable.move EdgeTable.action443 1720252 131004 (by checked_rfl)
+
+def maskMove131 : CheckedMaskMove := EdgeTable.move EdgeTable.action615 1735612 131004 (by checked_rfl)
+
+def maskMove132 : CheckedMaskMove := EdgeTable.move EdgeTable.action10 1736636 259903 (by checked_rfl)
+
+def maskMove133 : CheckedMaskMove := EdgeTable.move EdgeTable.action514 4060 4060 (by checked_rfl)
+
+def maskMove134 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 16284 15292 (by checked_rfl)
+
+def maskMove135 : CheckedMaskMove := EdgeTable.move EdgeTable.action534 32668 16316 (by checked_rfl)
+
+def maskMove136 : CheckedMaskMove := EdgeTable.move EdgeTable.action516 147356 61116 (by checked_rfl)
+
+def maskMove137 : CheckedMaskMove := EdgeTable.move EdgeTable.action616 163740 61372 (by checked_rfl)
+
+def maskMove138 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 540572 61116 (by checked_rfl)
+
+def maskMove139 : CheckedMaskMove := EdgeTable.move EdgeTable.action617 556956 61372 (by checked_rfl)
+
+def maskMove140 : CheckedMaskMove := EdgeTable.move EdgeTable.action516 671644 61372 (by checked_rfl)
+
+def maskMove141 : CheckedMaskMove := EdgeTable.move EdgeTable.action618 688028 128956 (by checked_rfl)
+
+def maskMove142 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1064860 61116 (by checked_rfl)
+
+def maskMove143 : CheckedMaskMove := EdgeTable.move EdgeTable.action271 1081244 61372 (by checked_rfl)
+
+def maskMove144 : CheckedMaskMove := EdgeTable.move EdgeTable.action619 1195932 61372 (by checked_rfl)
+
+def maskMove145 : CheckedMaskMove := EdgeTable.move EdgeTable.action620 1212316 128956 (by checked_rfl)
+
+def maskMove146 : CheckedMaskMove := EdgeTable.move EdgeTable.action621 1589148 61372 (by checked_rfl)
+
+def maskMove147 : CheckedMaskMove := EdgeTable.move EdgeTable.action475 1605532 128956 (by checked_rfl)
+
+def maskMove148 : CheckedMaskMove := EdgeTable.move EdgeTable.action516 1720220 65468 (by checked_rfl)
+
+def maskMove149 : CheckedMaskMove := EdgeTable.move EdgeTable.action618 1736604 131004 (by checked_rfl)
+
+def maskMove150 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 4060 4060 (by checked_rfl)
+
+def maskMove151 : CheckedMaskMove := EdgeTable.move EdgeTable.action66 4060 4060 (by checked_rfl)
+
+def maskMove152 : CheckedMaskMove := EdgeTable.move EdgeTable.action449 540572 61116 (by checked_rfl)
+
+def maskMove153 : CheckedMaskMove := EdgeTable.move EdgeTable.action622 1605532 128956 (by checked_rfl)
+
+def maskMove154 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 4060 4060 (by checked_rfl)
+
+def maskMove155 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 146332 15292 (by checked_rfl)
+
+def maskMove156 : CheckedMaskMove := EdgeTable.move EdgeTable.action577 162716 61116 (by checked_rfl)
+
+def maskMove157 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 670620 16316 (by checked_rfl)
+
+def maskMove158 : CheckedMaskMove := EdgeTable.move EdgeTable.action577 687004 61372 (by checked_rfl)
+
+def maskMove159 : CheckedMaskMove := EdgeTable.move EdgeTable.action488 1194908 16316 (by checked_rfl)
+
+def maskMove160 : CheckedMaskMove := EdgeTable.move EdgeTable.action521 1211292 61372 (by checked_rfl)
+
+def maskMove161 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 1719196 32700 (by checked_rfl)
+
+def maskMove162 : CheckedMaskMove := EdgeTable.move EdgeTable.action577 1735580 65468 (by checked_rfl)
+
+def maskMove163 : CheckedMaskMove := EdgeTable.move EdgeTable.action580 1063836 15292 (by checked_rfl)
+
+def maskMove164 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1080220 61116 (by checked_rfl)
+
+def maskMove165 : CheckedMaskMove := EdgeTable.move EdgeTable.action532 1588124 16316 (by checked_rfl)
+
+def maskMove166 : CheckedMaskMove := EdgeTable.move EdgeTable.action587 1604508 61372 (by checked_rfl)
+
+def maskMove167 : CheckedMaskMove := EdgeTable.move EdgeTable.action429 4060 4060 (by checked_rfl)
+
+def maskMove168 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 540604 61372 (by checked_rfl)
+
+def maskMove169 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 556988 65468 (by checked_rfl)
+
+def maskMove170 : CheckedMaskMove := EdgeTable.move EdgeTable.action615 687036 128956 (by checked_rfl)
+
+def maskMove171 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1589180 128956 (by checked_rfl)
+
+def maskMove172 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1605564 131004 (by checked_rfl)
+
+def maskMove173 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 31644 15292 (by checked_rfl)
+
+def maskMove174 : CheckedMaskMove := EdgeTable.move EdgeTable.action609 32668 16316 (by checked_rfl)
+
+def maskMove175 : CheckedMaskMove := EdgeTable.move EdgeTable.action623 555932 61116 (by checked_rfl)
+
+def maskMove176 : CheckedMaskMove := EdgeTable.move EdgeTable.action624 688028 128956 (by checked_rfl)
+
+def maskMove177 : CheckedMaskMove := EdgeTable.move EdgeTable.action50 1081244 61372 (by checked_rfl)
+
+def maskMove178 : CheckedMaskMove := EdgeTable.move EdgeTable.action318 1212316 128956 (by checked_rfl)
+
+def maskMove179 : CheckedMaskMove := EdgeTable.move EdgeTable.action625 1604508 61372 (by checked_rfl)
+
+def maskMove180 : CheckedMaskMove := EdgeTable.move EdgeTable.action624 1736604 131004 (by checked_rfl)
+
+def maskMove181 : CheckedMaskMove := EdgeTable.move EdgeTable.action40 4061 4061 (by checked_rfl)
+
+def maskMove182 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 15293 15293 (by checked_rfl)
+
+def maskMove183 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 16317 16317 (by checked_rfl)
+
+def maskMove184 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 31677 16318 (by checked_rfl)
+
+def maskMove185 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 32701 32701 (by checked_rfl)
+
+def maskMove186 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 146365 61117 (by checked_rfl)
+
+def maskMove187 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 147389 61373 (by checked_rfl)
+
+def maskMove188 : CheckedMaskMove := EdgeTable.move EdgeTable.action363 162749 61374 (by checked_rfl)
+
+def maskMove189 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 163773 65469 (by checked_rfl)
+
+def maskMove190 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 539581 61117 (by checked_rfl)
+
+def maskMove191 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 540605 61373 (by checked_rfl)
+
+def maskMove192 : CheckedMaskMove := EdgeTable.move EdgeTable.action4 555965 61374 (by checked_rfl)
+
+def maskMove193 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 556989 65469 (by checked_rfl)
+
+def maskMove194 : CheckedMaskMove := EdgeTable.move EdgeTable.action593 670653 122746 (by checked_rfl)
+
+def maskMove195 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 671677 128957 (by checked_rfl)
+
+def maskMove196 : CheckedMaskMove := EdgeTable.move EdgeTable.action390 687037 128958 (by checked_rfl)
+
+def maskMove197 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 688061 131005 (by checked_rfl)
+
+def maskMove198 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1063869 61117 (by checked_rfl)
+
+def maskMove199 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1064893 61373 (by checked_rfl)
+
+def maskMove200 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1080253 61374 (by checked_rfl)
+
+def maskMove201 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1081277 65469 (by checked_rfl)
+
+def maskMove202 : CheckedMaskMove := EdgeTable.move EdgeTable.action603 1194941 122746 (by checked_rfl)
+
+def maskMove203 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1195965 128957 (by checked_rfl)
+
+def maskMove204 : CheckedMaskMove := EdgeTable.move EdgeTable.action484 1211325 128958 (by checked_rfl)
+
+def maskMove205 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1212349 131005 (by checked_rfl)
+
+def maskMove206 : CheckedMaskMove := EdgeTable.move EdgeTable.action544 1588157 122746 (by checked_rfl)
+
+def maskMove207 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1589181 128957 (by checked_rfl)
+
+def maskMove208 : CheckedMaskMove := EdgeTable.move EdgeTable.action614 1604541 128958 (by checked_rfl)
+
+def maskMove209 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1605565 131005 (by checked_rfl)
+
+def maskMove210 : CheckedMaskMove := EdgeTable.move EdgeTable.action292 1719229 131004 (by checked_rfl)
+
+def maskMove211 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1720253 259963 (by checked_rfl)
+
+def maskMove212 : CheckedMaskMove := EdgeTable.move EdgeTable.action275 1735613 259965 (by checked_rfl)
+
+def maskMove213 : CheckedMaskMove := EdgeTable.move EdgeTable.action10 1736637 259967 (by checked_rfl)
+
+def maskMove214 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 4061 4061 (by checked_rfl)
+
+def maskMove215 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 31645 15356 (by checked_rfl)
+
+def maskMove216 : CheckedMaskMove := EdgeTable.move EdgeTable.action534 32669 16318 (by checked_rfl)
+
+def maskMove217 : CheckedMaskMove := EdgeTable.move EdgeTable.action626 162717 61180 (by checked_rfl)
+
+def maskMove218 : CheckedMaskMove := EdgeTable.move EdgeTable.action616 163741 61374 (by checked_rfl)
+
+def maskMove219 : CheckedMaskMove := EdgeTable.move EdgeTable.action627 555933 61180 (by checked_rfl)
+
+def maskMove220 : CheckedMaskMove := EdgeTable.move EdgeTable.action617 556957 61374 (by checked_rfl)
+
+def maskMove221 : CheckedMaskMove := EdgeTable.move EdgeTable.action628 687005 128892 (by checked_rfl)
+
+def maskMove222 : CheckedMaskMove := EdgeTable.move EdgeTable.action629 688029 128958 (by checked_rfl)
+
+def maskMove223 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1080221 61180 (by checked_rfl)
+
+def maskMove224 : CheckedMaskMove := EdgeTable.move EdgeTable.action271 1081245 61374 (by checked_rfl)
+
+def maskMove225 : CheckedMaskMove := EdgeTable.move EdgeTable.action630 1211293 128892 (by checked_rfl)
+
+def maskMove226 : CheckedMaskMove := EdgeTable.move EdgeTable.action318 1212317 128958 (by checked_rfl)
+
+def maskMove227 : CheckedMaskMove := EdgeTable.move EdgeTable.action631 1604509 128892 (by checked_rfl)
+
+def maskMove228 : CheckedMaskMove := EdgeTable.move EdgeTable.action475 1605533 128958 (by checked_rfl)
+
+def maskMove229 : CheckedMaskMove := EdgeTable.move EdgeTable.action385 1735581 259964 (by checked_rfl)
+
+def maskMove230 : CheckedMaskMove := EdgeTable.move EdgeTable.action632 1736605 259965 (by checked_rfl)
+
+def maskMove231 : CheckedMaskMove := EdgeTable.move EdgeTable.action70 4061 4061 (by checked_rfl)
+
+def maskMove232 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 146333 48060 (by checked_rfl)
+
+def maskMove233 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 147357 61117 (by checked_rfl)
+
+def maskMove234 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 670621 49084 (by checked_rfl)
+
+def maskMove235 : CheckedMaskMove := EdgeTable.move EdgeTable.action557 671645 122746 (by checked_rfl)
+
+def maskMove236 : CheckedMaskMove := EdgeTable.move EdgeTable.action488 1194909 49084 (by checked_rfl)
+
+def maskMove237 : CheckedMaskMove := EdgeTable.move EdgeTable.action411 1195933 122746 (by checked_rfl)
+
+def maskMove238 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 1719197 65468 (by checked_rfl)
+
+def maskMove239 : CheckedMaskMove := EdgeTable.move EdgeTable.action633 1720221 131004 (by checked_rfl)
+
+def maskMove240 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 16285 15293 (by checked_rfl)
+
+def maskMove241 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 540573 61117 (by checked_rfl)
+
+def maskMove242 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1064861 61117 (by checked_rfl)
+
+def maskMove243 : CheckedMaskMove := EdgeTable.move EdgeTable.action393 1589149 122746 (by checked_rfl)
+
+def maskMove244 : CheckedMaskMove := EdgeTable.move EdgeTable.action29 4061 4061 (by checked_rfl)
+
+def maskMove245 : CheckedMaskMove := EdgeTable.move EdgeTable.action526 539549 48060 (by checked_rfl)
+
+def maskMove246 : CheckedMaskMove := EdgeTable.move EdgeTable.action532 1588125 49084 (by checked_rfl)
+
+def maskMove247 : CheckedMaskMove := EdgeTable.move EdgeTable.action218 1736605 259965 (by checked_rfl)
+
+def maskMove248 : CheckedMaskMove := EdgeTable.move EdgeTable.action333 4061 4061 (by checked_rfl)
+
+def maskMove249 : CheckedMaskMove := EdgeTable.move EdgeTable.action580 1063837 48060 (by checked_rfl)
+
+def maskMove250 : CheckedMaskMove := EdgeTable.move EdgeTable.action424 4061 4061 (by checked_rfl)
+
+def maskMove251 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 540605 61373 (by checked_rfl)
+
+def maskMove252 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 556989 65469 (by checked_rfl)
+
+def maskMove253 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1589181 128957 (by checked_rfl)
+
+def maskMove254 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1605565 131005 (by checked_rfl)
+
+def maskMove255 : CheckedMaskMove := EdgeTable.move EdgeTable.action609 32669 16318 (by checked_rfl)
+
+def maskMove256 : CheckedMaskMove := EdgeTable.move EdgeTable.action634 555933 61180 (by checked_rfl)
+
+def maskMove257 : CheckedMaskMove := EdgeTable.move EdgeTable.action635 688029 128958 (by checked_rfl)
+
+def maskMove258 : CheckedMaskMove := EdgeTable.move EdgeTable.action50 1081245 61374 (by checked_rfl)
+
+def maskMove259 : CheckedMaskMove := EdgeTable.move EdgeTable.action636 1604509 128892 (by checked_rfl)
+
+def maskMove260 : CheckedMaskMove := EdgeTable.move EdgeTable.action637 1736605 259965 (by checked_rfl)
+
+def maskMove261 : CheckedMaskMove := EdgeTable.move EdgeTable.action638 671645 122746 (by checked_rfl)
+
+def maskMove262 : CheckedMaskMove := EdgeTable.move EdgeTable.action495 1720221 131004 (by checked_rfl)
+
+def maskMove263 : CheckedMaskMove := EdgeTable.move EdgeTable.action406 1064861 61117 (by checked_rfl)
+
+def maskMove264 : CheckedMaskMove := EdgeTable.move EdgeTable.action492 1588125 49084 (by checked_rfl)
+
+def maskMove265 : CheckedMaskMove := EdgeTable.move EdgeTable.action628 1735581 259964 (by checked_rfl)
+
+def maskMove266 : CheckedMaskMove := EdgeTable.move EdgeTable.action49 31645 15356 (by checked_rfl)
+
+def maskMove267 : CheckedMaskMove := EdgeTable.move EdgeTable.action639 687005 128892 (by checked_rfl)
+
+def maskMove268 : CheckedMaskMove := EdgeTable.move EdgeTable.action184 1080221 61180 (by checked_rfl)
+
+def maskMove269 : CheckedMaskMove := EdgeTable.move EdgeTable.action639 1735581 259964 (by checked_rfl)
+
+def maskMove270 : CheckedMaskMove := EdgeTable.move EdgeTable.action0 4063 4063 (by checked_rfl)
+
+def maskMove271 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 15295 15295 (by checked_rfl)
+
+def maskMove272 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 16319 16319 (by checked_rfl)
+
+def maskMove273 : CheckedMaskMove := EdgeTable.move EdgeTable.action581 31679 16319 (by checked_rfl)
+
+def maskMove274 : CheckedMaskMove := EdgeTable.move EdgeTable.action46 32703 32703 (by checked_rfl)
+
+def maskMove275 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 146367 61119 (by checked_rfl)
+
+def maskMove276 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 147391 61375 (by checked_rfl)
+
+def maskMove277 : CheckedMaskMove := EdgeTable.move EdgeTable.action363 162751 61375 (by checked_rfl)
+
+def maskMove278 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 163775 65471 (by checked_rfl)
+
+def maskMove279 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 539583 61119 (by checked_rfl)
+
+def maskMove280 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 540607 61375 (by checked_rfl)
+
+def maskMove281 : CheckedMaskMove := EdgeTable.move EdgeTable.action4 555967 61375 (by checked_rfl)
+
+def maskMove282 : CheckedMaskMove := EdgeTable.move EdgeTable.action20 556991 65471 (by checked_rfl)
+
+def maskMove283 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 670655 128831 (by checked_rfl)
+
+def maskMove284 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 671679 128959 (by checked_rfl)
+
+def maskMove285 : CheckedMaskMove := EdgeTable.move EdgeTable.action390 687039 128959 (by checked_rfl)
+
+def maskMove286 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 688063 131007 (by checked_rfl)
+
+def maskMove287 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1063871 61119 (by checked_rfl)
+
+def maskMove288 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1064895 61375 (by checked_rfl)
+
+def maskMove289 : CheckedMaskMove := EdgeTable.move EdgeTable.action513 1080255 61375 (by checked_rfl)
+
+def maskMove290 : CheckedMaskMove := EdgeTable.move EdgeTable.action118 1081279 65471 (by checked_rfl)
+
+def maskMove291 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1194943 128831 (by checked_rfl)
+
+def maskMove292 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1195967 128959 (by checked_rfl)
+
+def maskMove293 : CheckedMaskMove := EdgeTable.move EdgeTable.action484 1211327 128959 (by checked_rfl)
+
+def maskMove294 : CheckedMaskMove := EdgeTable.move EdgeTable.action588 1212351 131007 (by checked_rfl)
+
+def maskMove295 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1588159 128831 (by checked_rfl)
+
+def maskMove296 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1589183 128959 (by checked_rfl)
+
+def maskMove297 : CheckedMaskMove := EdgeTable.move EdgeTable.action614 1604543 128959 (by checked_rfl)
+
+def maskMove298 : CheckedMaskMove := EdgeTable.move EdgeTable.action543 1605567 131007 (by checked_rfl)
+
+def maskMove299 : CheckedMaskMove := EdgeTable.move EdgeTable.action3 1719231 259903 (by checked_rfl)
+
+def maskMove300 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1720255 259967 (by checked_rfl)
+
+def maskMove301 : CheckedMaskMove := EdgeTable.move EdgeTable.action385 1735615 259967 (by checked_rfl)
+
+def maskMove302 : CheckedMaskMove := EdgeTable.move EdgeTable.action9 1736639 260095 (by checked_rfl)
+
+def maskMove303 : CheckedMaskMove := EdgeTable.move EdgeTable.action48 16287 15357 (by checked_rfl)
+
+def maskMove304 : CheckedMaskMove := EdgeTable.move EdgeTable.action534 32671 16382 (by checked_rfl)
+
+def maskMove305 : CheckedMaskMove := EdgeTable.move EdgeTable.action232 147359 61181 (by checked_rfl)
+
+def maskMove306 : CheckedMaskMove := EdgeTable.move EdgeTable.action616 163743 61438 (by checked_rfl)
+
+def maskMove307 : CheckedMaskMove := EdgeTable.move EdgeTable.action125 540575 61181 (by checked_rfl)
+
+def maskMove308 : CheckedMaskMove := EdgeTable.move EdgeTable.action617 556959 61438 (by checked_rfl)
+
+def maskMove309 : CheckedMaskMove := EdgeTable.move EdgeTable.action174 671647 128893 (by checked_rfl)
+
+def maskMove310 : CheckedMaskMove := EdgeTable.move EdgeTable.action629 688031 129022 (by checked_rfl)
+
+def maskMove311 : CheckedMaskMove := EdgeTable.move EdgeTable.action23 1064863 61181 (by checked_rfl)
+
+def maskMove312 : CheckedMaskMove := EdgeTable.move EdgeTable.action271 1081247 61438 (by checked_rfl)
+
+def maskMove313 : CheckedMaskMove := EdgeTable.move EdgeTable.action222 1195935 128893 (by checked_rfl)
+
+def maskMove314 : CheckedMaskMove := EdgeTable.move EdgeTable.action318 1212319 129022 (by checked_rfl)
+
+def maskMove315 : CheckedMaskMove := EdgeTable.move EdgeTable.action600 1589151 128893 (by checked_rfl)
+
+def maskMove316 : CheckedMaskMove := EdgeTable.move EdgeTable.action475 1605535 129022 (by checked_rfl)
+
+def maskMove317 : CheckedMaskMove := EdgeTable.move EdgeTable.action6 1720223 259965 (by checked_rfl)
+
+def maskMove318 : CheckedMaskMove := EdgeTable.move EdgeTable.action629 1736607 260094 (by checked_rfl)
+
+def maskMove319 : CheckedMaskMove := EdgeTable.move EdgeTable.action287 31647 15357 (by checked_rfl)
+
+def maskMove320 : CheckedMaskMove := EdgeTable.move EdgeTable.action626 162719 61181 (by checked_rfl)
+
+def maskMove321 : CheckedMaskMove := EdgeTable.move EdgeTable.action627 555935 61181 (by checked_rfl)
+
+def maskMove322 : CheckedMaskMove := EdgeTable.move EdgeTable.action628 687007 128893 (by checked_rfl)
+
+def maskMove323 : CheckedMaskMove := EdgeTable.move EdgeTable.action403 1080223 61181 (by checked_rfl)
+
+def maskMove324 : CheckedMaskMove := EdgeTable.move EdgeTable.action630 1211295 128893 (by checked_rfl)
+
+def maskMove325 : CheckedMaskMove := EdgeTable.move EdgeTable.action631 1604511 128893 (by checked_rfl)
+
+def maskMove326 : CheckedMaskMove := EdgeTable.move EdgeTable.action385 1735583 259965 (by checked_rfl)
+
+def maskMove327 : CheckedMaskMove := EdgeTable.move EdgeTable.action70 4063 4063 (by checked_rfl)
+
+def maskMove328 : CheckedMaskMove := EdgeTable.move EdgeTable.action2 146335 61111 (by checked_rfl)
+
+def maskMove329 : CheckedMaskMove := EdgeTable.move EdgeTable.action593 670623 114554 (by checked_rfl)
+
+def maskMove330 : CheckedMaskMove := EdgeTable.move EdgeTable.action603 1194911 114554 (by checked_rfl)
+
+def maskMove331 : CheckedMaskMove := EdgeTable.move EdgeTable.action465 1719199 131004 (by checked_rfl)
 
 end EN.Certificate.ReplayDegreeMaskMoves.Rows13632
 end
