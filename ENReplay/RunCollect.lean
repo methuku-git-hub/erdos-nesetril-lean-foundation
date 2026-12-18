@@ -258,4 +258,63 @@ theorem replaySameKeys_collect (le : PatternKey → PatternKey → Bool) (u rows
     (h : replayCollect le u = rows) : ReplaySameKeys u rows :=
   fun p => h ▸ (mem_replayCollect_keys le u p).symm
 
+namespace DirectFold
+
+/-- Merging has no ordering precondition in the coefficient argument.
+    This key gives the intended order on the supplied data. -/
+def orderCode (p : PatternKey) : Nat :=
+  let m := Nat.add (Nat.shiftLeft p.firstMark 5) p.secondMark
+  let g := Nat.add (Nat.shiftLeft p.activeSize 21) p.mask
+  let header := Nat.add (Nat.shiftLeft g 10) m
+  Nat.add (Nat.shiftLeft header 21) (Bool.rec
+    (p.leaves.toList.foldl (fun x y => Nat.add (Nat.shiftLeft x 3) y) 0) 0 (Nat.beq p.activeSize 7))
+
+def before (p q : PatternKey) : Bool := Nat.ble (orderCode p) (orderCode q)
+
+/-- Fold the sorted portion directly. When the depth is too small,
+    the same fold still reads every entry in the remaining tail. -/
+noncomputable def collectAt {K R : Type*} [DecidableEq K] [AddCommMonoid R]
+    (n : Nat) (le : K → K → Bool) (terms : List (K × R)) : List (K × R) :=
+  let runs := RunCollect.pairs (fun a b => le a.1 b.1) n terms
+  runs.2.foldl combineHead (runs.1.foldl combineHead [])
+
+theorem fold_eq {K R : Type*} [DecidableEq K] [AddCommMonoid R]
+    (n : Nat) (le : K → K → Bool) (terms : List (K × R)) :
+    collectAt n le terms =
+    (RunCollect.replayRunSort (fun a b => le a.1 b.1) (n+1) terms).foldl combineHead [] := by
+  unfold collectAt RunCollect.replayRunSort
+  rw [List.foldl_append]
+  rfl
+
+/-- Consume a typical row in a single run without computing its length. -/
+noncomputable def collect {K R : Type*} [DecidableEq K] [AddCommMonoid R]
+    (le : K → K → Bool) (terms : List (K × R)) : List (K × R) := collectAt 11 le terms
+
+/-- The permutation lemma holds for every depth and every comparison.
+    In particular a long row can never lose its unconsumed suffix. -/
+theorem coefficient (le : PatternKey → PatternKey → Bool) (terms : ReplayTerms) (p : PatternKey) :
+    sparseCoefficient p (collect le terms) = sparseCoefficient p terms := by
+  rw [collect, fold_eq, coefficient_fold_combineHead]
+  change 0 + _ = _
+  rw [zero_add]
+  unfold sparseCoefficient
+  exact ((replayRunSort_perm _ _ terms).map _).sum_eq
+
+theorem replayCoefficientsEq_collect (le : PatternKey → PatternKey → Bool) (u rows : ReplayTerms)
+    (h : collect le u = rows) : ReplayCoefficientsEq u rows := by
+  intro p
+  rw [← h, coefficient]
+
+theorem mem_keys (le : PatternKey → PatternKey → Bool) (u : ReplayTerms) (p : PatternKey) :
+    p ∈ (collect le u).map Prod.fst ↔ p ∈ u.map Prod.fst := by
+  rw [collect, fold_eq, mem_foldl_combineHead_keys]
+  simp only [List.map_nil, List.not_mem_nil, false_or]
+  exact ((replayRunSort_perm _ _ _).map Prod.fst).mem_iff
+
+theorem replaySameKeys_collect (le : PatternKey → PatternKey → Bool) (u rows : ReplayTerms)
+    (h : collect le u = rows) : ReplaySameKeys u rows :=
+  fun p => h ▸ (mem_keys le u p).symm
+
+end DirectFold
+
 end EN.Certificate.RunCollect

@@ -80,13 +80,31 @@ private def unpack (s : String) (pattern : Bool) : Option Expr := do
   let t := mkConst (if pattern then `EN.Certificate.PatternKey else `Nat)
   return mkApp4 (mkConst `Prod.mk [.zero, .zero]) t (mkConst `Rat) k (ratExpr n d)
 
+/- Each power-of-two denominator with odd numerator uses a single
+   application of a proved row constructor. The exponent is already
+   present in the input. Other entries use the general decoder. -/
+private def addDyadic (s : String) (pattern : Bool) (key tail : Expr) : Option Expr := do
+  let [ns, ds, xs] := s.splitOn " " | none
+  let raw ← ds.toInt?
+  guard (raw < 0 && raw ≥ -4096)
+  let n ← ns.toInt?
+  guard (n.natAbs % 2 == 1)
+  let x ← xs.toNat?
+  let k ← if pattern then unpackKey x else pure (mkRawNatLit x)
+  let d := mkConst (if n < 0 then `EN.Certificate.Dyadic.addNeg else `EN.Certificate.Dyadic.addPos)
+  return mkApp5 d key k (mkRawNatLit raw.natAbs) (mkRawNatLit (n.natAbs / 2)) tail
+
 private def rows (s : String) (pattern : Bool) (compact : Bool := false) : Term.TermElabM Expr := do
   let key := mkConst (if pattern then `EN.Certificate.PatternKey else `Nat)
   let pair := mkApp2 (mkConst `Prod [.zero,.zero]) key (mkConst `Rat)
   let mut l := mkApp (mkConst `List.nil [.zero]) pair
+  let useShort := compact && (← getEnv).contains `EN.Certificate.Dyadic.addPos
   for line in (s.splitOn ";").reverse do
-    let some x := (if compact then unpack line pattern else decode line pattern) | throwError "invalid rational row {line}"
-    l := mkApp3 (mkConst `List.cons [.zero]) pair x l
+    if let some row := (if useShort then addDyadic line pattern key l else none) then
+      l := row
+    else
+      let some x := (if compact then unpack line pattern else decode line pattern) | throwError "invalid rational row {line}"
+      l := mkApp3 (mkConst `List.cons [.zero]) pair x l
   return l
 
 elab "patternRows% " s:str : term => rows s.getString true
